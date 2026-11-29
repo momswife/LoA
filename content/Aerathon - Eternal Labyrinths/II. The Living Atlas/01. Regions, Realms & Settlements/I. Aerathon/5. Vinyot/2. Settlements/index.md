@@ -24,6 +24,7 @@ This is the complete Vinyotian civic register. Every canonical settlement articl
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/05. Southwinds|Southwinds]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/06. Springbok's Flight|Springbok's Flight]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/07. Wingsmeet|Wingsmeet]]
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/08. Ruby Bay|Ruby Bay]]
 
 ## 2. Tresoli Isles
 
@@ -72,7 +73,6 @@ No settlement is yet authenticated as lying within this subregion.
 
 [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/9. Ruby Bay Islands/1. Settlements/index|Open the Ruby Bay Islands settlement register.]]
 
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/9. Ruby Bay Islands/1. Settlements/01. Ruby Bay|Ruby Bay]]
 
 ## 10. Calorwood
 
