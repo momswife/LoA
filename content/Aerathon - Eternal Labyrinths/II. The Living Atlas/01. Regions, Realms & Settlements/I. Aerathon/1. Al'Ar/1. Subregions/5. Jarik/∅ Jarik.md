@@ -14,7 +14,7 @@ facts:
 
 ## I. Cartographic Record
 
-**Jarik** is a confirmed named island. Its northeastern cliffs contain [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/3. Geography & Landmarks/05. The Kasho'ta Caves|the Kasho'ta Caves]], providing the island's first authenticated Aerathon connection.
+**Jarik** is a confirmed named island. Its northeastern cliffs contain [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/3. Geography & Landmarks/05. The Kasho'ta Caves|the Kasho'ta Caves]], the first local feature authenticated by the survey.
 
 ## II. Current Assessment
 

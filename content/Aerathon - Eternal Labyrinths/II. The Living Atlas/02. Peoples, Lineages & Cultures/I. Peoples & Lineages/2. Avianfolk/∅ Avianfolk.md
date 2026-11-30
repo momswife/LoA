@@ -68,15 +68,7 @@ Flight does not determine legitimacy within the classification.
 
 The modern term **Avianfolk** descends from several old Sky-Reeve phrases commonly translated as _those who belong to the currents_.
 
-Early Ministry registries interpreted those phrases too narrowly.
-
-Chiropterids were classified as planar anomalies.
-
-Petaurids were divided between Beastfolk and flight-impaired Avianfolk.
-
-Limnids were alternately recorded as Beastfolk, Aquaticfolk, or biological curiosities.
-
-The modern Living Atlas rejects that approach.
+Early Ministry registries read those phrases narrowly. They classed Chiropterids as planar anomalies, split Petaurids between Beastfolk and flight-impaired Avianfolk, and alternately recorded Limnids as Beastfolk, Aquaticfolk, or biological curiosities. The Living Atlas has moved away from those categories.
 
 Avianfolk classification now considers:
 
@@ -155,11 +147,7 @@ They may identify more strongly with:
 - No folk classification at all
     
 
-The Ministry recognizes these preferences where possible.
-
-Classification should secure recognition and accommodation.
-
-It should not erase how a person names themselves.
+Where possible, the Ministry recognizes the names people use for themselves. Registry classifications should help people gain recognition and accommodation while respecting those choices.
 
 ---
 
@@ -185,13 +173,7 @@ Or:
 
 > A North Gale Swan Anatid serving an Oric House.
 
-Lineage describes inherited physiology and broad cultural history.
-
-Homeland describes the region in which a person was raised.
-
-Wind describes the household, clan, and Sky-Reeve tradition to which they belong.
-
-None of these determines personality, morality, faith, or profession.
+Lineage describes inherited physiology and broad cultural history. Homeland describes where a person grew up, and Wind describes their household, clan, and Sky-Reeve tradition. None of these determines personality, morality, faith, or profession.
 
 ---
 
@@ -403,13 +385,7 @@ These may include:
 - Recovery after emergence
     
 
-Touching another person’s wings without permission is widely considered inappropriate.
-
-In some cultures it is intimate.
-
-In others it is equivalent to seizing an arm.
-
-Consent should be obtained in either case.
+Avianfolk communities generally consider it inappropriate to touch someone's wings without permission. In some cultures the touch is intimate. In others it feels like having an arm seized. Ask before touching in either case.
 
 ### Clothing and Equipment
 
@@ -716,17 +692,7 @@ A scout may discover danger before anyone can help them.
 
 MDO doctrine therefore requires aerial movement to be integrated into group planning rather than treated as an individual solution to every obstacle.
 
-The Ministry does not assign delver roles according to Wind.
-
-North Gale members are not automatically rear guards.
-
-South Zephyr members are not automatically healers.
-
-East Tempest members are not automatically combatants.
-
-West Cyclone members are not automatically scouts.
-
-Such assumptions confuse regional reputation with individual capability.
+A person's Wind does not determine their role on a Ministry delving team. The North Gale rear guard, South Zephyr healer, East Tempest fighter, and West Cyclone scout are familiar reputations. The individual may have different skills.
 
 ---
 

@@ -9,7 +9,7 @@ tags: [atlas, sub-region, settlements]
 
 # Settlements of Greater Al'Ar
 
-This register includes authenticated Al'Ari settlements in shared waters and clearly marked provisional records. **Thalassar's placement here is navigational, not a final determination of whether the city belongs to Al'Ar or Vinyot.** Neraval and Vitrassa are authenticated Al'Ari cities whose locations cross the practical reach of neighboring islands.
+This register includes authenticated Al'Ari settlements in shared waters and marks any provisional records. **Thalassar lies within the Tresoli Isles and keeps its Al'Ari civic and archival affiliation.** Neraval and Vitrassa are authenticated Al'Ari cities whose locations cross the practical reach of neighboring islands.
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/02. Neraval|Neraval]]

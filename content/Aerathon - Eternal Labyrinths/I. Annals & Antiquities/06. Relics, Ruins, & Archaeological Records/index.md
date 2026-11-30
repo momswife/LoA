@@ -72,9 +72,7 @@ Section 06 owns the **material witness**.
 
 [[The Fall of Sol Oranna and the First Withholding]] explains the destruction of imperial government. [[The Cathedral of Harmonium]] records what survives at the center of that destruction and what the surviving structure can—and cannot—establish about the Inversion.
 
-Overlap is necessary.
-
-Duplicate ownership is not.
+Related records necessarily overlap. Each should remain the main source for its own subject.
 
 ---
 
@@ -297,7 +295,7 @@ Modern authority requires a modern basis.
 
 ### Additional Records Reserved for Expansion
 
-Future filings should include the Humming Sea Pillars, the Auric Lens of Vinyot, Mirror Forum of Elandeir, Temple of Interwoven Scales, First Petition Door, River Chimes, Ancestor Walls, Sealed Depths, Great Mirrors, Buried Hearths, Royal Necropolis of Marrow Hall, and other material subjects already identified in the preceding archives.
+Other material subjects appear in the preceding archives, including the Humming Sea Pillars, the Auric Lens of Vinyot, Mirror Forum of Elandeir, Temple of Interwoven Scales, First Petition Door, River Chimes, Ancestor Walls, Sealed Depths, Great Mirrors, Buried Hearths, and the Royal Necropolis of Marrow Hall.
 
 Their mention here does not establish present location, access, authenticity, or safe excavation.
 

@@ -91,7 +91,7 @@ Allemance has the largest currently maintained settlement register of the five G
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/08. Sourisport\|Sourisport]] | Western terminus of the Causeway and principal Arnerian-facing port |
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/5. Alley Basin/1. Settlements/01. Fort Kingsfang\|Fort Kingsfang]] | Crown Guard training hold and surviving legacy institution |
 
-Baritte, Barraille, Bellhaven, Daltiarna, Dermad, Domeall, Erin, Gocaire, Mansque, Riverbed City, and Silette are also maintained in the full settlement index. Their omission from this table does not imply lesser canonical status.
+Baritte, Barraille, Bellhaven, Daltiarna, Dermad, Domeall, Erin, Gocaire, Mansque, Riverbed City, and Silette are also maintained in the full settlement index. The index describes the full civic network.
 
 ## V. Government, Law & Authority
 
@@ -135,7 +135,7 @@ Common hazards are infrastructural and jurisdictional as often as environmental:
 
 ## X. Historical Context
 
-Allemance's modern identity rests on the institutions that followed collapse: shared law, the memory of the **First Concord**, the hearth as a civic symbol, and Louvain's emergence as a neutral center of record. Early **hearth-circles** joined food, testimony, and collective decision-making; their legacy persists in guild, archive, and civic practice. Over time, royal and noble authority became localized while cities, guilds, and the MDO assumed responsibilities that no crown could reliably exercise across the region.
+Allemance’s tradition of shared law draws on the civic [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/01. Louvain (Global Capital)#III. History|Louvain Concord of 487 A.D.]], which recognized Louvain as neutral ground. After the Collapse, early **hearth-circles** brought people together to eat, hear testimony, and make decisions. The hearth became a civic symbol, and the circles’ practices carried into guilds, archives, and local government. As royal and noble authority receded into local jurisdictions, cities, guilds, and the Ministry of Delving Operations took on responsibilities that no crown could reliably carry out across the region.
 
 Earlier dynastic claims and the breaking of old political orders belong in the Annals, particularly [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/01. Fundamentals of Recorded Reality/I. Cosmology & Origins/04. The First Concord and Its Breaking|The First Concord and Its Breaking]] and [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/05. Figures, Institutions, Houses & Lineages/III. Houses, Dynasties & Inherited Offices/01. The Bell-Born Dynasty|The Bell-Born Dynasty]]. Their relevance here is institutional: titles endure, but their former powers do not automatically endure with them.
 
@@ -149,7 +149,7 @@ Earlier dynastic claims and the breaking of old political orders belong in the A
 
 ## XII. Current Conditions
 
-Allemance's central problem is not the absence of authority but its overlap. Baronies, cities, guilds, inherited offices, and the MDO can all possess legitimate but incomplete jurisdiction over the same movement of people or goods.
+In Allemance, several authorities can have a legitimate say over the same shipment or journey. Baronies, cities, guilds, inherited offices, and the MDO each govern different parts of it.
 
 Current registry priorities are to distinguish living offices from purely historical titles, expand coverage of the lesser-documented settlement network, and keep road and border guidance synchronized with local charters. No claim of royal authority should be inferred from a surviving crown symbol alone.
 

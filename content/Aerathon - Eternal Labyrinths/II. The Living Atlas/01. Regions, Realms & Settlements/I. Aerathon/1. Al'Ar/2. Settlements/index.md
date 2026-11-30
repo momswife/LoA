@@ -21,8 +21,8 @@ This is the maintained Al'Ari civic register. Canonical settlement articles are 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/02. Neraval|Neraval]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/03. Vitrassa|Vitrassa]]
 
-> [!note] Disputed placement
-> Thalassar is culturally Al'Ari-linked but lies below the Tresoli Shelf beside Vinyot. Its Greater Al'Ar filing does not settle sovereignty or prevent a later move to the Vinyot register.
+> [!note] Geographic and civic filing
+> Thalassar lies within the Tresoli Isles and retains its Al'Ari civic affiliation. This filing records that affiliation and leaves jurisdiction over the surrounding waters to the applicable agreements.
 
 ## 2. Aurica
 

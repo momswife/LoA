@@ -183,7 +183,9 @@ History became the property of those authorized to preserve it.
 |**0 A.D.**|The Dawning is established as the beginning of continuous historical reckoning.|Grade-I Anchor|
 |**c. 140–310 A.D.**|The first High Thrones consolidate around Louvain, Dhalraen, Vaelcour, and neighboring sacred centers.|Grade-II Reconstruction|
 |**c. 420 A.D.**|The Crown Concord formalizes the principle that divine resonance grants lawful sovereignty.|Grade-II Reconstruction|
+|**487 A.D.**|Under the [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/01. Louvain (Global Capital)#III. History\|civic Louvain Concord]], surviving city-states agree to shared law and recognize Louvain as neutral ground.|Grade-II Reconstruction|
 |**c. 600–850 A.D.**|Faith Courts, prayer registries, and miracle-based taxation spread across the Crown kingdoms.|Grade-II Reconstruction|
+|**853 A.D.**|Louvain founds its [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/01. Louvain (Global Capital)#III. History\|civic archive]] on the recordkeeping traditions of its temple courts.|Grade-II Reconstruction|
 |**c. 870 A.D.**|The oldest surviving Annals of Petition are compiled beneath the Louvain Crown Chapel.|Grade-I Anchor|
 |**c. 1010–1080 A.D.**|Verified divine responses decline; Hollow Masses and failed royal miracles become increasingly common.|Grade-II Reconstruction|
 |**1091 A.D.**|The Binding Concord attempts to preserve divine law through mortal bureaucracy.|Grade-II Reconstruction|
@@ -219,9 +221,13 @@ The Ministry records both positions and certifies neither as complete.
 |---|---|---|
 |**1100 A.D.**|The Empire of Law and Light is proclaimed from Sol Oranna.|Grade-II Reconstruction|
 |**c. 1180–1320 A.D.**|Faith Density testing and hereditary prayer licenses become standard imperial policy.|Grade-II Reconstruction|
+|**c. 1430–1460 A.D.**|The Transposition, a spatial displacement event, moves [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/07. Patrie#III. History\|Patrie]] from the Broken World into Bluebell Valley. Patrie associates the event with its own Pilgrimage.|Grade-II Reconstruction|
 |**c. 1460 A.D.**|The Faith Loom links major imperial temples through synchronized prayer and Orichalcum circuitry.|Grade-II Reconstruction|
+|**1655 A.D.**|Veyriss manifests, and the corruption left after his sealing turns Bat’yan’s older curse zone into [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/3. The Blackwild/∅ The Blackwild#III. Historical Chronology\|the Blackwild]]. The formal Paladin Order is founded.|Grade-II Reconstruction|
 |**c. 1700–1900 A.D.**|Beastfolk memory networks, dissident workshops, and unsanctioned resonance traditions spread beneath imperial rule.|Grade-III Tradition|
+|**1841 A.D.**|The [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/03. Bellhaven#III. History\|Faithkeeper’s Concord]] sets the bounds of church authority and civil law in Bellhaven.|Grade-II Reconstruction|
 |**c. 1940 A.D.**|The first coordinated Echo-Wars begin across imperial labor territories.|Grade-II Reconstruction|
+|**c. 1988 A.D.**|Rebel attacks on the Registry and imperial command systems reach their height in the [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/04. Conflicts, Catastrophes, & Treaties/I. Wars, Rebellions & Campaigns/04. The Echo-Wars#IV. The Severing Campaigns\|Severing Campaigns]].|Grade-II Reconstruction|
 |**2073 A.D.**|[[The Cathedral of Harmonium|The Cathedral of Harmonium]] at Sol Oranna implodes during a combined Beastfolk and Brethren uprising.|Grade-I Anchor|
 |**2073 A.D.**|The event later called the **First Withholding** marks the last uncontested public miracle of the imperial order.|Grade-II Reconstruction|
 |**2073–2099 A.D.**|Imperial authority fractures; surviving provinces declare independence or collapse into local rule.|Grade-I Reconstruction|
@@ -256,6 +262,7 @@ It was also an age of profound recklessness.
 |**c. 2215 A.D.**|The Ember Collegia consolidates from several independent schools of elemental craft.|Grade-II Reconstruction|
 |**c. 2215–2245 A.D.**|Cael Emberwright is recognized as the Collegia’s first presiding Master; Arav Dhal-Senn is credited with its later doctrinal and technical codification.|Grade-II Reconstruction|
 |**c. 2270 A.D.**|The Tri-Weave Application Model provides the first widely reproducible theory of non-divine spellcraft.|Grade-II Reconstruction|
+|**2319 A.D.**|[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/02. Baritte#III. History\|Baritte]] and neighboring road communities ratify the Transit Charter.|Grade-II Reconstruction|
 |**c. 2360–2440 A.D.**|Stone-Song, Shell-Ledger, and allied preservation traditions become central to interregional law and memory.|Grade-II Reconstruction|
 |**c. 2410 A.D.**|The earliest documented Reverberant Folds are deliberately entered and studied.|Grade-II Reconstruction|
 |**c. 2520–2580 A.D.**|Ignition Catastrophes, sympathetic spell failures, and environmental decay spread across major industrial regions.|Grade-II Reconstruction|
@@ -293,11 +300,13 @@ The period survives unevenly in the record because the institutions responsible 
 |**2600 A.D.**|The failure of major guild-state infrastructure establishes the beginning of the Collapse.|Grade-I Boundary|
 |**c. 2632 A.D.**|Surviving guilds and confederations sign the **Collapse Concord**, restricting dangerous magical practices.|Grade-II Reconstruction|
 |**c. 2680–2740 A.D.**|The Quiet Pantheon becomes the dominant theological interpretation of divine silence.|Grade-II Reconstruction|
+|**2688 A.D.**|Successor custodians of Louvain’s civic archive seal the [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/1. Greater Allemance/1. Settlements/01. Louvain (Global Capital)#III. History\|Great Scribe Vault]].|Grade-II Reconstruction|
 |**c. 2710 A.D. onward**|Mourn-Howl Circles, mobile Shell-Ledgers, regional Stone-Song choirs, and protected trade roads preserve displaced populations.|Grade-II Reconstruction|
 |**2810–2930 A.D.**|The **Great Drift** disrupts time, geography, memory, and regional chronology across much of Aerathon.|Grade-I Anchor|
 |**2897 A.D.**|The Withholding Hypothesis is formally published by surviving Brethren theologians.|Grade-I Anchor|
-|**c. 2912 A.D.**|The Convergence Catastrophe destroys seven cities and produces the First Collapse Breach.|Grade-II Reconstruction|
+|**c. 2912 A.D.**|The largest working of the [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/02. Eras & Timelines/04. The Age of Collapse#XI. The Convergence Courts\|revived Convergence Courts]] ends in the Convergence Catastrophe, destroying seven cities and producing the First Collapse Breach.|Grade-II Reconstruction|
 |**c. 2920–2949 A.D.**|Permanent settlement around and within stable Labyrinth systems becomes widespread.|Grade-II Reconstruction|
+|**2941–2942 A.D.**|The Mantle Impact shifts the Teplo’s headwaters at [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/4. Oria/1. Subregions/1. Greater Oria/1. Settlements/02. Fallensky's Rest\|Fallensky’s Rest]] in 2941. Weeks later, in 2942, the downstream Teplo Reversal leaves [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/3. Western Cradle/1. Settlements/01. Riverbed City\|Riverbed City]]’s ravine dry.|Grade-II Reconstruction|
 |**2948 A.D.**|Several major surface populations formally relocate into regulated subterranean refuges.|Grade-I Anchor|
 |**2950 A.D.**|Guild charters, relic exchange, and organized descent become the foundation of reconstruction. The Age of Delving begins.|Grade-I Boundary|
 
@@ -332,6 +341,7 @@ It created the laws, classifications, and records by which delving became a civi
 |**c. 3020–3030 A.D.**|The Ministry of Delving Operations is formally constituted from Accord offices and regional guild authorities.|Grade-I Reconstruction|
 |**c. 3075 A.D.**|The first standardized Relic Classification System is adopted across Ministry territories.|Grade-II Reconstruction|
 |**3147 A.D.**|The **Codex of Breach Law** consolidates expedition licensing, containment protocols, and Labyrinth zoning.|Grade-I Anchor|
+|**3151 A.D.**|A wave of displacement known locally as the Pilgrimage brings thousands to [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/08. Ruby Bay#III. History\|Ruby Bay]] and drives the port’s expansion.|Grade-II Reconstruction|
 |**3197 A.D.**|The first verified observer-responsive Labyrinth formations are recorded.|Grade-I Anchor|
 |**c. 3230–3270 A.D.**|Public scry-relays, sponsored expeditions, and spectacle delving become increasingly common.|Grade-II Reconstruction|
 |**3292 A.D.**|The **Louvain Concordat** unifies the remaining Free Guild Accords beneath a republican Ministry-charter structure.|Grade-I Anchor|
@@ -366,6 +376,7 @@ The Labyrinths appear to have noticed.
 |**c. 3305–3320 A.D.**|International S-Class broadcasts and formal sponsorship markets become widespread.|Grade-II Reconstruction|
 |**c. 3324 A.D.**|Memory Binder certification is standardized for the extraction and sale of expedition recollections.|Grade-II Reconstruction|
 |**c. 3330 A.D. onward**|Public Registry Nodes and automated memory transcription expand through major Ministry districts.|Grade-II Reconstruction|
+|**c. 3333 A.D.**|The [[Aerathon - Eternal Labyrinths/II. The Living Atlas/07. Delving, Guilds & the Spectacle/V. Broadcasts, Audiences & Sponsorship/03. Live Bets & Fame Calculation#IV. Fame Calculation Overview\|Fame Engine]] enters broad commercial and guild use.|Grade-II Reconstruction|
 |**c. 3341 A.D.**|Beastfolk unions submit the first coordinated petition for legal Cognitive Autonomy and the right to unrecorded life.|Grade-II Reconstruction|
 |**c. 3350–3370 A.D.**|Mirror-Class events, stage-pattern architecture, and self-documenting breaches increase significantly.|Grade-I Reconstruction|
 |**c. 3362 A.D.**|The Arcane Breach Division formally adopts the **Mirror-Class** designation.|Grade-II Reconstruction|

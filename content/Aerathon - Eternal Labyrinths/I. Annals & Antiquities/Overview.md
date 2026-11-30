@@ -20,9 +20,7 @@ related:
 
 > _What survives is not always what happened. It is what someone considered worth preserving._
 
-The Annals preserve Aerathon's deep memory: vanished civilizations, disputed chronologies, foundational magic, historic institutions, and the remains of ages reconstructed from incomplete evidence.
-
-These records are the archive's best-supported interpretations, not unquestionable truth. Later discoveries may amend—or overturn—them.
+The Annals bring together what survives of vanished civilizations, disputed chronologies, foundational magic, and historic institutions. The records draw the best-supported account from incomplete evidence. Later discoveries can change that account.
 
 > [!note] Archival Guidance
 > Contradictions between Annals are preserved intentionally. Compare sources before treating any reconstruction as settled history.

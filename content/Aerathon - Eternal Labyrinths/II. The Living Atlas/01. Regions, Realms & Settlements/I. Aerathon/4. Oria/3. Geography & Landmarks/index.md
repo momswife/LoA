@@ -12,11 +12,11 @@ tags:
 
 # Geography & Landmarks of Oria
 
-This shelf maintains non-settlement features whose placement within Oria is supported by Aerathon records. Record order follows the supplied cartographic register after repeated markers, settlements, and cross-regional features are separated into their proper filings.
+This register lists the mapped geographic features and landmarks of Oria in cartographic order. Settlements and features shared with other regions appear in their own records. Repeated markers are listed once.
 
 ## Subregions
 
-These territories have their own compact shelves for overview, settlements, and localized life.
+Each of the subregions below has its own overview, settlement register, and account of local life.
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/4. Oria/1. Subregions/2. Vanlig/∅ Vanlig|Vanlig]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/4. Oria/1. Subregions/3. Strannik/∅ Strannik|Strannik]]
@@ -42,7 +42,7 @@ The current atlas authenticates the names, broad feature classes, and placement 
 | **Elkbrother Islands** | Island chain | Doloretsk stands on one island south of the Nattefrost. Coastlines, approaches, settlements, resources, jurisdiction, weather, and maritime hazards remain to be surveyed. |
 | **Shepka River** | River | Priozhevsky stands at its headwaters below Mountmirror. Source, course, tributaries, crossings, navigability, seasonal behavior, and relationships with nearby communities remain to be surveyed. |
 | **Kolamsk River** | River | Source, course, tributaries, crossings, navigability, seasonal behavior, and relationships with nearby Oric communities remain to be surveyed. |
-| **Fallensky Passage** | Passage | Course, maintained approaches, governing authorities, seasonal closures, traffic, and travel hazards remain to be surveyed. |
+| **Fallensky Pass** (Fallensky Passage) | Passage | The 2941 A.D. Mantle Impact carved the pass near [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/4. Oria/1. Subregions/1. Greater Oria/1. Settlements/02. Fallensky's Rest\|Fallensky’s Rest]]. Its course, maintained approaches, authority, seasonal closures, traffic, and travel hazards remain under survey. |
 | **Viskafold Delta** | River delta | Source system, course, tributaries, crossings, navigability, seasonal behavior, and relationships with nearby Oric communities remain to be surveyed. |
 | **Lyseer Bay** | Bay | Shores, depth, currents, inflows, navigation, resource use, seasonal conditions, and nearby communities remain to be surveyed. |
 | **Voyage End** | Island | The name does not establish a wreck, terminus, settlement, or travel prohibition. Survey work should establish coastline, routes, inhabitants, jurisdiction, weather, and the historical or practical origin of the name. |

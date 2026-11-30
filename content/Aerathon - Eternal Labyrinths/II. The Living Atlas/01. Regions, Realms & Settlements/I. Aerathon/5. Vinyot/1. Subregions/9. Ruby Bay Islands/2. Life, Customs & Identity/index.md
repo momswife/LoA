@@ -15,9 +15,7 @@ tags:
 
 ## Local Practice
 
-Repair yards at Ruby Bay distinguish a berth reservation from permission to leave a vessel indefinitely. Before festivals and busy trading periods, neighbors compare the coming work aloud so that profitable outside orders do not quietly consume every local repair space. No household is required to endorse the entire schedule merely because it attended.
-
-These practices belong to the communities and occupations described; they are not inherited traits or a rule for every resident.
+The island survey has yet to authenticate local customs. The repair yards and berth practices documented at the nearby mainland port belong to the [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/08. Ruby Bay#V. Economy|Ruby Bay city record]].
 
 ## Browse
 

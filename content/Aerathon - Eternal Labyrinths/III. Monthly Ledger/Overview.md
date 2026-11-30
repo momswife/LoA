@@ -33,7 +33,7 @@ Use these records to understand what is happening now—not what history will ev
 
 ## Browse the Monthly Ledger
 
-The [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/02. Event Calendar/01. Meadow Circuit — Next Opening Notice|Meadow Circuit advance notice]] provides a proposed next-opening program. Its unconfirmed scheduling illustrates why a Ledger notice's status must be read alongside its advertised events.
+The [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/02. Event Calendar/01. Meadow Circuit — Next Opening Notice|Meadow Circuit advance notice]] lists the proposed program for the next opening. Check the notice’s status and confirm the date and booking arrangements with the Ring Office before making plans.
 
 - [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/01. Bounties & Mission Board/index|Bounties & Mission Board]]
 - [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/02. Event Calendar/index|Event Calendar]]

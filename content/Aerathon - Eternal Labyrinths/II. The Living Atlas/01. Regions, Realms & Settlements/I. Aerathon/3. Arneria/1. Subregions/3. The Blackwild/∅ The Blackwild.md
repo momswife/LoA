@@ -18,11 +18,11 @@
 
 ## I. Overview
 
-Deep in the **Bat’yan basin of Arneria**, east of Fort Tawiran, spreads a rainforest that devours more than sunlight.  
-The **Blackwild** is the only known surface region where **infernal mana concentration exceeds planar bleed tolerance**, a wound in the jungle that festers with voices.
+At noon, the Mire of Eyes in the **Blackwild** reflects starlight. The Gloam Canopy blocks 99% of sunlight and refracts what little gets through into a deep violet haze. This rainforest lies in the **Bat’yan basin of Arneria**, east of [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/2. Bat'yan/1. Settlements/02. Fort Tawiran|Fort Tawiran]], the Causeway gate. It is the only known surface region where **infernal mana concentration exceeds planar bleed tolerance**.
 
-The Ministry classifies it as a **Type-Λ Demonic Persistence Zone**, permanently quarantined under the **Ring of False Blessings** — a radiant barrier maintained by the **Paladins of Dramphine**.  
-Within the ring, nothing holy remains uncorrupted for long.
+The Ministry classifies the Blackwild as a **Type-Λ Demonic Persistence Zone**. It remains permanently quarantined under the **Ring of False Blessings**, the radiant barrier maintained by the **Paladins of Dramphine**. Corruption soon reaches even holy things within the ring.
+
+The Causeway’s **Shield Ring** is the fortified line that predates this magical quarantine. The two defenses remain in use. Their precise overlap is still under survey.
 
 ---
 
@@ -33,8 +33,8 @@ Within the ring, nothing holy remains uncorrupted for long.
 |**The Ring of False Blessings**|Luminous perimeter ward forged from consecrated silver and demon ichor; emits hymnal radiance that lures intruders inward instead of repelling them.|
 |**The Gloam Canopy**|Triple-layer treetops blocking 99% of sunlight; leaves absorb and refract illumination into deep violet haze.|
 |**The Mire of Eyes**|Central bog whose surface mirrors starlight even at noon; motion beneath is constant but unidentifiable.|
-|**Bastion Tawiran**|Forward fortress of the Dramphine Order; coordinates all containment and pilgrimage interdiction.|
-Internal mapping impossible. The forest’s geometry folds under observation— compass bearings reverse, distances double, and auditory echo precedes its source.
+|**Bastion Tawiran**|Forward fortress of the Dramphine Order on the Blackwild approaches. It occupies a separate site from Fort Tawiran. Its exact location remains unconfirmed.|
+The forest’s geometry folds under observation. Compass bearings reverse, distances double, and echoes arrive before the sounds that make them. These changes make it impossible to map the interior.
 
 ---
 
@@ -43,11 +43,15 @@ Internal mapping impossible. The forest’s geometry folds under observation— 
 |**Date (A.D.)**|**Event**|**Summary / Impact**|
 |---|---|---|
 |**901**|First colonial expedition enters Bat’yan; entire company vanishes after 17 days.|Declared “Curse Zone.”|
-|**1655**|Manifestation of **Demon King Veyriss**, sealed by Saint Drumphine. Residual corruption births Blackwild.|Founding of Paladin Order.|
+|**1322**|The first Shield Ring works reinforce the Causeway against the curse zone.|Fortified defenses begin.|
+|**1479**|Kala’bil is founded as a permanent garrison.|Its garrison precedes the formal Paladin Order.|
+|**1655**|**Demon King Veyriss** manifests and is sealed by Saint Drumphine. The residual corruption transforms the older curse zone into the Blackwild.|The formal Paladin Order is founded.|
 |**2583**|Construction of Ring of False Blessings; five paladins consumed in reverse sanctification.|Barrier established.|
 |**3124**|“Night Without Stars.” Outer villages annihilated; infernal aurora visible over half of Arneria.|600+ dead.|
 |**3372**|Current Ring renewal; wards weaken by 17% due to mana recoil.|Level IV alert status.|
-Paladins report hearing hymns sung backward during maintenance rites — identical to Saint Drumphine’s recorded psalms inverted.
+Paladins report hearing hymns sung backward during maintenance rites. The dossier identifies what they heard as exact inversions of Saint Drumphine’s recorded psalms.
+
+[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/2. Bat'yan/1. Settlements/03. Kala'bil#III. History|Kala’bil’s history]] follows the Causeway defenses from the earlier curse zone to the founding of the Paladin Order.
 
 ---
 
@@ -60,7 +64,7 @@ Paladins report hearing hymns sung backward during maintenance rites — identic
 - **Delver Myth:** Those who enter seeking power find their reflection begging to leave long before they do.
     
 
-A yearly vigil, **the Emberfast**, burns black candles along the barrier, their smoke drawn inward and never seen again.
+At the yearly vigil called **the Emberfast**, people burn black candles along the barrier. The smoke is drawn inward and disappears from view.
 
 ---
 
@@ -84,17 +88,17 @@ A yearly vigil, **the Emberfast**, burns black candles along the barrier, their 
 ---
 ## VII. The Ring of False Blessings
 
-Originally a miracle of containment, the Ring has grown sentient resonance.  
-Each section hums a chord of perpetual penance — pleasant to the ear yet corrosive to virtue.  
-Paladins stationed within its light display symptoms of **halo-fatigue**: skin translucence, spontaneous bleeding of the eyes, and desire to “walk the song inward.”
+The Ring began as a miracle of containment. The dossier records that it later developed sentient resonance. Each section hums a chord of perpetual penance, pleasant to hear and corrosive to virtue. Paladins stationed within its light display symptoms of **halo-fatigue**: skin translucence, spontaneous bleeding of the eyes, and desire to “walk the song inward.”
 
-Renewal cycles now require external automatons; no human operator lasts beyond three iterations.
+Renewal now requires external automatons. No human operator lasts beyond three iterations.
 
 > _“The Ring blesses all who enter. None return unblessed.”_ — Paladin Reth Solmere, final log, 3372 A.D.
 
 ---
 
 ## VIII. Containment & Operations
+
+The Dramphinian Command Council at [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/2. Bat'yan/1. Settlements/03. Kala'bil#IV. Governance|Kala’bil]] oversees the containment effort. Bastion Tawiran directs field containment and pilgrimage interdiction. The Church of the Moon Wolf conducts ritual research at Kala’bil.
 
 - **Classification:** Level V Demonic Containment Zone (Highest).
     
@@ -136,15 +140,15 @@ Stored under Vault #66, Louvain Branch, triple seal of Vell, Korrin, and Daan.
 - **Strategic Significance:** Primary test site for Convergence countermeasures; infernal signatures useful for mirror-ward calibration.
     
 
-Recent deep-sound scans detect rhythmic pulses identical to Monster Meadows Rift hum at one-tenth tempo — suggesting sympathetic resonance between scars on opposite continents.
+The projected reactivation date predates the current revision. The dossier records no outcome for that forecast.
+
+Recent deep-sound scans have registered the same pattern of pulses as the Monster Meadows Rift hum, at one-tenth of its tempo. The match suggests the two sites may resonate with each other.
 
 ---
 
 ## XI. Summary
 
-The **Blackwild** endures as Aerathon’s living contradiction: a forest radiant with darkness.  
-It is both punishment and promise, proof that holiness unguarded becomes hunger.  
-The Ring still shines — and in its light, shadows bloom.
+The watch relies on a ward whose song wears down the paladins stationed in its light. The Ring still shines, and in its light, shadows bloom.
 
 ---
 

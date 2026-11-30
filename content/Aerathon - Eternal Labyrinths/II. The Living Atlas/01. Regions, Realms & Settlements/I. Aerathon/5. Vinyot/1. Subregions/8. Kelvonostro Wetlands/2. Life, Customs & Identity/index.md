@@ -15,7 +15,7 @@ tags:
 
 ## Local Practice
 
-Boat crews compare water marks at departure and arrival instead of assuming a familiar crossing has stayed the same. In exchanges involving Gonlaro and Landbridge, the observation is passed on with its time and route, not advertised as a forecast for the whole wetland. A person admitting uncertainty is still contributing useful knowledge.
+Boat crews compare water marks at departure and arrival instead of assuming a familiar crossing has stayed the same. On routes past Gonlaro and through Landbridge, the observation is passed on with its time and route, not advertised as a forecast for the whole wetland. A person admitting uncertainty is still contributing useful knowledge.
 
 These practices belong to the communities and occupations described; they are not inherited traits or a rule for every resident.
 

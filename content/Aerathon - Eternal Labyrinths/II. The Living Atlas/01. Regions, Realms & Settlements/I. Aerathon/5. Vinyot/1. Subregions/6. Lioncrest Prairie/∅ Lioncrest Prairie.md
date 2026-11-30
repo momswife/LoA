@@ -33,7 +33,7 @@ No settlement, local authority, or distinct body of custom has yet been authenti
 
 ## IV. Present Record
 
-Future work should establish boundaries, travel conditions, settlement relationships, authority, livelihood, and locally specific identity without importing descriptions from the source map.
+A field survey is still needed to establish the prairie’s boundaries, travel conditions, settlements, and local authority, as well as how people in the area earn a living and identify their communities.
 
 ## Browse the Subregion
 

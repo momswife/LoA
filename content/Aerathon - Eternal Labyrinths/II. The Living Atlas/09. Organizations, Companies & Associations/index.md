@@ -39,4 +39,4 @@ Personal biographies of leaders and members whose principal role lies outside pr
 - Networks and technical systems such as the Grand Scrying Network belong in [[Aerathon - Eternal Labyrinths/II. The Living Atlas/06. Magic, Technology & Infrastructure/index|Magic, Technology & Infrastructure]]; the organizations that own, regulate, or contest them receive their own filings where appropriate.
 - Developing operations, rumors, and recent changes belong in [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/03. Faction Activity Reports/index|Faction Activity Reports]], with links back to the stable organization record.
 
-When a body crosses several shelves, keep one canonical profile under its dominant purpose and link its secondary roles rather than duplicating the record.
+Look for each organization under its main work. Where its other roles are relevant, links lead back to the same profile.

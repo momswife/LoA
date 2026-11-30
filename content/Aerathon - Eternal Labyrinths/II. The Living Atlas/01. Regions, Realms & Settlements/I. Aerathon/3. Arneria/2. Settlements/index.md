@@ -32,7 +32,7 @@ This is the complete Arnerian civic register. Every canonical settlement article
 
 ## 3. The Blackwild
 
-[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/3. The Blackwild/1. Settlements/index|Open the The Blackwild settlement register.]]
+[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/3. The Blackwild/1. Settlements/index|Open the Blackwild settlement register.]]
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/3. The Blackwild/1. Settlements/01. Kal'oro Grove|Kal'oro Grove]]
 

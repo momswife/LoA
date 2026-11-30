@@ -68,15 +68,13 @@ The surrounding divisions answer different questions.
 - [[Brethren Peoples & Traditions]] and [[Beastfolk Kinships]] record broad cultural systems that no founder or institution can own.
 - [[06. Relics, Ruins, & Archaeological Records|Relics, Ruins, & Archaeological Records]] records the material objects and sites attributed to them.
 
-Section 05 owns the **actor and the durable body**.
+The records here follow the people who shaped events and the institutions, houses, and lineages that carried their authority or practices forward.
 
 The [[The Bell-Crown of Louvain|Bell-Crown of Louvain]] explains a civilization. [[Queen Maelis Bell-Born]] examines the person used to explain its beginning. [[The Bell-Born Dynasty]] examines how later heirs converted her coronation into inherited authority.
 
 [[The Age of Embers]] supplies the chronology of Ember society. [[The Ember Collegia]] explains the organization by which schools, workshops, and craft houses acted together. [[Cael Emberwright]] examines the public founder whose name became inseparable from its promises.
 
-Useful overlap is expected.
-
-Duplicate ownership is not.
+The records overlap where a person’s choices or an institution’s work help explain the history around them.
 
 ---
 

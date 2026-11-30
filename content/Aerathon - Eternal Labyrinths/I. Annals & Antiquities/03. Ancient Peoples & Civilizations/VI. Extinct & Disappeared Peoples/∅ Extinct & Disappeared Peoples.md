@@ -27,7 +27,7 @@ Both conclusions remain subject to revision. Labyrinth recurrence, altered geogr
 ## II. Current Records
 
 - [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/03. Ancient Peoples & Civilizations/VI. Extinct & Disappeared Peoples/01. Glassfolk|Glassfolk]] — a crystalline people associated with Porta Strega whose surviving record centers upon photomantic transformation and the Shatterfall.
-- [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/03. Ancient Peoples & Civilizations/VI. Extinct & Disappeared Peoples/02. Moonstalkers|Moonstalkers]] — a nocturnal people of the Blackwild whose disappearance is remembered as the Long Waning.
+- [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/03. Ancient Peoples & Civilizations/VI. Extinct & Disappeared Peoples/02. Moonstalkers|Moonstalkers]] — a nocturnal people of the forest now called the Blackwild. Their disappearance is remembered as the Long Waning.
 - [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/03. Ancient Peoples & Civilizations/VI. Extinct & Disappeared Peoples/03. The Pale Kith|The Pale Kith]] — a subterranean people reconstructed through the remains and records of the Under-Veins.
 - [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/03. Ancient Peoples & Civilizations/VI. Extinct & Disappeared Peoples/04. The Wyrm-Choir of Namira|Wyrm-Choir of Namira]] — a deep-ocean culture whose history was inseparable from leviathanic song.
 

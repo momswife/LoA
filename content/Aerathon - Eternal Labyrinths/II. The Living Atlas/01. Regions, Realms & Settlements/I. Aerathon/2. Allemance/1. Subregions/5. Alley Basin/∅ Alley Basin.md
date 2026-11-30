@@ -17,7 +17,7 @@ facts:
 
 # Alley Basin
 
-**Alley Basin** is a confirmed subregion of [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/∅ Allemance|Allemance]]. Its most thoroughly authenticated location is Symphony Canyon, where the Basin breaks into a resonant ravine south of Mansque and Fort Kingsfang.
+**Alley Basin** is a subregion of [[Allemance]] that takes in Symphony Canyon and the settlements and countryside beyond its watershed. The canyon itself is a resonant ravine south of Mansque and Fort Kingsfang.
 
 ## I. Subregional Snapshot
 
@@ -27,12 +27,12 @@ facts:
 | Feature class | Basin subregion |
 | Principal known site | Symphony Canyon |
 | Known waters | Veyra, Salend, and Dourin confluence |
-| Settlement status | No named settlement confirmed within the Basin proper |
+| Settlement status | Fort Kingsfang, Goldentide, and Mansque filed here; their relation to the watershed remains under survey |
 | Research status | Preliminary |
 
 ## II. Geographic Orientation
 
-The authenticated record begins at the three-river confluence within Symphony Canyon. The precise watershed, ridge boundaries, roads, and relationship to neighboring Allemantic waterways remain under survey.
+The **Symphony Canyon watershed** is the land that drains to the three-river confluence. Its limits and connections to neighboring waterways remain under survey. The [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/5. Alley Basin/1. Settlements/index|settlement register]] covers the broader subregion and includes Fort Kingsfang, Goldentide, and Mansque.
 
 ## III. Local Significance
 
@@ -40,7 +40,7 @@ The Basin's best-known public life is concentrated at the Canyon: Bardic Evermee
 
 ## IV. Current Filing Priorities
 
-Future work should establish the Basin's boundary, confirm any resident communities, distinguish civic sites from specialist institutions, and connect its river system to Allemance's maintained geography without importing unsupported source-map lore.
+Surveyors still need to trace the rivers and establish which parts of the subregion drain into Symphony Canyon. The settlement register distinguishes resident communities from specialist institutions.
 
 ## V. Maintained Local Geography
 
@@ -50,12 +50,12 @@ Alley Basin is a confirmed Allemantic subregion whose detailed limits remain und
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/3. Geography & Landmarks/13. Symphony Canyon|Symphony Canyon]] — the ravine formed where the Basin breaks open south of Mansque and Fort Kingsfang.
 
-At the canyon, the Veyra, Salend, and Dourin rivers converge in a harmonic 3:2:1 flow. Their dedicated river records have not yet been established, so the names remain indexed here without speculative links.
+At the canyon, the Veyra, Salend, and Dourin rivers converge in a harmonic 3:2:1 flow. Their courses beyond the canyon have yet to be documented in separate river records.
 
 ## Open Filing Questions
 
-- Which ridges, drainage boundaries, and roads define the Basin?
-- Does the mapped subregion extend beyond the Symphony Canyon watershed?
+- Which ridges and roads mark the edges of the subregion?
+- Which parts of the subregion lie within the Symphony Canyon watershed?
 - Which nearby Allemantic rivers feed or bypass its authenticated confluence?
 
 ## Browse the Subregion

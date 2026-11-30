@@ -12,7 +12,7 @@ tags:
 
 # Geography & Landmarks of Vinyot
 
-This shelf maintains non-settlement features whose placement within Vinyot is supported by Aerathon records. Record order follows the supplied cartographic register after repeated markers, settlements, and cross-regional features are separated into their proper filings.
+This shelf follows the cartographic register for features located in Vinyot. Settlement records and cross-regional features have their own listings.
 
 ## Subregions
 

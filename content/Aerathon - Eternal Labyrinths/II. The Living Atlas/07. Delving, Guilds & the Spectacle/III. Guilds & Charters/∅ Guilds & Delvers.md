@@ -36,8 +36,7 @@ From the ashes of the Collapse came the Guilds—born not from faith, but from n
 The **Free Guild Accords (2980 A.D.)** formalized delving as sanctioned enterprise, transforming chaos into vocation.  
 Today, guilds define Aerathon’s economy and identity: explorers, merchants, scholars, and performers unified under a single obsession—the labyrinths.
 
-Every delver, whether saint or scoundrel, operates beneath a guild crest.  
-Some answer to the Ministry’s call for order; others answer only to ambition.
+Guilds give many delvers a crest and a regular source of work. Independent delvers can seek licenses of their own.
 
 ---
 
@@ -66,9 +65,7 @@ Their purpose is civic: to keep exploration open to every race and creed, and to
 
 ### Private Charter Guilds
 
-Private guilds operate autonomously under the Charter but beyond Ministry sponsorship.  
-They finance their own expeditions, choose their members, and answer only to the labyrinths and their ledgers.  
-While bound by law, they are **not bound by ethics**—a freedom both envied and feared.
+Private guilds finance their own expeditions and choose their members. Their licensed delvers remain subject to the Charter and the Ethical Delving code. Compared with sponsored guilds, private guilds have more discretion over their reports, trade, and broadcasts.
 
 Private guilds may:
 
@@ -102,7 +99,7 @@ The [[Aerathon - Eternal Labyrinths/II. The Living Atlas/07. Delving, Guilds & t
 ### The Free Company of Louvain _(MDO-Sponsored / Concordant Order)_
 
 The Free Company stands as the Ministry’s hand, heart, and hallway light.  
-Founded during the first decade of the Age of Delving, it trains every novice delver in Charter Law and survival craft.  
+Founded during the first decade of the Age of Delving, it trains novice delvers in Charter Law and survival craft.
 Its headquarters, the **Hall of Orientation**, doubles as academy and pilgrimage site—walls carved with every oath ever sworn into the Archive.  
 
 _“To descend for all, not for oneself.”_ — Guild Motto
@@ -111,7 +108,7 @@ _“To descend for all, not for oneself.”_ — Guild Motto
 
 ### The Argent Banner _(Private Charter Guild)_
 
-The Argent Banner prizes **purity of record over allegiance**.  
+The Argent Banner presents itself as loyal to the record above any patron.
 Its delvers wear mirrored cloaks and vow to recover truth—be it relic or crime—no matter who owns it.  
 They act as impartial mercenaries of discovery, selling verified truths to the highest bidder or the most righteous cause.  
 They are lawful, precise, and politically uncontrollable.  
@@ -151,12 +148,7 @@ Only the **Free Company** holds the title _Ministerial Ally_, granted perpetual 
 
 ## VI. Guild Culture in the Age of Spectacle
 
-In modern Aerathon, delving is **public theatre**.  
-Scry-feeds broadcast live expeditions; guilds trade fame as currency.  
-The Free Company’s humanitarian delves are civic holidays.  
-The Argent Banner’s legal exposés topple corrupt nobles.  
-The Crimson Reavers’ blood-matches sell out amphitheatres.  
-Each defines virtue differently—service, truth, or power—but all sustain the labyrinthic economy that keeps Aerathon alive.
+Crowds follow live expeditions on scry-feeds, where guilds trade fame as currency. The Free Company’s humanitarian delves are civic holidays. The Argent Banner’s legal exposés topple corrupt nobles, and the Crimson Reavers’ blood-matches sell out amphitheatres. The three prize service, truth, and power respectively, and all sustain the labyrinthic economy that Aerathon depends on.
 
 ---
 

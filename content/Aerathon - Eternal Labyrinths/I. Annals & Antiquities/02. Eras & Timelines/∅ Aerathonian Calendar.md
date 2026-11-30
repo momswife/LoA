@@ -187,7 +187,7 @@ These associations are customary rather than universally binding.
 
 Essential Ministry services continue throughout the Knot. Arcane Breach response, emergency healing, active expedition support, rail control, and containment offices observe rotating schedules rather than a shared day of rest.
 
-In some Beastfolk communities, the Knot is treated not as six separate days, but as a single repeating ritual: departure, remembrance, defense, struggle, exchange, and return.
+Some Beastfolk communities observe the six days of a Knot as one recurring ritual of departure, remembrance, defense, struggle, exchange, and return.
 
 The Ministry recognizes both interpretations.
 
@@ -223,11 +223,7 @@ Local names such as **Dawnturn**, **Highturn**, **Duskturn**, and **Veilturn** r
 
 Words such as **moment**, **breath**, **bell**, and **watch** remain acceptable in ordinary speech but have no fixed legal duration unless explicitly defined.
 
-A **Turn** is a division of a Span.
-
-A **Knot** is the six-day week.
-
-This distinction is mandatory in Ministry records.
+Ministry records must distinguish a **Turn**, a division of a Span, from a **Knot**, the six-day week.
 
 ---
 
@@ -312,7 +308,7 @@ A standard entry may read:
 > **Biological Duration:** approximately 8 Turns  
 > **Recorded Differential:** +8 Interior / +5 Biological
 
-A discrepancy does not automatically indicate fraud, enchantment, or false memory. It does require review.
+A discrepancy requires review. Fraud, enchantment, and false memory are possibilities to investigate.
 
 Licensed expeditions entering Drift-active zones must carry at least two independent chronometric instruments. Standard equipment may include:
 
@@ -357,7 +353,7 @@ The **Day of First Descent** does not commemorate the earliest known proto-Labyr
 
 It commemorates the earliest descent for which the Ministry possesses a continuous and defensible record.
 
-Restricted delving dates are not permanently fixed. The Chronometric Inquiry Office and Arcane Breach Division issue annual advisories based upon:
+Restricted delving dates can change from year to year. The Chronometric Inquiry Office and Arcane Breach Division issue annual advisories based upon:
 
 - eclipses;
     
@@ -412,9 +408,7 @@ The archive’s duty is to make records comparable without stripping them of mea
 
 When a regional date and a Ministry conversion contradict one another, both should remain in the record until stronger evidence justifies preference.
 
-Contradiction is not always error.
-
-Sometimes it is the only surviving evidence that time behaved differently there.
+When accounts contradict each other, the discrepancy can be the only surviving evidence that time behaved differently there.
 
 ---
 

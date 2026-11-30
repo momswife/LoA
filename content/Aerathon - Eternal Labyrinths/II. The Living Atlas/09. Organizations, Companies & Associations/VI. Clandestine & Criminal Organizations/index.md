@@ -14,7 +14,7 @@ tags:
 
 This shelf records criminal syndicates, smuggling networks, secret societies, covert cells, and other enduring organizations whose operations or membership are substantially concealed.
 
-Public filings should distinguish verified structure from allegation and must not expose restricted campaign truth merely because it is known elsewhere in the archive.
+Public filings distinguish verified information about a group's organization from allegations. Restricted information remains outside the public filing.
 
 ## Filed Organizations
 

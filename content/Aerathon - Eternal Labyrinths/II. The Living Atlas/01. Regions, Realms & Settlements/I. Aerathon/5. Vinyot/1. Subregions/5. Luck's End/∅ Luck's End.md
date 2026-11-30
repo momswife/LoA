@@ -27,7 +27,7 @@ facts:
 
 ## II. Setting & Boundaries
 
-The Ministry has not authenticated an Aerathon-specific origin for the name. Survey work should establish its borders, local usage, safe approaches, ecology, and whether the designation refers to one forest or a broader tract.
+The Ministry has yet to establish where the name comes from. Survey work should establish its borders, local usage, safe approaches, ecology, and whether the designation refers to one forest or a broader tract.
 
 ## III. Historical or Local Character
 

@@ -40,7 +40,7 @@ Current filings associate the Beylik with direct state cities, old rewarded fami
 
 ## IV. Current Filing Priorities
 
-The next revision must reconcile boundaries, ruling offices, subject settlements, route control, and the term's relationship to Bat'yan and the wider Arnerian government. Until then, this folder separates authenticated relationships from open questions.
+The archive still needs to establish where the boundaries lie, which offices govern which settlements and routes, and how those responsibilities relate to Bat'yan and the wider Arnerian government.
 
 ## V. Maintained Local Geography
 

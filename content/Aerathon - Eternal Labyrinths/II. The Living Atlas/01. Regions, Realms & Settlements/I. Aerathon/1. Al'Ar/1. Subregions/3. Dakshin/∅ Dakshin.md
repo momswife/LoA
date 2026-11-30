@@ -18,7 +18,7 @@ facts:
 
 ## II. Current Assessment
 
-No inherited description is treated as Aerathon canon. Survey priorities are coastal access, weather exposure, settlement, resource use, and regional affiliation.
+Older descriptions await corroboration. Surveyors still need to establish coastal access, weather exposure, settlement, resource use, and regional affiliation.
 
 ## Browse the Subregion
 

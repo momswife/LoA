@@ -66,7 +66,7 @@ Coastal boundaries are commercial as often as political. A harbor's effective re
 ## III. Subregions, Routes & Named Features
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/∅ Greater Vinyot|Greater Vinyot]] holds the league's general territory and settlements not assigned to a narrower named landscape.
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/2. Tresoli Isles/∅ Tresoli Isles|Tresoli Isles]] maintain the named island group and the surface approaches to neighboring [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]] without assigning the submerged city to Vinyot before that relationship is resolved.
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/2. Tresoli Isles/∅ Tresoli Isles|Tresoli Isles]] maintain the named island group and the surface approaches to [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]], which lies within the isles’ maritime extent. The city retains its Al’Ari civic affiliation and filing.
 - The [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/∅ Fortunata Hills|Fortunata Hills]] form a mineral-rich highland buffer around Malarthain and the Betemere approaches.
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/4. Procone Woods/∅ Procone Woods|Procone Woods]], [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/5. Luck's End/∅ Luck's End|Luck's End]], [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/6. Lioncrest Prairie/∅ Lioncrest Prairie|Lioncrest Prairie]], and [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/7. Vincitri Prairie/∅ Vincitri Prairie|Vincitri Prairie]] distinguish the forest, wildland, and prairie interiors.
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/8. Kelvonostro Wetlands/∅ Kelvonostro Wetlands|Kelvonostro Wetlands]], [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/9. Ruby Bay Islands/∅ Ruby Bay Islands|Ruby Bay Islands]], and [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/10. Calorwood/∅ Calorwood|Calorwood]] maintain the wetland, island, and forest registers. The former Southwind Expanse filing has been retired; Southwinds remains a settlement of Greater Vinyot.
@@ -92,7 +92,7 @@ Vinyot's settlement system is deliberately varied. Some cities control infrastru
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/03. Dungeon Town\|Dungeon Town]] | Semi-permanent expedition market above a persistent Labyrinth |
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/7. Vincitri Prairie/1. Settlements/01. Arloris\|Arloris]] | Fishing and pearl-farming communities around Amicia Bay |
 
-Bella Madre, Gonlaro, Malarthain Stronghold, Porta Strega, Ruby Bay, Southwinds, Verglass, and Wingsmeet complete the current fourteen-settlement register.
+Bella Madre, Gonlaro, Malarthain Stronghold, Porta Strega, Ruby Bay, Southwinds, Verglass, and Wingsmeet also appear in the settlement register.
 
 ## V. Government, Law & Authority
 
@@ -156,7 +156,7 @@ Dole's recognition as capital gave the region an administrative and diplomatic c
 
 Vinyot's public stability depends on functioning infrastructure and confidence that agreements will be honored. That makes concealed maintenance failures, unpayable obligations, and disruptions to major routes political threats as well as economic ones.
 
-Current localized concerns include unexplained activity beneath **Amicia Bay**, the persistent and unstable Labyrinth beneath **Dungeon Town**, and the continuing need to distinguish Dole's regional coordinating authority from its absolute baronic rule at home. Registry work should also expand preliminary settlements without importing claims from legacy source material.
+Current localized concerns include unexplained activity beneath **Amicia Bay**, the persistent and unstable Labyrinth beneath **Dungeon Town**, and the continuing need to distinguish Dole's regional coordinating authority from its absolute baronic rule at home. The archive still needs fuller surveys of settlements known chiefly from older maps.
 
 ## Related Records
 

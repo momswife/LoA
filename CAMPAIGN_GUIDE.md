@@ -6,6 +6,33 @@ The notebook is outside the site's `content/` input directory and is ignored by 
 
 ## Capture and connect
 
+### Notebook structure and authority
+
+Keep the reusable workflow in this guide and the blank [campaign templates](campaign-templates/README.md). Keep actual campaign records under `private/campaign/`; neither location belongs in website navigation or `content/`.
+
+The local notebook uses these entry points:
+
+- `START HERE.md`: dashboard and links to the current state, plots, characters, and sources.
+- `Current State.md`: last confirmed position, what has happened, and the next unresolved action.
+- `Sessions/`: accounts of played events; use an undated checkpoint when the session date is unknown.
+- `Plots/`: maintained arc records and clearly labeled encounter proposals.
+- `Characters/`: established facts, character knowledge, relationships, and pending reveals.
+- `Decisions.md`: accepted decisions, superseded alternatives, and unresolved choices.
+- `Sources/`: source register and preserved private handouts or prophecies.
+- `Inbox.md` and `Wiki Candidates.md`: uncategorized notes and separately authorized public adaptations.
+
+For campaign work, start with `Current State.md`, then the relevant plot and decision records. The GM's explicit decisions supersede older working drafts for play. Record any conflict with published lore privately; campaign changes do not silently rewrite the public wiki. An assistant suggestion remains **Proposed** until the GM adopts it. Distinguish **Played**, **Established (GM truth)**, **Proposed**, **Superseded**, and **Unresolved** rather than merging them into one chronology.
+
+After a session, update the session account, current position, affected characters, plot state, and decisions together. Preserve the distinction between what players learned and unrevealed GM truth. Do not advance an encounter simply because it was drafted. Record unknown session dates and in-world dates as unknown.
+
+For private map planning, reference the existing marker number and ID from the site's location source. Store secret entrances, locks, clue routes, and consequences only in the notebook. Do not add secret map fields, public quest hooks, backlinks, or private-file links to the website.
+
+### Start a notebook on a fresh checkout
+
+Create `private/campaign/` and the entry points above, then copy the relevant blank templates into its subfolders. These are authoring templates, not automatic imports: leave unknown fields unknown and add only supported campaign facts. If a notebook already exists, preserve it and update it in place. Cloud documents and source PDFs remain references unless the user explicitly requests changes to them.
+
+Before finishing an update, check private links, review the changed records, and run `git check-ignore --no-index --verbose "private/campaign/Current State.md"`. Confirm no campaign records are tracked and no website files were modified. Git ignores the notebook, so its contents require a separate private backup.
+
 1. Paste rough notes into `private/campaign/Inbox.md`, or copy a template into Sessions, Characters, or Plots.
 2. Record what happened separately from rumors, player interpretations, and future plans. Use real session dates and in-world dates as separate fields; leave unknown dates unknown.
 3. Link recurring characters, places, and plot threads. Include exact public wiki paths when useful; links can point from private notes to public pages, never back from the website into private notes.

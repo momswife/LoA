@@ -12,11 +12,11 @@ tags:
 
 # Geography & Landmarks of Arneria
 
-This shelf maintains non-settlement features whose placement within Arneria is supported by Aerathon records. Record order follows the supplied cartographic register after repeated markers, settlements, and cross-regional features are separated into their proper filings.
+This register lists the mapped geographic features and landmarks of Arneria in cartographic order. Settlements and features shared with other regions appear in their own records. Repeated markers are listed once.
 
 ## Subregions
 
-These territories have their own compact shelves for overview, settlements, and localized life.
+Each of the subregions below has its own overview, settlement register, and account of local life.
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/2. Bat'yan/∅ Bat'yan|Bat'yan]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/3. The Blackwild/∅ The Blackwild|The Blackwild]]

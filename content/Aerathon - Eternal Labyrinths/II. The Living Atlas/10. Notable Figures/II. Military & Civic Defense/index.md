@@ -16,7 +16,7 @@ These profiles concern people known for command, protection, and emergency servi
 
 ## Filed Profiles
 
-Profiles are listed alphabetically by their displayed personal names; file identifiers remain stable.
+Profiles are listed by name.
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/10. Notable Figures/II. Military & Civic Defense/01. Anya Lykoi|Anya Lykoi]] — Chikitu battle master and Field Chair of the Hearthward Compact.
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/10. Notable Figures/II. Military & Civic Defense/03. Gutsy|Gutsy]] — murine MDO agent recruiting assistance for the northern emergency.

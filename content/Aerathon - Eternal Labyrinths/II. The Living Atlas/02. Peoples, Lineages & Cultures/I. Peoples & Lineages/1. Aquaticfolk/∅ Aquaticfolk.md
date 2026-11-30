@@ -26,7 +26,7 @@ Placement follows the **Dominant Domain Standard**. A lineage belongs among Aqua
 
 Amphibious edge cases are assigned according to the domain carrying the greater bodily and historical consequence. A lineage may not be registered simultaneously beneath multiple Folk classifications.
 
-It does not include every person capable of swimming.
+Swimming alone does not qualify a person as Aquaticfolk.
 
 An Anatid, Pelagid, Otter Laetine, or Limnid may spend much of their life in water without being Aquaticfolk. A magically altered Brethren diver does not become Aquaticfolk through adaptation alone. Conversely, an Aquaticfolk person raised inland does not lose their lineage because they rarely enter natural water.
 
@@ -78,27 +78,11 @@ For many Aquaticfolk, direction is relational:
 - Toward shelter
 - Toward the remembered route
 
-This does not make fixed maps useless.
-
-It means no map is complete without condition.
+Fixed maps still help, but Aquaticfolk also need to know the conditions along the route.
 
 ### Bodies of Water, Bodies in Water
 
-Aquaticfolk bodies vary more dramatically than most folk classifications.
-
-Some breathe air and must surface.
-
-Some breathe water and require accommodation on land.
-
-Some move naturally in both.
-
-Some tolerate tremendous pressure.
-
-Some are harmed by it.
-
-Some possess legs, others fins, tentacles, broad tails, webbed limbs, flexible mantles, or magically supported humanoid postures.
-
-There is no universal Aquaticfolk body and no single aquatic way of life.
+Aquaticfolk bodies vary more than those of most other folk classifications. Some people breathe air and must surface, some breathe water and need accommodation on land, and some move naturally in both environments. Pressure that one Aquaticfolk body can withstand may injure another. Aquaticfolk may have legs, fins, tentacles, broad tails, webbed limbs, flexible mantles, or magically supported humanoid postures. Their ways of life are as varied as their bodies.
 
 ### Aquatic Does Not Mean Oceanic
 
@@ -422,11 +406,7 @@ Al’Ar contains Aerathon’s densest concentration of surface-integrated Aquati
 
 Island channels, storm coasts, reef cities, fleets, performance routes, and rebuilding traditions create constant contact among aquatic and landbound peoples.
 
-Al’Ari law recognizes many amphibious districts in which the water column, surface platform, and shore are governed together.
-
-The system is imperfect.
-
-It is nevertheless the model most often studied elsewhere.
+Al’Ari law recognizes many amphibious districts in which the water column, surface platform, and shore are governed together. The system has its flaws and is still the model most often studied elsewhere.
 
 ---
 
@@ -434,9 +414,7 @@ It is nevertheless the model most often studied elsewhere.
 
 The [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/II. The Hidden Planes/04. The Shattersea|Shattersea]] occupies a complicated place in Aquaticfolk memory.
 
-Some communities understand it as a wounded sea.
-
-Others regard it as an origin, frontier, prison, divine scar, or expanding danger. Deep routes connected to the plane have altered pressure, migration, magic, and species across Aerathon.
+Some communities understand it as a wounded sea. Others regard it as an origin, frontier, prison, divine scar, or expanding danger. Deep routes connected to the plane have altered pressure, migration, magic, and species across Aerathon.
 
 Shattersea-born creatures are not automatically Aquaticfolk.
 

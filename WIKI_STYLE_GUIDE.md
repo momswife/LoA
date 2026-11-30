@@ -277,6 +277,16 @@ or preserved from the source.
   specificity. Improve clarity without flattening the setting into sterile documentation.
 - Formal records should be measured, evidence-aware, and conscious of institutional limits. Dialogue
   and quotations should sound natural when spoken aloud.
+- Open with a fact that belongs to the subject. For a settlement, show how the place shapes a task
+  people do. For magic, explain what a practitioner can do, what limits it, and who feels the cost
+  when the record supports those details.
+- Let the source shape the voice. An Annals scholar can explain why two witnesses disagree. An Atlas
+  compiler can tell a traveler what to expect. A Ledger notice should make clear what happened, who
+  reported it, and what a reader can do with the information.
+- Give repeated contrasts, strings of abstract nouns, and sweeping conclusions a second look. A
+  closing paragraph earns its place when it leaves the reader with a detail or consequence the
+  opening has yet to establish. Keep distinctive sayings and institutional distinctions where they
+  carry meaning.
 - Use established canonical terms and capitalization: named institutions, eras, Labyrinths, Winds, and
   formal systems are proper nouns; generic descriptors are not.
 - Spell out an institution on first use before its abbreviation unless the audience and format make the

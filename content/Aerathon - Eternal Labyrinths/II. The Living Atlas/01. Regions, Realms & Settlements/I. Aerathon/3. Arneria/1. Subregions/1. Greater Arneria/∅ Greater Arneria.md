@@ -31,7 +31,7 @@ The boundary of Greater Arneria is archival rather than a claim that every remai
 
 ## III. Historical or Local Character
 
-This shelf gives settlements outside the narrower named subregions a shared navigational home while leaving their distinct histories and personalities intact. Common regional practices belong in Arneria's life register; genuinely local practice belongs here or in the relevant settlement article.
+This register lists the settlements without a more local filing. It and the individual settlement records describe customs particular to those places. Practices shared more widely appear in Arneria's life register.
 
 ## IV. Authority & Present Conditions
 

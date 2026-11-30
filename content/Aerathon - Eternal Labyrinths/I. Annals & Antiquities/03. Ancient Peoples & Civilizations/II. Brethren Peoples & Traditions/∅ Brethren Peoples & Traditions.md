@@ -175,9 +175,7 @@ No Brethren people expressed these inheritances in the same way.
 
 An elven memory office might be held for centuries. A human civic office might be remade within a generation. A dwarven craft office might attach authority to a tool, forge, or unfinished work rather than a building or title.
 
-The inheritance was shared.
-
-Its forms were not.
+Brethren peoples shared this inheritance and carried it forward in different ways.
 
 ---
 
@@ -240,7 +238,7 @@ They were participants in the same ancient world and co-authors of many works la
 
 ## IX. Archival Structure
 
-The planned records within this section proceed from shared origin toward increasingly specific cultural history:
+The records in this section trace the Brethren from shared origins to particular peoples and practices:
 
 1. [[The First Brethren]] — the earliest communities after creation and the evidence separating cultural history from origin myth.
 2. [[Human Peoples & Early Kingdoms]] — human diversity before later kingdoms treated humanity as the default Brethren experience.
@@ -251,7 +249,7 @@ The planned records within this section proceed from shared origin toward increa
 7. [[Education, Craft & Civic Life]] — schools, workshops, recordkeeping, public works, and the transmission of knowledge.
 8. [[Brethren Relations with Beastfolk]] — cooperation, conflict, legal classification, cultural exchange, and repair.
 
-The [[The Ember Collegia|Ember Collegia]] are filed as an institution rather than a people. Their influence upon education and craft will be summarized in the relevant cultural record.
+The [[The Ember Collegia|Ember Collegia]] have their own institutional history. _Education, Craft & Civic Life_ examines their influence on teaching and craft.
 
 The [[Pilgrims of the Three Lanterns]] are likewise filed as an interpeoples institution. Their road customs belong to Brethren history, Beastfolk history, and shared custom without being reducible to any one of them.
 

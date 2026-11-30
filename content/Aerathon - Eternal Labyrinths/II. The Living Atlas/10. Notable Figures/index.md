@@ -16,7 +16,7 @@ This section is the home for individual profiles of important people whose princ
 
 ## Categories of Public Life
 
-The following categories define the filing scheme. Category folders are opened when individual profiles are ready; this index provides orientation while the collection grows.
+These sections group people by the work or office for which they are best known. A section opens when its first profiles are ready.
 
 | Category | People filed here |
 | --- | --- |
@@ -48,7 +48,7 @@ Both have delved in response to threats to surrounding communities. Their profil
 
 ## Filing Boundaries
 
-Keep one canonical personal profile, categorized by the person's principal established role. Cross-link secondary roles from the relevant institutions, settlements, and subject indexes. A ruler who practices magic belongs with political figures when their importance rests on governing; an inventor who serves on a council may still belong with scholarship and invention.
+Each person has one profile under their principal established role. Institutions, settlements, and subject indexes may also link to that profile. A ruler who practices magic appears with political figures when their importance rests on governing. An inventor who serves on a council may still appear with scholarship and invention.
 
 A person's biography and the record of their office, house, faith, or organization have different subjects. Institutional records retain mandates, succession rules, structures, and collective history; personal profiles contain individual character, relationships, career, and accomplishments.
 

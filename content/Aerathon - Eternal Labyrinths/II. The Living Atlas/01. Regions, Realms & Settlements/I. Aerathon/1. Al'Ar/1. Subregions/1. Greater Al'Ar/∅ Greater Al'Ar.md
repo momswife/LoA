@@ -31,7 +31,7 @@ The boundary of Greater Al'Ar is archival rather than a claim that every remaini
 
 ## III. Historical or Local Character
 
-This shelf gives settlements outside the narrower named subregions a shared navigational home while leaving their distinct histories and personalities intact.
+This register brings together settlements outside Al'Ar's named island subregions. Each has its own history and local authority.
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]] lies below the distant Tresoli Shelf. Its presence here records a strong Al'Ari cultural affiliation, not an authenticated Al'Ari territorial claim.
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/02. Neraval|Neraval]] lies beneath the shared Kandela–Aurica passage and maintains refuge, rescue, and deep-navigation infrastructure for the inner circuit.

@@ -90,17 +90,13 @@ This does not mean all Beastfolk live in rural clans or worship the Old Court.
 
 An urban Murine barrister may understand case law as a maze maintained for everyone who must pass through it. A Vinyoti Feline broker may treat a contract as a territorial boundary. An Oric Ligonine engineer may express ancestral obligation through the safe maintenance of tunnels. A Tenebrine performer may preserve a neighborhood’s history through jokes that outsiders mistake for disposable entertainment.
 
-The relationship changes.
-
-The expectation that life is connected to other life remains.
+These communities practice kinship in different ways. Each takes stock of lives its decisions will affect.
 
 ---
 
 ## III. Classification and Its Discontents
 
-Modern Beastfolk taxonomy is cultural, physiological, historical, and administrative at once.
-
-It is not a perfect biological tree.
+Modern Beastfolk classification draws on culture, physiology, history, and the needs of the registry. A lineage can therefore bring together peoples whose bodies or ancestry differ.
 
 Tenebrines group raccoons and possums because both developed within nocturnal settlement ecologies and share a long political history. Ferines group hyenas, wolverines, honey badgers, and Tasmanian devils through traditions formed under scarcity, aftermath, and contested authority. Ligonines include peoples whose shared relationship to enclosed, defended, or structurally unusual habitats matters more than close natural resemblance.
 
@@ -177,7 +173,7 @@ Mouse and Rat peoples whose histories emphasize route memory, collective surviva
 
 ### [[Aerathon - Eternal Labyrinths/II. The Living Atlas/02. Peoples, Lineages & Cultures/I. Peoples & Lineages/3. Beastfolk/12. Porcine|Porcine]]
 
-Pig, Boar, and Peccary peoples associated with soil knowledge, dense kinship, direct communication, cultivated abundance, and resistance to degrading ideas about appetite or cleanliness.
+Pig, Boar, and Warthog peoples associated with soil knowledge, dense kinship, direct communication, cultivated abundance, and resistance to degrading ideas about appetite or cleanliness.
 
 ### [[Aerathon - Eternal Labyrinths/II. The Living Atlas/02. Peoples, Lineages & Cultures/I. Peoples & Lineages/3. Beastfolk/13. Primatine|Primatine]]
 

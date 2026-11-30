@@ -47,7 +47,7 @@ The surrounding divisions answer different questions.
 - [[05. Figures, Institutions, Houses & Lineages|Figures, Institutions, Houses & Lineages]] records the actors and organizations that shaped events.
 - [[06. Relics, Ruins, & Archaeological Records|Relics, Ruins, & Archaeological Records]] records what materially survives.
 
-Section 04 owns the event itself: cause, participants, sequence, experience, settlement, consequence, and disputed interpretation.
+The records here trace each event’s causes, participants, sequence, settlement, and consequences. They also examine what people experienced and why surviving accounts differ.
 
 Its records concern wars, campaigns, rebellions, purges, civil conflicts, industrial disasters, systemic collapses, treaties, concords, decrees, and political settlements. Most existing subjects originated before the first true Labyrinths. Completed events from the Age of Delving and the Age of Spectacle are also filed here when they warrant historical treatment; their current consequences remain linked to the Living Atlas.
 
@@ -135,7 +135,7 @@ Some uncertainty was produced deliberately by destroying the records of the harm
 | c. 2520–2599 A.D. | [[The Ignition Catastrophes and Cinder Years]] | Magical-industrial failures spread beyond the systems that created them |
 | 2594 A.D. | [[The Ash Accords]] | States attempt to limit high-order industry after systemic danger is already established |
 
-This chronology is selective. Smaller wars, local settlements, persecutions, and dynastic crises will be added as evidence and neighboring archives require them.
+The chronology follows the major events. Entries for smaller wars, local settlements, persecutions, and dynastic crises depend on the surviving evidence and on records in neighboring archives.
 
 ---
 

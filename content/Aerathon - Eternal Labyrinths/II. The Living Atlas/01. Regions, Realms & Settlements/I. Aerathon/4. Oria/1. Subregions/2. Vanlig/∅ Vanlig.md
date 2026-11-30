@@ -31,7 +31,7 @@ Edelstann's maintained city record identifies a Vanlig region and Vanlig batkos.
 
 ## IV. Present Record
 
-Future work should establish boundaries, travel conditions, settlement relationships, authority, livelihood, and locally specific identity without importing descriptions from the source map.
+New surveys should establish the boundaries, travel conditions, links between settlements, governing authorities, livelihoods, and local practices. Older maps alone cannot answer those questions.
 
 ## Browse the Subregion
 

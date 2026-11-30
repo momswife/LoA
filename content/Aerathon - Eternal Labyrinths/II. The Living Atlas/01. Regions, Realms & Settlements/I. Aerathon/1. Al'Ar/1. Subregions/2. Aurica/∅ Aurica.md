@@ -18,7 +18,7 @@ facts:
 
 ## II. Current Assessment
 
-A full island record should establish coastline, interior terrain, other settlements, authority, resources, and the seasonal effects of Mjinbou's civic dispersal.
+Surveyors still need to chart the coast and interior, locate other settlements, and establish who governs the island and how its resources are used. The island-wide effects of Mjinbou's seasonal departures remain uncertain.
 
 ## Browse the Subregion
 

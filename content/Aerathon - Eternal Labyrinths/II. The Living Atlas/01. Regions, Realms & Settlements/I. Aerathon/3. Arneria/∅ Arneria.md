@@ -78,7 +78,7 @@ The region also carries unusual planar pressure. In parts of Bat'yan the **Astra
 - The **Kazmak Gem Road** connects the Causeway to northern mining country through a controlled desert caravan network.
 - The **Mavimar River**, **Küzmek River**, and **Strait of Glass** shape settlement and access between the maintained subregions.
 
-The complete internal register is maintained at [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/index|Subregions of Arneria]]. Mapped places without complete civic dossiers remain canonical through the [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/3. Geography & Landmarks/index|regional geography record]].
+The complete internal register is maintained at [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/index|Subregions of Arneria]]. Mapped places without complete civic dossiers are recorded in the [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/3. Geography & Landmarks/index|regional geography record]].
 
 ## IV. Settlement Network
 
@@ -92,7 +92,7 @@ Arnerian settlement follows the Causeway, controlled water, defensible agricultu
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/2. Bat'yan/1. Settlements/04. Linang\|Linang]] | Agrarian ring-region protected by the elevated Causeway wall |
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/7. Bey's Head Mountains/1. Settlements/01. Glimmerpool\|Glimmerpool]] | Subterranean ligonine pilgrimage city without capital authority |
 
-Castaway Point, Far'soro, Kala'bil, Duyan Vale, Kal'oro Grove, Harik, and Land's End complete the maintained register. Several remain preliminary records whose map placement is firmer than their civic detail.
+Castaway Point, Far'soro, Kala'bil, Duyan Vale, Kal'oro Grove, Harik, and Land's End also appear in the settlement register. Several remain preliminary records whose map placement is firmer than their civic detail.
 
 ## V. Government, Law & Authority
 
@@ -130,7 +130,7 @@ Causeway delving is often framed as ordeal, duty, or proof under oath. Some lice
 
 ## IX. Travel, Hazards & Access
 
-The Causeway is the most regulated approach to Arneria. Foreigners arriving through Fort Tawiran should expect identity review, cargo inspection, controlled hours, and questions about purpose and destination. Permission to enter the state does not automatically grant permission to enter every Bat'yan settlement or sacred place.
+The Causeway is the most regulated approach to Arneria. Foreigners arriving through Fort Tawiran should expect identity review, cargo inspection, controlled hours, and questions about purpose and destination. Permission to enter the state does not automatically grant permission to enter every Bat'yan settlement or sacred place. The [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/3. Arneria/1. Subregions/3. The Blackwild/∅ The Blackwild#VIII. Containment & Operations|Blackwild quarantine]] has its own access rules under Kala’bil’s command.
 
 Hazards differ by subregion: heat, water scarcity, volcanic terrain, and exposed distance dominate the dry country; flooding, dense growth, wildlife, poor visibility, and planar disorientation complicate Bat'yan travel. Causeway descents and remote branches should not be assumed open merely because they appear on a map.
 

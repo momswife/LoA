@@ -9,7 +9,7 @@ tags: [atlas, sub-region, settlements]
 
 # Settlements of Ruby Bay Islands
 
-The nearby mainland port of [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/08. Ruby Bay|Ruby Bay]] is filed under Greater Vinyot.
+The island survey has yet to authenticate a settlement. The nearby mainland port, [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/08. Ruby Bay|Ruby Bay]], is filed under Greater Vinyot.
 
 ## Browse
 

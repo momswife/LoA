@@ -18,7 +18,7 @@ The **Kelvonostro Wetlands** are a confirmed named wetland system on material Ae
 
 ## II. Current Assessment
 
-This filing imports no external account of the wetlands' ecology or settlements. Future work should identify seasonal boundaries, navigable channels, protected habitats, hazards, and the authorities responsible for travel notices.
+The ecology and settlement pattern are still incompletely surveyed. Field records are needed to establish seasonal boundaries, navigable channels, protected habitats, hazards, and who issues travel notices.
 
 ## Browse the Subregion
 

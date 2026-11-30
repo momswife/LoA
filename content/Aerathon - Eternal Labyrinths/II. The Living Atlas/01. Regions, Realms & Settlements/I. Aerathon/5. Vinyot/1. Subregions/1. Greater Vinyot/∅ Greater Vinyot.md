@@ -31,7 +31,7 @@ The boundary of Greater Vinyot is archival rather than a claim that every remain
 
 ## III. Historical or Local Character
 
-This shelf gives settlements outside the narrower named subregions a shared navigational home while leaving their distinct histories and personalities intact. Common regional practices belong in Vinyot's life register; genuinely local practice belongs here or in the relevant settlement article.
+This register lists the settlements without a more local filing. It and the individual settlement records describe customs particular to those places. Practices shared more widely appear in Vinyot's life register.
 
 ## IV. Authority & Present Conditions
 

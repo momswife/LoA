@@ -27,11 +27,11 @@ facts:
 
 ## III. Local Character
 
-The similarly named Ruby Bay city is explicitly filed as a mainland estuary port. It remains a related regional settlement, not an island settlement, until a direct civic relationship is authenticated.
+[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/1. Greater Vinyot/1. Settlements/08. Ruby Bay|Ruby Bay]] is the mainland port at the Ficklefox estuary and is filed under Greater Vinyot while the subregional boundary is under survey. The archive has yet to establish how the city and the islands are linked civically.
 
 ## IV. Present Record
 
-Future work should establish boundaries, travel conditions, settlement relationships, authority, livelihood, and locally specific identity without importing descriptions from the source map.
+The islands still need a survey of their boundaries and travel conditions. The archive has yet to establish how the island communities are governed, how they make a living, and how they relate to one another.
 
 ## Browse the Subregion
 

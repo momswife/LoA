@@ -14,7 +14,7 @@ tags:
 
 # From Delving to Spectacle
 
-The passage from the [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/02. Eras & Timelines/05. The Age of Delving|Age of Delving]] to the [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/02. Eras & Timelines/06. The Age of Spectacle|Age of Spectacle]] is the central transition of post-Collapse Aerathon. It marks the point at which systems built to recover and preserve the world also became systems for displaying, measuring, financing, and contesting it before an audience.
+In the [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/02. Eras & Timelines/05. The Age of Delving|Age of Delving]], field records passed on what an expedition learned. By the [[Aerathon - Eternal Labyrinths/I. Annals & Antiquities/02. Eras & Timelines/06. The Age of Spectacle|Age of Spectacle]], sponsors and audiences could affect a descent while it was still under way. This was a central change in post-Collapse Aerathon. The institutions built for recovery and preservation also made delving a matter of public record, investment, competition, and debate.
 
 ## The Two Ages
 

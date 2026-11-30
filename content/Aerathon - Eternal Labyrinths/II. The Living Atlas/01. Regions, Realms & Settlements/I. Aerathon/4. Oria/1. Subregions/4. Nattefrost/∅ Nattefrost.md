@@ -21,11 +21,9 @@
 
 ## I. Overview
 
-Beyond the **Elkbrother Islands** and north of all known settlements lies the **Nattefrost** — a realm of white horizon and eternal wind.  
-Here mountains dissolve into flat sheets of frozen glass, and sound itself seems to freeze mid-air before shattering into glittering dust.
+The historical record describes the chronometers at **Station Epsilon** running backward beneath 14 ft of ice. Beyond the **Elkbrother Islands**, north of the known settlements, the accounts describe mountains giving way to flat sheets of frozen glass under a constant wind. Sound could seem to freeze in the air and break into glittering dust.
 
-The Ministry classifies the region as a **Type-Ψ Cryo-Temporal Exclusion Zone**, where temperature, time, and memory decay in parallel.  
-Every step northward is a step into yesterday — and sometimes, into someone else’s yesterday.
+The Ministry classifies the **Nattefrost** as a **Type-Ψ Cryo-Temporal Exclusion Zone**, where temperature, time, and memory decay in parallel. The records describe **Temporal Frost** preserving the image of a movement. When a shard broke, the captured moment replayed in miniature.
 
 ---
 
@@ -37,7 +35,7 @@ Every step northward is a step into yesterday — and sometimes, into someone el
 |**The White Maw**|Circular sinkhole 2 mi wide emitting constant sub-zero downdraft; leads into an unlit chasm.|
 |**Glass Dunes**|Snow shaped by constant wind into translucent ridges; refract sunlight into auroral patterns.|
 |**Station Epsilon**|Abandoned Ministry outpost buried under 14 ft of ice; chronometers within still run backward.|
-Average surface temperature: −68 °C. Wind velocity exceeds 90 knots during polar crescents. Magnetic orientation fails completely north of the Frostplain.
+Historical surveys put the average surface temperature at −68 °C. During polar crescents, wind velocity exceeds 90 knots. Magnetic orientation fails completely north of the Frostplain.
 
 ---
 
@@ -64,15 +62,15 @@ Average surface temperature: −68 °C. Wind velocity exceeds 90 knots during po
 
 ### 1. The Frost-Walkers
 
-Shadowy silhouettes visible against the horizon; move contrary to wind direction. Believed to be remnants of lost delvers trapped between seconds.
+Observers described shadowy figures on the horizon, moving against the wind. One belief holds that they are remnants of lost delvers trapped between seconds.
 
 ### 2. The Lodge Trial
 
-Among northern Oria clans, surviving a night on the Nattefrost without fire is rite of passage. Scars of frostbite are called “the Ancestors’ signatures.”
+Before the cordon, surviving a night on the Nattefrost without fire was a rite of passage among northern Oria’s clans. Frostbite scars were called “the Ancestors’ signatures.”
 
 ### 3. The Nameless Choir
 
-When the wind stills (rarely), faint singing echoes from beneath the ice. Melody matches fragments of ancient hymns in extinct dialects.
+In rare still spells, observers heard faint singing beneath the ice. The melody matches fragments of ancient hymns in extinct dialects.
 
 ---
 
@@ -97,7 +95,7 @@ When the wind stills (rarely), faint singing echoes from beneath the ice. Melody
 |**Time Slippage**|Individuals vanish for minutes or years, reappearing unchanged.|
 |**Glass Storms**|Windborne shards slicing through armor; fragments whisper when melted.|
 |**Hollow Hunger**|Rare metabolic curse causing body to absorb its own warmth.|
-Survival longer than 72 hours without thaumic shielding considered miraculous.
+The field records regard survival beyond 72 hours without thaumic shielding as miraculous.
 
 ---
 
@@ -132,10 +130,7 @@ Artifacts stored in Vault #119, Louvain Branch, triple seal Vell / Korrin / Daan
 
 ## X. Summary
 
-The **Nattefrost** crowns Aerathon in silence — a kingdom of glass where time freezes, light forgets to move, and memory turns to snow.  
-It is less a place than a pause in the world’s breath, a reminder that even gods leave their winters behind.
-
-Those who venture there do not seek discovery; they seek to prove that they can still feel the cold.
+The last probe listed here went silent at a recorded coordinate. Atmospheric interference was presumed. Older accounts preserve reports of voices beneath the ice and auroras that took on an observer’s emotions. The northern cordon remains in force.
 
 ---
 

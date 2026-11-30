@@ -93,7 +93,7 @@ Seven lodge-cities are maintained as named House Seats in the government registe
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/4. Oria/1. Subregions/3. Strannik/1. Settlements/01. Priozhevsky\|Priozhevsky]] | Medvednaya | High Curator |
 | [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/4. Oria/1. Subregions/5. Zaros Mountains/1. Settlements/02. Severport\|Severport]] | Severinhald | High Admiral-Batko |
 
-Doloretsk, Fallensky's Rest, Gonlev, Isfisk, Tulivuori, and Zaros are also canonical Oric settlements. Not every town is a House Seat, and not every important regional function is performed from one.
+The settlement register also includes Doloretsk, Fallensky's Rest, Gonlev, Isfisk, Tulivuori, and Zaros. Important regional work also takes place in towns without a House Seat.
 
 ## V. Government, Law & Authority
 

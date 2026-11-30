@@ -14,11 +14,11 @@ facts:
 
 ## I. Cartographic Record
 
-**Sampura** is a confirmed named island on the material map. Its regional affiliation and present inhabited status are not yet authenticated.
+The Atlas marks **Sampura** as an island of Al’Ar. The municipal record for [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/6. Sampura/1. Settlements/01. Muraya|Muraya]] locates the cliffbound port on the island.
 
 ## II. Current Assessment
 
-Future filing should document terrain, coast, harbors, communities, authority, resources, and any verified delver relevance using Aerathon-specific sources.
+The settlement records give readers a starting point. The island-wide survey remains preliminary, with work still to do on Sampura’s terrain, coastline, harbors, communities, local authorities, resources, and sites of possible interest to delvers.
 
 ## Browse the Subregion
 

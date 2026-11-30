@@ -12,11 +12,11 @@ tags:
 
 # Geography & Landmarks of Allemance
 
-This shelf maintains non-settlement features whose placement within Allemance is supported by Aerathon records. Record order follows the supplied cartographic register after repeated markers, settlements, and cross-regional features are separated into their proper filings.
+This register lists the mapped geographic features and landmarks of Allemance in cartographic order. Settlements and features shared with other regions appear in their own records. Repeated markers are listed once.
 
 ## Subregions
 
-These territories have their own compact shelves for overview, settlements, and localized life.
+Each of the subregions below has its own overview, settlement register, and account of local life.
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/2. Glasrún/∅ Glasrún|Glasrún]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/2. Allemance/1. Subregions/3. Western Cradle/∅ Western Cradle|Western Cradle]]

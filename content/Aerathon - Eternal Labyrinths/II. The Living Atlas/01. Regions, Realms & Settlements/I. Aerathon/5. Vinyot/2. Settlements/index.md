@@ -30,7 +30,7 @@ This is the complete Vinyotian civic register. Every canonical settlement articl
 
 [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/2. Tresoli Isles/1. Settlements/index|Open the Tresoli Isles settlement register.]]
 
-No settlement is yet authenticated as lying within this subregion.
+The civic register has no Vinyotian settlement in the Tresoli Isles. Thalassar lies within their waters and remains filed with Al'Ar.
 
 ## 3. Fortunata Hills
 
@@ -73,6 +73,7 @@ No settlement is yet authenticated as lying within this subregion.
 
 [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/9. Ruby Bay Islands/1. Settlements/index|Open the Ruby Bay Islands settlement register.]]
 
+The survey has yet to authenticate a settlement in the islands.
 
 ## 10. Calorwood
 

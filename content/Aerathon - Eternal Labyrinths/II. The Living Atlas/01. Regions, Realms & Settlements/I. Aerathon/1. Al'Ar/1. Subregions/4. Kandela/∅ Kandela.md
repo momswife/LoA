@@ -18,7 +18,7 @@ facts:
 
 ## II. Current Assessment
 
-An Aerathon survey should verify coastline, light and weather conditions, inhabitants, jurisdiction, anchorages, and the origin of local name usage.
+Surveyors still need to chart the coast and anchorages, record light and weather, identify inhabitants and jurisdictions, and establish how the island acquired its name.
 
 ## Browse the Subregion
 

@@ -18,7 +18,7 @@ The **Procone Woods** are a confirmed named forest of Vinyot. Their physical cla
 
 ## II. Current Assessment
 
-No source-map narrative has been carried into this filing. A full record should document roads, watersheds, settlements, resource use, protected areas, and verified hazards in the voice of the Aerathon archive.
+The record still lacks surveys of roads, watersheds, settlements, resource use, protected areas, and hazards within the woods.
 
 ## Browse the Subregion
 
