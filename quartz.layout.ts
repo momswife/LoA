@@ -1,6 +1,7 @@
 import { PageLayout, SharedLayout } from "./quartz/cfg"
 import * as Component from "./quartz/components"
 import ForbiddenArchivesNav from "./quartz/components/ForbiddenArchivesNav"
+import InlineTableOfContents from "./quartz/components/InlineTableOfContents"
 import LoreVaultTitle from "./quartz/components/LoreVaultTitle"
 import { FullSlug } from "./quartz/util/path"
 import type { ExplorerOptions } from "./.quartz/plugins/explorer/dist/index.js"
@@ -189,14 +190,14 @@ export const defaultContentPageLayout: PageLayout = {
       condition: (page) => page.fileData.slug === "index",
     }),
     Component.ConditionalRender({
-      component: Component.MobileOnly(Component.TableOfContents()),
+      component: InlineTableOfContents,
       condition: (page) => page.fileData.slug !== "index",
     }),
   ],
   left: [siteExplorer],
   right: [
     Component.ConditionalRender({
-      component: Component.DesktopOnly(Component.TableOfContents()),
+      component: Component.TableOfContents(),
       condition: (page) => page.fileData.slug !== "index",
     }),
   ],

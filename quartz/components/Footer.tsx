@@ -60,13 +60,13 @@ export default ((opts?: Options) => {
   }
 
   .footer-meta {
+    position: relative;
     display: flex;
     align-items: center;
     gap: 0.65rem;
   }
 
   .rules-attribution {
-    position: relative;
     display: inline-flex;
   }
 

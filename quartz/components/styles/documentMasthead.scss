@@ -3,22 +3,20 @@
 .document-masthead {
   position: relative;
   box-sizing: border-box;
-  margin-top: 0.5rem;
-  padding: 1rem 0.35rem 1.65rem;
-  overflow: hidden;
+  padding-top: var(--lorevault-stack-gap);
 
   &::before {
     content: "";
     position: absolute;
     top: 0;
-    left: 0.35rem;
+    inset-inline-start: 0;
     width: 3.5rem;
     height: 2px;
     background: var(--secondary);
   }
 
   .content-meta {
-    margin: 0.8rem 0 0;
+    margin: var(--lorevault-stack-gap) 0 0;
   }
 }
 
@@ -63,8 +61,8 @@
 }
 
 .document-masthead__summary {
-  max-width: 64ch;
-  margin: 0.65rem 0 0;
+  max-width: var(--lorevault-reading-measure);
+  margin: var(--lorevault-stack-gap) 0 0;
   color: var(--darkgray);
   font-size: clamp(1rem, 1.8vw, 1.16rem);
   line-height: 1.55;
@@ -85,7 +83,7 @@
 }
 
 .document-masthead__record {
-  margin: 1.15rem 0 0;
+  margin: var(--lorevault-section-gap) 0 0;
   padding: 0.85rem 1rem 1rem;
   border-left: 2px solid color-mix(in srgb, var(--secondary) 68%, var(--lorevault-border));
   border-radius: 0 var(--lorevault-radius) var(--lorevault-radius) 0;
@@ -248,10 +246,6 @@
 }
 
 @media all and ($mobile) {
-  .document-masthead {
-    padding: 0.85rem 0.35rem 1.25rem;
-  }
-
   .document-masthead__facts {
     grid-template-columns: repeat(2, minmax(0, 1fr));
   }

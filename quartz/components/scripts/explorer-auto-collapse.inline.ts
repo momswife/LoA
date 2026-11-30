@@ -191,6 +191,18 @@ function setupExplorerAutoCollapse() {
     }
     explorer.dataset.autoCollapseReady = "true"
 
+    const mobileLayout = window.matchMedia("(max-width: 800px)")
+    let desktopCollapsed = !mobileLayout.matches && explorer.classList.contains("collapsed")
+    const syncLayout = ({ matches }: MediaQueryListEvent) => {
+      if (matches) desktopCollapsed = explorer.classList.contains("collapsed")
+
+      const collapsed = matches || desktopCollapsed
+      explorer.classList.toggle("collapsed", collapsed)
+      explorer.setAttribute("aria-expanded", String(!collapsed))
+      document.documentElement.classList.remove("mobile-no-scroll")
+    }
+    mobileLayout.addEventListener("change", syncLayout)
+
     let normalizationFrame: number | undefined
     const scheduleNormalization = () => {
       if (normalizationFrame !== undefined) return
@@ -240,6 +252,7 @@ function setupExplorerAutoCollapse() {
     scheduleNormalization()
 
     window.addCleanup(() => {
+      mobileLayout.removeEventListener("change", syncLayout)
       explorer.removeEventListener("click", handleFolderClick, true)
       treeObserver.disconnect()
       if (normalizationFrame !== undefined) cancelAnimationFrame(normalizationFrame)
