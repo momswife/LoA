@@ -1,23 +1,17 @@
 ---
 name: continuity-check
-description: Compare existing or proposed Aerathon lore against repository canon and identify contradictions, compatible perspectives, timeline issues, and downstream effects. Use for continuity reviews and canon-impact analysis; remain read-only unless the user also asks for edits.
+description: Review existing or proposed Aerathon lore for canon conflicts, compatible perspectives, timeline issues, and downstream effects. Use for continuity reviews and canon-impact analysis. Reviews are read-only unless edits are requested.
 ---
 
 # Continuity Check
 
-Determine what the repository supports, where evidence differs, and which records a change would affect.
+Use the root and published-vault `AGENTS.md` for source boundaries, canon decisions, and edit scope. Use `LORE_MAP.md` to find connected records and the relevant sections of `WIKI_STYLE_GUIDE.md` to interpret their evidence.
 
 ## Investigate
 
-1. Extract the material claims: names, aliases, dates, sequence, relationships, locations, institutions, rules, classifications, and current status.
-2. Search those terms and meaningful variants across the published vault. Follow relevant wikilinks and inspect the subject's dedicated page, parent indexes, newer revisions, and connected records.
-3. Apply the archive layers correctly:
-   - Annals may preserve competing historical reconstructions.
-   - The Living Atlas states maintained present-day consensus.
-   - The Monthly Ledger is provisional and may be superseded.
-4. Distinguish setting truth from an institution's interpretation, witness testimony, rumor, propaganda, historical uncertainty, and DM-only truth.
-
-Avoid treating different scopes, dates, narrators, or public and restricted perspectives as contradictions merely because their wording differs.
+1. Extract the material claims, including names, aliases, dates, sequence, relationships, locations, institutions, mechanics, classifications, and current status.
+2. Search the published vault for those claims and meaningful variants. Inspect the subject's dedicated record, parent indexes, and linked records that can corroborate or qualify it.
+3. Compare each claim in its archive and filing context. Check dates, jurisdiction, the compiler's knowledge, and any visible amendment or superseding record before calling two accounts incompatible.
 
 ## Report
 
@@ -29,6 +23,6 @@ Classify each material finding as:
 - Direct contradiction
 - Unresolved because evidence is insufficient
 
-Cite the relevant repository files and headings. For proposed changes, list the records, indexes, terminology, mechanics, and timelines that would require review. Offer reconciliation options without silently choosing or inventing canon.
+Cite the relevant files and headings and state what the evidence leaves unresolved. For proposed changes, trace any affected records, indexes, terminology, mechanics, and timelines. Offer reconciliation options when the evidence supports them and identify decisions that need the editor's judgment.
 
-Do not edit files during a review-only request. If edits are requested, make only evidence-supported changes, preserve intentional disagreement, and place a consequential unresolved decision in `WIKI_REVIEW.md`.
+Report review-only findings in the chat. For requested edits, follow the standing canon and validation rules in the applicable `AGENTS.md` files.

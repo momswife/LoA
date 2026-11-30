@@ -4,16 +4,15 @@ These instructions apply to the public Aerathon vault. `WIKI_STYLE_GUIDE.md` rem
 
 ## Archive Layers
 
-- `I. Annals & Antiquities/` contains historical reconstruction and foundational scholarship. Preserve meaningful disagreement between sources.
-- `II. The Living Atlas/` contains maintained present-day reference material. Prefer current consensus while retaining necessary provenance.
-- `III. Monthly Ledger/` contains provisional reports, notices, rumors, and missions. Update or supersede records visibly rather than silently replacing their earlier state.
-- Public records express what their compiler or institution can know. Keep canon, testimony, rumor, propaganda, interpretation, uncertainty, and DM-only truth distinct.
+- Consult `WIKI_STYLE_GUIDE.md` for the evidence standards of all four archive divisions. Preserve meaningful disagreement and write within the compiler's knowledge. Keep canon, testimony, rumor, propaganda, interpretation, uncertainty, and GM-only facts distinct.
+- Preserve earlier Monthly Ledger filings through visible amendments or supersession.
+- Use the Forbidden Archives for dossiers deliberately cleared for public release. Apply the root campaign privacy rule to all four divisions.
 
 ## Canon and Evidence
 
 - Search the subject name, aliases, dates, institutions, locations, and linked entities before changing facts.
 - Prefer the dedicated subject page, then a clearly newer revision, then repeated agreement across related records.
-- Allow compatible perspectives to coexist. If equally credible sources remain incompatible, preserve the conflict and record a consequential unresolved decision in `WIKI_REVIEW.md`.
+- Allow compatible perspectives to coexist. If equally credible sources remain incompatible, preserve the conflict and follow the root instructions for reporting consequential open canon decisions.
 - For requested new lore, develop compatible people, livelihoods, institutions, and bounded magic under the root Creative Direction. Omit gratuitous exact census figures and dates. Distinguish new inventions from recovered evidence in the change log; protect established canon and mechanics unless their revision is authorized.
 - For playable lineages, preserve required mechanics and distinguish physiology, lineage, homeland, culture, faith, citizenship, and profession.
 
@@ -25,13 +24,12 @@ These instructions apply to the public Aerathon vault. `WIKI_STYLE_GUIDE.md` rem
 - Frontmatter is optional. Add only supported, evidenced values in the order documented by `WIKI_STYLE_GUIDE.md`.
 - Follow the numbered taxonomy and the established distinct roles of `Overview.md`, `index.md`, and `∅` overview pages.
 - Qualify ambiguous wikilinks. Add planned unwritten records to `wiki-link-allowlist.json` only when they are intentional.
-- Keep the nearest maintained index or browse list synchronized with page additions, moves, renames, and removals.
+- Update the nearest maintained index or browse list with page additions, moves, renames, and removals.
 
 ## Review
 
 - Compare the result with sibling records in the same page family and archive layer.
-- Run `npm run wiki:format:check` and `npm run wiki:check` after content changes.
-- For broad content changes, also run `npm run content:check` or `npm run build`.
+- Follow the published-lore validation requirements in the root `AGENTS.md`.
 - Review the full diff for lost lore, accidental certainty, restricted-information leakage, malformed YAML, broken links, and encoding damage.
 
 ## Shared Standards

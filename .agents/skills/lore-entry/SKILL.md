@@ -1,37 +1,24 @@
 ---
 name: lore-entry
-description: Create or substantially expand a published Aerathon lore record using repository evidence, the appropriate archive layer, existing templates, and maintained navigation. Use for new wiki articles or major lore-page expansions, not for session notes or ordinary typo fixes.
+description: Draft and file new or substantially expanded Aerathon wiki articles using canon evidence, the appropriate archive division, templates, and maintained navigation.
 ---
 
 # Lore Entry
 
-Create a useful public record grounded in existing canon, with compatible invention when new lore or expansion is requested. Follow the repository Creative Direction; do not force every subject into the same shape.
+Use the root and published-vault `AGENTS.md` for editorial authority, Creative Direction, source boundaries, and validation. Use `LORE_MAP.md` to find connected records. Consult `CONTENT_GUIDE.md` and the relevant sections of `WIKI_STYLE_GUIDE.md` for authoring and filing conventions.
 
 ## Establish the Record
 
 1. Identify the subject, intended audience, archive division, and page family.
 2. Search names, aliases, dates, locations, institutions, and linked concepts across the vault. Inspect the intended parent index and representative sibling records.
-3. Treat the dedicated subject page as primary evidence, followed by clearly newer revisions and repeated agreement across related records. Preserve unresolved or perspectival disagreement.
-4. Select the closest template from `content/templates/`. Use it proportionally and remove sections the evidence cannot support.
+3. Identify which established claims the entry must carry forward, which details the request authorizes you to develop, and which questions belong in an open canon decision.
+4. Start with the closest template in `content/templates/` and adapt it to the subject. For formal Ministry records, consult the relevant sections of the MDO Style and Filing Manual.
 
 ## Write and File
 
-- Follow `CONTENT_GUIDE.md`, the relevant sections of `WIKI_STYLE_GUIDE.md`, and the nested published-lore `AGENTS.md`.
-- For a formal Ministry record, consult the relevant sections of the MDO Style and Filing Manual rather than loading or reproducing the whole manual.
-- Keep the archive mode evidence-aware and institutionally limited. Clearly distinguish observation, report, interpretation, rumor, propaganda, and restricted truth.
-- Develop new lore through coherent magical limits, costs, civic consequences, character choices, and earned discoveries. Keep Aerathon’s own voice. Distinguish adopted inventions from recovered evidence in the change summary; omit optional metadata that serves no purpose.
-- Preserve established terminology, voice, cultural nuance, mechanics, and intentional Obsidian/Quartz syntax.
-- Choose a stable path and filename that match the local taxonomy. Update the nearest useful index or browse list in the same change.
-
-If a proposed addition conflicts with established canon, preserve the established facts unless the user authorized that revision. Apply authorized retcons through all dependent records. Record consequential conflicts that remain unresolved in `WIKI_REVIEW.md`; ordinary compatible invention does not require another approval.
+- Write from the compiler's point of view. Use repository evidence and requested compatible invention to develop a record suited to its audience and archive division.
+- File the record at a stable path in the local taxonomy and update the nearest maintained index or browse list. Carry an authorized canon revision through affected records and navigation.
 
 ## Verify
 
-Review the full diff, then run:
-
-```text
-npm run wiki:format:check
-npm run wiki:check
-```
-
-For broad additions, also run `npm run content:check` or `npm run build`.
+Compare the entry with its siblings, verify the filing and navigation, and apply the published-lore checks in the root `AGENTS.md`. In the change summary, distinguish consequential new lore from details recovered from existing records.

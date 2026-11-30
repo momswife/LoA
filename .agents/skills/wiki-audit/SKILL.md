@@ -1,29 +1,22 @@
 ---
 name: wiki-audit
-description: Audit the Aerathon wiki for deterministic validation failures and higher-order maintenance problems in structure, metadata, links, navigation, duplication, and publishing safety. Use for wiki health checks or scoped cleanup audits; do not mutate files unless repair is requested.
+description: Audit Aerathon wiki health or a scoped cleanup using scripted validation and editorial sampling. Check structure, metadata, links, navigation, duplication, and publishing exposure. Audits are read-only unless repairs are requested.
 ---
 
 # Wiki Audit
 
-Use deterministic checks for mechanical faults and editorial analysis only where code cannot decide reliably.
+Use the root and applicable scoped `AGENTS.md` files for the validation commands, edit scope, and publishing boundaries.
 
 ## Start with Evidence
 
-1. Run `git status --short --branch` and preserve unrelated work.
-2. For content audits, run `npm run wiki:format:check` and `npm run wiki:check`.
-3. Add `npm run format:check` for repository documentation or templates, and `npm run check`, `npm test`, or `npm run build` only when the audited scope includes code or site behavior.
-4. Inspect the files named by failures and a representative sample of comparable records. Do not scan or rewrite the entire vault when a narrower pattern establishes the issue.
+1. Check the working tree and define the audit scope. Start with the wiki checks for published content or the repository formatter for documentation and templates. Use the root site validation requirements when the audit includes code or publishing behavior.
+2. Inspect files named by the checks and a representative sample of comparable records. Widen the sample when the evidence leaves the scope of a finding unclear.
 
 ## Separate Findings
 
-Report deterministic failures separately from AI-assisted findings.
-
-Deterministic findings include malformed frontmatter, broken links or anchors, ambiguous paths, empty sections, encoding damage, incomplete moves, schema violations, and stale allowlist entries.
-
-Editorial findings include probable duplication, inconsistent scope, missing navigation context, misleading certainty, archive-layer misuse, restricted-information leakage, and terminology drift. Support these with repository evidence and state uncertainty.
-
-Do not demand frontmatter on every legacy page, force templates onto unusual records, or normalize intentional historical disagreement.
+- For mechanical findings, cite the check output or reproducible evidence. Examples include malformed frontmatter, broken or ambiguous links, empty sections, incomplete moves, and stale allowlist entries.
+- For editorial findings, cite representative records and state uncertainty. Look for duplicated coverage, gaps in navigation, misleading certainty, archive misuse, terminology drift, and publishing exposure. Apply the documented conventions for optional frontmatter and deliberate differences in perspective.
 
 ## Repair Boundary
 
-For an audit-only request, make no edits. When repair is requested, fix safe mechanical issues directly, keep canon changes separate, avoid mass rewrites, run the relevant checks again, and review the complete diff with `git diff --check`.
+Report audit-only findings in the chat. When repairs are requested, fix clear mechanical issues within scope. Surface proposed canon changes as explicit decisions and re-run the applicable checks after any edits.

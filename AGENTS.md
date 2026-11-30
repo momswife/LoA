@@ -11,8 +11,7 @@ These rules apply repository-wide. A closer `AGENTS.md` adds instructions for it
    - Templates: use `WIKI_STYLE_GUIDE.md` and comparable files in `content/templates/`.
    - Quartz or site code: follow `quartz/AGENTS.md`; for root configuration also inspect `README.md`, `quartz.ts`, `quartz.config.yaml`, and `quartz.layout.ts` as relevant.
 4. Use repository search to establish names, paths, links, and dependencies before changing them.
-5. For campaign-informed lore, consult `CAMPAIGN_GUIDE.md` and relevant local notes in `private/campaign/` when present. Explicitly search this Git-ignored directory. Distinguish played events, beliefs, secrets, and plans; only adapt facts authorized for public use. Keep private source details out of tracked reports and published pages.
-6. For campaign-informed lore, consult `CAMPAIGN_GUIDE.md` and relevant local notes in `private/campaign/` when present. Explicitly search this Git-ignored directory. Distinguish played events, beliefs, secrets, and plans; only adapt facts authorized for public use. Keep private source details out of tracked reports and published pages.
+5. For campaign-informed work, consult `CAMPAIGN_GUIDE.md` and explicitly search relevant Git-ignored notes under `private/campaign/` when available. Distinguish played events, character beliefs, GM-only facts, and plans. Use only material authorized for public adaptation.
 
 ## Source Boundaries
 
@@ -21,11 +20,12 @@ These rules apply repository-wide. A closer `AGENTS.md` adds instructions for it
 - `quartz/` is the vendored engine with project-specific extensions; root Quartz configuration and layout files are site code, not canon.
 - Quartz v5 uses `quartz.config.yaml` through `quartz.ts`; `quartz.layout.ts` is the intentional project layout override. Do not recreate the retired `quartz.config.ts` entry point.
 - Do not hand-edit generated or local-state paths: `public/`, `node_modules/`, `.quartz/`, `.quartz-cache/`, `.obsidian/`, or `tsconfig.tsbuildinfo`.
-- Reader-facing spoiler controls are not access control. Truly private campaign material must remain outside published folders.
+- Keep confidential campaign material and private source references outside published folders and tracked reports. Spoiler and unlisted controls govern reader-facing disclosure only.
 
 ## Change Safety
 
 - Make safe editorial and implementation fixes directly when the evidence is clear.
+- For review-only work, report findings in the chat. During authorized edits, preserve unresolved evidence and record consequential open canon decisions in `WIKI_REVIEW.md`.
 - Treat dates, events, people, relationships, geography, politics, religions, magic, institutions, populations, and game mechanics as canon.
 - When the user requests new lore or expansion, invent plausible details consistent with established records. Preserve established facts unless a retcon is authorized, flag consequential changes, and summarize new canon. During audits or factual cleanup, do not invent facts to hide conflicts. Never expose restricted campaign truth in a public record.
 - Preserve UTF-8, diacritics, intentional symbols, Obsidian/Quartz syntax, and project voice.
@@ -37,11 +37,9 @@ These rules apply repository-wide. A closer `AGENTS.md` adds instructions for it
 
 Run checks proportional to the change:
 
-- Wiki formatting: `npm run wiki:format:check`
-- Wiki structure, frontmatter, links, and lineage schema: `npm run wiki:check`
-- Repository formatting: `npm run format:check`
-- Site or code changes: `npm test` and `npm run build`
-- Broad TypeScript or configuration changes: `npm run check`
+- For published lore changes, run `npm run wiki:format:check` and `npm run wiki:check` to check formatting, structure, frontmatter, links, and lineage schema. For broad content changes, also run `npm run content:check` or `npm run build`.
+- For repository formatting, run `npm run format:check`.
+- For site or code changes, run `npm test` and `npm run build`. Run `npm run check` for TypeScript or Quartz changes, including configuration changes. If site code changes Markdown interpretation, also run both wiki checks.
 
 Always review the complete diff and run `git diff --check`. Check for accidental lore deletion, broken links, empty files, invalid frontmatter, encoding damage, and incomplete file moves.
 

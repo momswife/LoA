@@ -3,4 +3,5 @@ node_modules
 .quartz-cache
 .vs
 .vscode
-content/Aerathon - Eternal Labyrinths
+/content/Aerathon - Eternal Labyrinths/*
+!/content/Aerathon - Eternal Labyrinths/AGENTS.md

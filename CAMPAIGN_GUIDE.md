@@ -59,8 +59,8 @@ This is an assistant-assisted workflow, not an automatic synchronization service
 
 ## Private magic item catalog
 
-`private/campaign/Items/README.md` describes the item workshop, with a reusable
-template, rarity-based writing guidance, and a catalog of individual records.
+When the item workshop is available locally, start with `private/campaign/Items/README.md`
+for the reusable template, rarity-based writing guidance, and catalog of item records.
 Keep source text, proposed rules, adopted mechanics, and public-lore status distinct.
 The local exporter creates player descriptions and separate D&D Beyond setup
 checklists from explicit sections; it does not upload, publish, or modify a sheet.
@@ -72,8 +72,9 @@ may develop, rearrange, rewrite, and correct working material to fit Aerathon
 without approval for each editorial choice. Consult relevant canon and private
 notes, preserve original submissions, and record consequential inventions. This
 does not authorize silent retcons of established events or lore, changes to adopted
-mechanics, or publication of private material. Follow
-`private/campaign/Items/AGENTS.md` for the full workshop instructions.
+mechanics, or publication of private material. Follow `private/campaign/Items/AGENTS.md`
+when that file is available. Otherwise, use this guide and any local instructions in
+`private/campaign/AGENTS.md`.
 
 ## Finding the notes
 

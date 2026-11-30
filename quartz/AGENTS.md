@@ -21,7 +21,4 @@ These instructions apply to the vendored Quartz engine and the Lore Vault extens
 
 ## Validation
 
-- Run `npm run check` and `npm test` for TypeScript or Quartz changes.
-- Run `npm run build` when configuration, layout, plugins, emitted resources, or rendering behavior changes.
-- When code changes affect Markdown interpretation, also run `npm run wiki:format:check` and `npm run wiki:check`.
-- Review the complete diff and run `git diff --check` before finishing.
+Follow the validation matrix in the root `AGENTS.md`. Treat changes to Quartz configuration, layout, plugins, emitted resources, or rendering behavior as site changes. Apply the root's additional wiki checks when a change affects Markdown interpretation.
