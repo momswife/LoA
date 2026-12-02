@@ -262,11 +262,6 @@ a {
 article {
   font-size: 1.02rem;
 
-  p,
-  li {
-    max-width: var(--lorevault-reading-measure);
-  }
-
   h2,
   h3,
   h4 {
@@ -310,6 +305,13 @@ article {
     border: 1px solid var(--lorevault-border);
     border-radius: var(--lorevault-radius);
     overflow: hidden;
+  }
+}
+
+.center:is(.full-width, .minimal) > article {
+  p,
+  li {
+    max-width: var(--lorevault-reading-measure);
   }
 }
 
