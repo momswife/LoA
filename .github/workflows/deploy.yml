@@ -62,6 +62,9 @@ jobs:
       - name: Build site
         run: npm run build:ci
 
+      - name: Verify pre-v5 publishing URLs
+        run: node scripts/check-pre-v5-urls.mjs
+
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:

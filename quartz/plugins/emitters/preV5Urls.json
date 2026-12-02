@@ -1,0 +1,2295 @@
+{
+  "redirects": [
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/Explore-Locations.html"],
+      "to": "aerathon---eternal-labyrinths/explore-locations.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/I.-Elder-Civilizations/The-Convergence-Courts.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/I.-Elder-Civilizations/The-Convergence-Courts.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/i.-elder-civilizations/02.-the-convergence-courts.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/I.-Elder-Civilizations/The-Great-Drift.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/I.-Elder-Civilizations/The-Great-Drift.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/04.-conflicts,-catastrophes,--and--treaties/ii.-catastrophes--and--civilizational-ruptures/04.-the-drift-migrations.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/I.-Elder-Civilizations/The-Orichalcum-Age.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/I.-Elder-Civilizations/The-Orichalcum-Age.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/i.-elder-civilizations/01.-the-orichalcum-civilizations.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/I.-Elder-Civilizations/Treaty-of-Breath-and-Beast.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/I.-Elder-Civilizations/Treaty-of-Breath--and--Beast.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/04.-conflicts,-catastrophes,--and--treaties/iii.-treaties,-concords--and--political-settlements/04.-the-treaty-of-breath--and--beast.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/I.-Elder-Civilizations/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/i.-elder-civilizations/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/II.-Brethren-Traditions/Pilgrims-of-the-Three-Lanterns.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/II.-Brethren-Traditions/Pilgrims-of-the-Three-Lanterns.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/05.-figures,-institutions,-houses--and--lineages/ii.-institutions/04.-pilgrims-of-the-three-lanterns.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/II.-Brethren-Traditions/River-Kingdoms-of-Old-Louvain.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/II.-Brethren-Traditions/River-Kingdoms-of-Old-Louvain.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/i.-elder-civilizations/08.-river-kingdoms-of-old-louvain.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/II.-Brethren-Traditions/The-Bastion-Quarters-of-Allemance.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/II.-Brethren-Traditions/The-Bastion-Quarters-of-Allemance.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/06.-relics,-ruins,--and--archaeological-records/ii.-ruins--and--archaeological-sites/07.-the-bastion-quarters-of-allemance.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/II.-Brethren-Traditions/The-Ember-Collegia.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/II.-Brethren-Traditions/The-Ember-Collegia.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/05.-figures,-institutions,-houses--and--lineages/ii.-institutions/05.-the-ember-collegia.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/II.-Brethren-Traditions/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/ii.-brethren-peoples--and--traditions/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/III.-Beastfolk-Kinships/Iron-Mane-Forgefiefs.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/III.-Beastfolk-Kinships/Iron-Mane-Forgefiefs.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iii.-beastfolk-kinships/09.-iron-mane-forgefiefs.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/III.-Beastfolk-Kinships/Mourn-Howl-Circles.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/III.-Beastfolk-Kinships/Mourn-Howl-Circles.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iii.-beastfolk-kinships/11.-mourn-howl-circles.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/III.-Beastfolk-Kinships/Pride-of-Seven-Roads.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/III.-Beastfolk-Kinships/Pride-of-Seven-Roads.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iii.-beastfolk-kinships/07.-pride-of-seven-roads.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/III.-Beastfolk-Kinships/Shell-Ledger-Houses.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/III.-Beastfolk-Kinships/Shell-Ledger-Houses.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iii.-beastfolk-kinships/10.-shell-ledger-houses.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/III.-Beastfolk-Kinships/The-Sky-Reeve-Clans.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/III.-Beastfolk-Kinships/The-Sky-Reeve-Clans.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iii.-beastfolk-kinships/08.-the-sky-reeve-clans.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/III.-Beastfolk-Kinships/The-Stone-Song-Confederacy.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/III.-Beastfolk-Kinships/The-Stone-Song-Confederacy.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iii.-beastfolk-kinships/06.-the-stone-song-confederacy.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/III.-Beastfolk-Kinships/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iii.-beastfolk-kinships/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/IV.-Shared-Customs-and-Ways/Birth,-Bond,-and-Burial.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/IV.-Shared-Customs--and--Ways/Birth,-Bond,--and--Burial.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iv.-shared-customs--and--ways/01.-birth,-bond,--and--burial.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/IV.-Shared-Customs-and-Ways/Dress-and-Sign.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/IV.-Shared-Customs--and--Ways/Dress--and--Sign.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iv.-shared-customs--and--ways/02.-dress--and--sign.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/IV.-Shared-Customs-and-Ways/The-Laws-Invisible.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/IV.-Shared-Customs--and--Ways/The-Laws-Invisible.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iv.-shared-customs--and--ways/03.-the-laws-invisible.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/IV.-Shared-Customs-and-Ways/Tongues-of-the-Old-Way.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Ancient-Peoples--and--Culture/IV.-Shared-Customs--and--Ways/Tongues-of-the-Old-Way.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iv.-shared-customs--and--ways/04.-tongues-of-the-old-way.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/IV.-Shared-Customs-and-Ways/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/iv.-shared-customs--and--ways/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Ancient-Peoples-and-Culture/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/Aerathonian-Calendar.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/Aerathonian-Calendar.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/∅-aerathonian-calendar.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/Chronological-Timeline-of-Aerathon.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/Chronological-Timeline-of-Aerathon.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/∅-chronological-timeline-of-aerathon.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/I.-The-Age-of-Crowns.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/I.-The-Age-of-Crowns.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/01.-the-age-of-crowns.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/II.-The-Age-of-Chains.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/II.-The-Age-of-Chains.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/02.-the-age-of-chains.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/III.-The-Age-of-Embers.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/III.-The-Age-of-Embers.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/03.-the-age-of-embers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/IV.-The-Age-of-Collapse.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/IV.-The-Age-of-Collapse.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/04.-the-age-of-collapse.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/V.-The-Age-of-Delving.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/V.-The-Age-of-Delving.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/05.-the-age-of-delving.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/VI.-The-Age-of-Spectacle.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Eras--and--Timelines/VI.-The-Age-of-Spectacle.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/06.-the-age-of-spectacle.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Eras-and-Timelines/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/02.-eras--and--timelines/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/Old-Beastfolk-Pantheon.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/Old-Beastfolk-Pantheon.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/iii.-divinity--and--the-two-heavens/04.-the-old-beastfolk-pantheon.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/The-Dawn-Pantheon.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/The-Dawn-Pantheon.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/iii.-divinity--and--the-two-heavens/02.-the-dawn-pantheon.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/The-Divine-Realms.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/The-Divine-Realms.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/iii.-divinity--and--the-two-heavens/05.-divine-realms-and-celestial-roads.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/The-Quiet-Edict.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/The-Quiet-Edict.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/i.-cosmology--and--origins/06.-the-quiet-edict.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/The-Veiled-Meridian.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/The-Veiled-Meridian.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/iv.-souls,-death--and--the-realms-beyond/02.-death-and-the-veiled-meridian.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/i.-cosmology--and--origins/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Early-Labyrinth-Theories/Divine-Metaphysics-and-Labyrinth-Theory.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Early-Labyrinth-Theories/Divine-Metaphysics--and--Labyrinth-Theory.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/v.-early-labyrinth-theories/01.-divine-metaphysics-and-labyrinth-theory.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Early-Labyrinth-Theories/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/v.-early-labyrinth-theories/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/index.html"],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations-and-Labyrinth-Born/Cognivore-Leech.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations--and--Labyrinth-Born/Cognivore-Leech.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/v.-aberrations--and--labyrinth-born/01.-cognivore-leech.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations-and-Labyrinth-Born/Echo-Sliver.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations--and--Labyrinth-Born/Echo-Sliver.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/v.-aberrations--and--labyrinth-born/02.-echo-sliver.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations-and-Labyrinth-Born/Meatglass-Serpent.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations--and--Labyrinth-Born/Meatglass-Serpent.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/v.-aberrations--and--labyrinth-born/03.-meatglass-serpent.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations-and-Labyrinth-Born/Mirror-Husk.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations--and--Labyrinth-Born/Mirror-Husk.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/v.-aberrations--and--labyrinth-born/04.-mirror-husk.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations-and-Labyrinth-Born/The-Shattered-Choir.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations--and--Labyrinth-Born/The-Shattered-Choir.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/v.-aberrations--and--labyrinth-born/05.-the-shattered-choir.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Aberrations-and-Labyrinth-Born/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/v.-aberrations--and--labyrinth-born/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts-and-Fauna/Crag-Hound.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts--and--Fauna/Crag-Hound.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/i.-beasts--and--fauna/01.-crag-hound.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts-and-Fauna/Dewflame-Moth.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts--and--Fauna/Dewflame-Moth.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/i.-beasts--and--fauna/02.-dewflame-moth.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts-and-Fauna/Frost-Mane-Elk.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts--and--Fauna/Frost-Mane-Elk.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/i.-beasts--and--fauna/03.-frost-mane-elk.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts-and-Fauna/Iron-Bough-Boar.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts--and--Fauna/Iron-Bough-Boar.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/i.-beasts--and--fauna/04.-iron-bough-boar.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts-and-Fauna/Sandglass-Vulture.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts--and--Fauna/Sandglass-Vulture.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/i.-beasts--and--fauna/05.-sandglass-vulture.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Beasts-and-Fauna/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/i.-beasts--and--fauna/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics-and-Artificial-Life/Aether-Sentinels.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics--and--Artificial-Life/Aether-Sentinels.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iv.-constructs,-relics--and--artificial-life/01.-aether-sentinels.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics-and-Artificial-Life/Chain-Born.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics--and--Artificial-Life/Chain-Born.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iv.-constructs,-relics--and--artificial-life/02.-chain-born.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics-and-Artificial-Life/Iron-Spindle-Weavers.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics--and--Artificial-Life/Iron-Spindle-Weavers.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iv.-constructs,-relics--and--artificial-life/03.-iron-spindle-weavers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics-and-Artificial-Life/Vox-Engines.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics--and--Artificial-Life/Vox-Engines.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iv.-constructs,-relics--and--artificial-life/04.-vox-engines.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Constructs,-Relics-and-Artificial-Life/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iv.-constructs,-relics--and--artificial-life/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine-and-Mythic/Aurora-Stag.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine--and--Mythic/Aurora-Stag.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vi.-divine--and--mythic/01.-aurora-stag.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine-and-Mythic/Echo-of-Lathander.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine--and--Mythic/Echo-of-Lathander.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vi.-divine--and--mythic/02.-echo-of-lathander.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine-and-Mythic/Forge-Wyrms-of-Dain.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine--and--Mythic/Forge-Wyrms-of-Dain.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vi.-divine--and--mythic/03.-forge-wyrms-of-dain.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine-and-Mythic/Lily-Seraph.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine--and--Mythic/Lily-Seraph.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vi.-divine--and--mythic/04.-lily-seraph.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine-and-Mythic/Sun-Bull's-Mirage.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine--and--Mythic/Sun-Bull's-Mirage.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vi.-divine--and--mythic/05.-sun-bull's-mirage.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Divine-and-Mythic/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vi.-divine--and--mythic/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals-and-Weather-Born/Ash-Herald.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals--and--Weather-Born/Ash-Herald.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ii.-elementals--and--weather-born/01.-ash-herald.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals-and-Weather-Born/Glassfire-Djinn.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals--and--Weather-Born/Glassfire-Djinn.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ii.-elementals--and--weather-born/02.-glassfire-djinn.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals-and-Weather-Born/Stormwraith.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals--and--Weather-Born/Stormwraith.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ii.-elementals--and--weather-born/03.-stormwraith.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals-and-Weather-Born/Tide-Heart-Leviathan.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals--and--Weather-Born/Tide-Heart-Leviathan.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ii.-elementals--and--weather-born/04.-tide-heart-leviathan.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals-and-Weather-Born/Whisper-Gale.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals--and--Weather-Born/Whisper-Gale.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ii.-elementals--and--weather-born/05.-whisper-gale.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Elementals-and-Weather-Born/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ii.-elementals--and--weather-born/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct-and-Disappeared/Glassfolk.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct--and--Disappeared/Glassfolk.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/vi.-extinct--and--disappeared-peoples/01.-glassfolk.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct-and-Disappeared/Moonstalkers.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct--and--Disappeared/Moonstalkers.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/vi.-extinct--and--disappeared-peoples/02.-moonstalkers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct-and-Disappeared/The-Pale-Kith.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct--and--Disappeared/The-Pale-Kith.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/vi.-extinct--and--disappeared-peoples/03.-the-pale-kith.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct-and-Disappeared/The-Wyrm-Choir-of-Namira.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct--and--Disappeared/The-Wyrm-Choir-of-Namira.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/03.-ancient-peoples--and--civilizations/vi.-extinct--and--disappeared-peoples/04.-the-wyrm-choir-of-namira.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born-and-Illusionary/Hollow-Dancers.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born--and--Illusionary/Hollow-Dancers.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iii.-fey,-dream-born--and--illusionary/01.-hollow-dancers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born-and-Illusionary/Lachyrmoths.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born--and--Illusionary/Lachyrmoths.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iii.-fey,-dream-born--and--illusionary/02.-lachyrmoths.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born-and-Illusionary/Lantern-Fawns.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born--and--Illusionary/Lantern-Fawns.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iii.-fey,-dream-born--and--illusionary/03.-lantern-fawns.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born-and-Illusionary/Mendlings.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born--and--Illusionary/Mendlings.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iii.-fey,-dream-born--and--illusionary/04.-mendlings.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born-and-Illusionary/Thorncourt-Harriers.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born--and--Illusionary/Thorncourt-Harriers.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iii.-fey,-dream-born--and--illusionary/05.-thorncourt-harriers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Fey,-Dream-Born-and-Illusionary/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/iii.-fey,-dream-born--and--illusionary/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic-and-Corrupted/Blightborn-Seraphs.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic--and--Corrupted/Blightborn-Seraphs.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vii.-infernal,-demonic--and--corrupted/01.-blightborn-seraphs.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic-and-Corrupted/Cinder-Imps.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic--and--Corrupted/Cinder-Imps.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vii.-infernal,-demonic--and--corrupted/02.-cinder-imps.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic-and-Corrupted/Mirrorfiend.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic--and--Corrupted/Mirrorfiend.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vii.-infernal,-demonic--and--corrupted/03.-mirrorfiend.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic-and-Corrupted/Sin-Root.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic--and--Corrupted/Sin-Root.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vii.-infernal,-demonic--and--corrupted/04.-sin-root.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic-and-Corrupted/Veryriss-Spawn.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic--and--Corrupted/Veryriss-Spawn.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vii.-infernal,-demonic--and--corrupted/05.-veryiss-spawns.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Infernal,-Demonic-and-Corrupted/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/vii.-infernal,-demonic--and--corrupted/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,-and-Forgotten/Choir-Bone-Angels.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,--and--Forgotten/Choir-Bone-Angels.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/viii.-undead,-echoed,--and--forgotten/01.-choir-bone-angels.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,-and-Forgotten/Glass-Eyed-Pilgrim.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,--and--Forgotten/Glass-Eyed-Pilgrim.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/viii.-undead,-echoed,--and--forgotten/02.-glass-eyed-pilgrim.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,-and-Forgotten/Riftspawn-Remnant.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,--and--Forgotten/Riftspawn-Remnant.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/viii.-undead,-echoed,--and--forgotten/03.-riftspawn-remnant.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,-and-Forgotten/Snow-Echo-Phantoms.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,--and--Forgotten/Snow-Echo-Phantoms.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/viii.-undead,-echoed,--and--forgotten/04.-snow-echo-phantoms.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,-and-Forgotten/The-Black-Saint.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,--and--Forgotten/The-Black-Saint.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/viii.-undead,-echoed,--and--forgotten/05.-the-black-saint.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Undead,-Echoed,-and-Forgotten/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/viii.-undead,-echoed,--and--forgotten/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Unique-and-Legendary/The-Glass-Mother.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Unique--and--Legendary/The-Glass-Mother.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ix.-unique--and--legendary/01.-the-glass-mother.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Unique-and-Legendary/The-Hundred-Tongued-Leviathan.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Unique--and--Legendary/The-Hundred-Tongued-Leviathan.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ix.-unique--and--legendary/02.-the-hundred-tongued-leviathan.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Unique-and-Legendary/The-Sleeping-Mouth.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Unique--and--Legendary/The-Sleeping-Mouth.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ix.-unique--and--legendary/03.-the-sleeping-mouth.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Unique-and-Legendary/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/ix.-unique--and--legendary/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Al'Ar/Mjinbou.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Al'Ar/Mjinbou.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/1.-subregions/2.-aurica/1.-settlements/01.-mjinbou.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Al'Ar/Muraya.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Al'Ar/Muraya.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/1.-subregions/6.-sampura/1.-settlements/01.-muraya.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Al'Ar/Tempestat-(Capital).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Al'Ar/Tempestat-(Capital).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/1.-subregions/4.-kandela/1.-settlements/01.-tempestat-(capital).html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Al'Ar/Thalassar.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Al'Ar/Thalassar.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/1.-subregions/1.-greater-al'ar/settlements/01.-thalassar.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Al'Ar/Trebes.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Al'Ar/Trebes.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/1.-subregions/6.-sampura/1.-settlements/02.-trebes.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Al'Ar/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Baritte.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Baritte.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/1.-greater-allemance/1.-settlements/02.-baritte.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Barraille.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Barraille.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/2.-glasrún/1.-settlements/01.-barraille.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Bellhaven.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Bellhaven.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/1.-greater-allemance/1.-settlements/03.-bellhaven.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Daltiarna.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Daltiarna.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/2.-glasrún/1.-settlements/02.-daltiarna.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Domeall.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Domeall.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/2.-glasrún/1.-settlements/04.-domeall.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Gocaire.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Gocaire.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/2.-glasrún/1.-settlements/05.-gocaire.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Goldentide.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Goldentide.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/5.-alley-basin/1.-settlements/02.-goldentide.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Louvain-(Global-Capital).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Louvain-(Global-Capital).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/1.-greater-allemance/1.-settlements/01.-louvain-(global-capital).html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Mansque.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Mansque.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/5.-alley-basin/1.-settlements/03.-mansque.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Patrie.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Patrie.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/1.-greater-allemance/1.-settlements/07.-patrie.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Riverbed-City.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Riverbed-City.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/3.-western-cradle/1.-settlements/01.-riverbed-city.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/Sourisport.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Allemance/Sourisport.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/1.-greater-allemance/1.-settlements/08.-sourisport.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Allemance/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Castaway-Point.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Castaway-Point.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/2.-bat'yan/1.-settlements/01.-castaway-point.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Far'soro.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Far'soro.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/5.-malduta-bay/1.-settlements/01.-far'soro.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Fort-Tawiran.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Fort-Tawiran.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/2.-bat'yan/1.-settlements/02.-fort-tawiran.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Glimmerpool.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Glimmerpool.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/7.-bey's-head-mountains/1.-settlements/01.-glimmerpool.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Kala'bil.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Kala'bil.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/2.-bat'yan/1.-settlements/03.-kala'bil.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Kazmak-ve-Küzmek.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Kazmak-ve-Küzmek.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/6.-beylik/1.-settlements/02.-kazmak-ve-küzmek.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Linang.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Linang.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/2.-bat'yan/1.-settlements/04.-linang.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/Tilkisan-(Capital).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Arneria/Tilkisan-(Capital).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/6.-beylik/1.-settlements/01.-tilkisan-(capital).html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Arneria/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/Edelstann.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Oria/Edelstann.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/2.-vanlig/1.-settlements/01.-edelstann.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/Frostguarde-City.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Oria/Frostguarde-City.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/4.-nattefrost/1.-settlements/01.-frostguarde-city.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/Heltenlave.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Oria/Heltenlave.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/2.-vanlig/1.-settlements/02.-heltenlave.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/Jegervalt.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Oria/Jegervalt.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/6.-grensa/1.-settlements/01.-jegervalt.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/Podgorod.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Oria/Podgorod.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/7.-lisvenn/1.-settlements/02.-podgorod.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/Priozhevsky.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Oria/Priozhevsky.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/3.-strannik/1.-settlements/01.-priozhevsky.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/Severport.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Oria/Severport.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/5.-zaros-mountains/1.-settlements/02.-severport.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Oria/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Bella-Madre.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Bella-Madre.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/1.-greater-vinyot/1.-settlements/02.-bella-madre.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Dole-(Capital).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Dole-(Capital).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/1.-greater-vinyot/1.-settlements/01.-dole-(capital).html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Landbridge.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Landbridge.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/8.-kelvonostro-wetlands/1.-settlements/02.-landbridge.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Malarthain-Stronghold.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Malarthain-Stronghold.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/3.-fortunata-hills/1.-settlements/01.-malarthain-stronghold.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Porta-Strega.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Porta-Strega.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/10.-calorwood/1.-settlements/01.-porta-strega.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Porta-Ventura.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Porta-Ventura.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/10.-calorwood/1.-settlements/02.-porta-ventura.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Ruby-Bay.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Ruby-Bay.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/1.-greater-vinyot/1.-settlements/08.-ruby-bay.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Southwinds.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Southwinds.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/1.-greater-vinyot/1.-settlements/05.-southwinds.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/Springbok's-Flight.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Major-Cities/Vinyot/Springbok's-Flight.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/1.-greater-vinyot/1.-settlements/06.-springbok's-flight.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/Vinyot/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Major-Cities/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Allemance/Dermad.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Allemance/Dermad.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/2.-glasrún/1.-settlements/03.-dermad.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Allemance/Erin.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Allemance/Erin.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/1.-greater-allemance/1.-settlements/05.-erin.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Allemance/Fort-Kingsfang.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Allemance/Fort-Kingsfang.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/5.-alley-basin/1.-settlements/01.-fort-kingsfang.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Allemance/Silette.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Allemance/Silette.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/4.-mothershead/1.-settlements/01.-silette.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Allemance/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Oria/Doloretsk.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Oria/Doloretsk.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/1.-greater-oria/1.-settlements/01.-doloretsk.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Oria/Fallensky's-Rest.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Oria/Fallensky's-Rest.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/1.-greater-oria/1.-settlements/02.-fallensky's-rest.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Oria/Gonlev.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Oria/Gonlev.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/7.-lisvenn/1.-settlements/01.-gonlev.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Oria/Isfisk.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Oria/Isfisk.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/2.-vanlig/1.-settlements/03.-isfisk.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Oria/Tulivuori.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Oria/Tulivuori.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/1.-greater-oria/1.-settlements/03.-tulivuori.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Oria/Zaros.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Oria/Zaros.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/5.-zaros-mountains/1.-settlements/01.-zaros.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Oria/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Vinyot/Arloris.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Vinyot/Arloris.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/7.-vincitri-prairie/1.-settlements/01.-arloris.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Vinyot/Dungeon-Town.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Vinyot/Dungeon-Town.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/1.-greater-vinyot/1.-settlements/03.-dungeon-town.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Vinyot/Gonlaro.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Vinyot/Gonlaro.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/8.-kelvonostro-wetlands/1.-settlements/01.-gonlaro.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Vinyot/Verglass.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Vinyot/Verglass.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/5.-luck's-end/1.-settlements/01.-verglass.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Vinyot/Wingsmeet.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles--and--Towns/Towns/Vinyot/Wingsmeet.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/1.-greater-vinyot/1.-settlements/07.-wingsmeet.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/Vinyot/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/2.-settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/Towns/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Cities,-Isles-and-Towns/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Arcanet-Ceremony.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Arcanet-Ceremony.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/02.-arcanet-ceremony.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Arcanet-Core.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Arcanet-Core.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/03.-arcanet-core.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Delver-Registration.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Delver-Registration.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/01.-delving-registration.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Unified-Delving-Merit-Index.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/Unified-Delving-Merit-Index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/04.-unified-delving-merit-index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Foundational-Knowledge/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules-and-Regulations/Canon-Charter-(MDO).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules--and--Regulations/Canon-Charter-(MDO).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/08.-canon-charter-(mdo).html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules-and-Regulations/Ethical-Delving.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules--and--Regulations/Ethical-Delving.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/06.-ethical-delving.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules-and-Regulations/Labryinth-Safety-and-Compliance.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules--and--Regulations/Labryinth-Safety--and--Compliance.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/07.-labyrinth-safety--and--compliance.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules-and-Regulations/Labyrinth-Classifications.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules--and--Regulations/Labyrinth-Classifications.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/05.-labyrinth-classifications.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/Rules-and-Regulations/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Delver-Orientation/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Audience-Tipping.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Audience-Tipping.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/v.-broadcasts,-audiences--and--sponsorship/02.-audience-tipping.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Broadcast-Manipulation-Laws.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Broadcast-Manipulation-Laws.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/v.-broadcasts,-audiences--and--sponsorship/04.-broadcast-manipulation-laws.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Live-Bets-and-Fame-Calculation.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Live-Bets--and--Fame-Calculation.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/v.-broadcasts,-audiences--and--sponsorship/03.-live-bets--and--fame-calculation.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Sponsorship-and-Audience-Power.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/Sponsorship--and--Audience-Power.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/v.-broadcasts,-audiences--and--sponsorship/01.-sponsorship--and--audience-power.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Audience-Influence/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/v.-broadcasts,-audiences--and--sponsorship/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Arcane-Broadcast-Authority-(ABA).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Arcane-Broadcast-Authority-(ABA).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/i.-continental-institutions/2.-arcane-broadcast-authority-(aba)/01.-arcane-broadcast-authority-(aba).html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Divine-Oculi.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Divine-Oculi.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/06.-magic,-technology--and--infrastructure/ii.-scrytech--and--public-communication/02.-divine-oculi.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Grand-Scrying-Network-(GSN).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Grand-Scrying-Network-(GSN).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/06.-magic,-technology--and--infrastructure/ii.-scrytech--and--public-communication/03.-grand-scrying-network-(gsn).html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Scrying-Architecture.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/Scrying-Architecture.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/06.-magic,-technology--and--infrastructure/ii.-scrytech--and--public-communication/01.-scrying-architecture.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/Scrytech/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/06.-magic,-technology--and--infrastructure/ii.-scrytech--and--public-communication/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/Livestreaming-Spectacle/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/v.-broadcasts,-audiences--and--sponsorship/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/Labyrinth-Safety/Breach-Contaiment.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/Labyrinth-Safety/Breach-Contaiment.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/ii.-field-operations--and--safety/02.-breach-containment.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/Labyrinth-Safety/Labyrinth-Cartography.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/Labyrinth-Safety/Labyrinth-Cartography.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/ii.-field-operations--and--safety/01.-labyrinth-cartography.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/Labyrinth-Safety/Relic-Handling-and-Regulation.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/Labyrinth-Safety/Relic-Handling--and--Regulation.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/ii.-field-operations--and--safety/03.-relic-handling--and--regulation.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/Labyrinth-Safety/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/ii.-field-operations--and--safety/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/On-site-Operations/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/ii.-field-operations--and--safety/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Delving-Guide/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Al'Ar.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Al'Ar.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/∅-al'ar.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Allemance.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Allemance.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/∅-allemance.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Arneia.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Arneia.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/∅-arneria.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Oria.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Oria.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/∅-oria.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Vinyot.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/Vinyot.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/∅-vinyot.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Five-Greater-Regions/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Dunes-of-the-Sun-Bull.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Dunes-of-the-Sun-Bull.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/3.-geography--and--landmarks/07.-dunes-of-the-sun-bull.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Monster-Meadows.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Monster-Meadows.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/3.-geography--and--landmarks/10.-monster-meadows.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Nattefrost.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Nattefrost.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/4.-oria/1.-subregions/4.-nattefrost/∅-nattefrost.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Symphony-Canyon.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Symphony-Canyon.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/3.-geography--and--landmarks/13.-symphony-canyon.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Tempestrise.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Tempestrise.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/3.-geography--and--landmarks/39.-tempestrise.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/The-Blackwild.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/The-Blackwild.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/3.-the-blackwild/∅-the-blackwild.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/The-Kasho'ta-Caves.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/The-Kasho'ta-Caves.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/1.-al'ar/3.-geography--and--landmarks/05.-the-kasho'ta-caves.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Throne-of-Easterlilies.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Throne-of-Easterlilies.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/3.-geography--and--landmarks/40.-throne-of-the-easterlilies.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Uriah's-Wood.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Uriah's-Wood.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/3.-geography--and--landmarks/05.-uriah's-wood.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Verges-of-Ash.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/Verges-of-Ash.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/3.-geography--and--landmarks/41.-verges-of-ash.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Notable-Distinct-Regions/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/Bat'yan.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/Bat'yan.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/3.-arneria/1.-subregions/2.-bat'yan/∅-bat'yan.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/Glasrún.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/Glasrún.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/2.-allemance/1.-subregions/2.-glasrún/∅-glasrún.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/The-Fortunata-Hills.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/The-Fortunata-Hills.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/5.-vinyot/1.-subregions/3.-fortunata-hills/∅-fortunata-hills.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/i.-aerathon/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Dreaming.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Dreaming.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/ii.-the-hidden-planes/01.-the-dreaming.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Feywilds.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Feywilds.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/ii.-the-hidden-planes/02.-the-feywilds.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Netherworlds.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Netherworlds.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/ii.-the-hidden-planes/03.-the-netherworld.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Shattersea.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Shattersea.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/ii.-the-hidden-planes/04.-the-shattersea.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Wanehallow.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/The-Wanehallow.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/ii.-the-hidden-planes/05.-the-wanehollow.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/II.-The-Hidden-Planes/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/ii.-the-hidden-planes/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/III.-The-Crossroads/The-Astral-Sea.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/III.-The-Crossroads/The-Astral-Sea.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/iii.-the-crossroads/01.-the-astral-sea.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/III.-The-Crossroads/The-Loamlink.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/III.-The-Crossroads/The-Loamlink.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/iii.-the-crossroads/02.-the-loamlink.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/III.-The-Crossroads/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/iii.-the-crossroads/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/01.-regions,-realms--and--settlements/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Government-Entities/Ministry-of-Delver-Operations-(MDO)/Ministry-Hierarchy-Tree.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Government-Entities/Ministry-of-Delver-Operations-(MDO)/Ministry-Hierarchy-Tree.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/i.-continental-institutions/1.-ministry-of-delving-operations-(mdo)/01b.-ministry-hierarchy-tree.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Government-Entities/Ministry-of-Delver-Operations-(MDO)/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/i.-continental-institutions/1.-ministry-of-delving-operations-(mdo)/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Government-Entities/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/i.-continental-institutions/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/Argent-Banner.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/Argent-Banner.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/02.-argent-banner.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/Cinderpaw-Pact.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/Cinderpaw-Pact.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/06.-cinderpaw-pact.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/Crimson-Reavers.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/Crimson-Reavers.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/03.-crimson-reavers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/Dawnwright-Circe.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/Dawnwright-Circe.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/08.-dawnwright-circe.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/Emberlight-Union.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/Emberlight-Union.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/07.-emberlight-union.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/Iron-Bough-Syndicate.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/Iron-Bough-Syndicate.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/05.-iron-bough-syndicate.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/The-Free-Company.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/The-Free-Company.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/01.-the-free-company.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/Verdant-Collision.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild-Archive/Verdant-Collision.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/04.-verdant-collision.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-Archive/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/1.-guild-registry/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-and-Delver-Info/Guild-Application-Process.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild--and--Delver-Info/Guild-Application-Process.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/01.-guild-application-process.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-and-Delver-Info/Guilds-Overview.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/Guild--and--Delver-Info/Guilds-Overview.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/∅-guilds--and--delvers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/Guild-and-Delver-Info/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iii.-guilds--and--charters/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Atticus.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Atticus.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/01.-atticus.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Auntie-Biscuit.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Auntie-Biscuit.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/02.-auntie-biscuit.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Fondo-Fizzlefield.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Fondo-Fizzlefield.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/03.-fondo-fizzlefield.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Huldiberaht-Schnofinkel.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Huldiberaht-Schnofinkel.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/04.-huldiberaht-schnofinkel.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Inflato-the-Clown-Pervert.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Inflato-the-Clown-Pervert.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/05.-inflato-the-clown-pervert.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Jon-Delver.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Jon-Delver.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/06.-jon-delver.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Kethrin-Veyr.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Kethrin-Veyr.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/07.-kethrin-veyr.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Mother-Elowen.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Mother-Elowen.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/08.-mother-elowen.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Sable-Rook.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Sable-Rook.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/09.-sable-rook.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Sister-Judiith.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Sister-Judiith.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/10.-sister-judiith.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Skarn-the-Emberborn.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Skarn-the-Emberborn.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/11.-skarn-the-emberborn.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/Togi.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Active/Togi.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/12.-togi.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Active/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/1.-active/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Lost/Arthur-'Cap'-Penjamin.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Lost/Arthur-'Cap'-Penjamin.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/2.-lost/01.-arthur-'cap'-penjamin.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Lost/Kurk.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Lost/Kurk.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/2.-lost/02.-kurk.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Lost/Nix-Whispertail.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Lost/Nix-Whispertail.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/2.-lost/03.-nix-whispertail.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Lost/Varka-Naul.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Lost/Varka-Naul.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/2.-lost/04.-varka-naul.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Lost/Zaheel-Rhassan.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Lost/Zaheel-Rhassan.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/2.-lost/05.-zaheel-rhassan.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Lost/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/2.-lost/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Retired/Batariel.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Retired/Batariel.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/3.-retired/01.-batariel.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Retired/Zippo-Chumgis.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Guilds--and--Delvers/S-Class-Delvers/Retired/Zippo-Chumgis.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/3.-retired/02.-zippo-chumgis.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/Retired/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/3.-retired/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/S-Class-Delvers/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/iv.-delver-registry/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Guilds-and-Delvers/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Al'Ar.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Al'Ar.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/ii.-regional-governments--and--politics/01.-regional-politics-of-al'ar.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Allemance.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Allemance.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/ii.-regional-governments--and--politics/02.-regional-politics-of-allemance.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Arneria.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Arneria.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/ii.-regional-governments--and--politics/03.-regional-politics-of-arneria.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Oria.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Oria.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/ii.-regional-governments--and--politics/04.-regional-politics-of-oria.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Vinyot.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/Vinyot.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/ii.-regional-governments--and--politics/05.-regional-politics-of-vinyot.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Regional-Politics/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/ii.-regional-governments--and--politics/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/Bat'yan.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/Bat'yan.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/iii.-sub-regional-governments--and--politics/01.-sub-regional-politics-of-bat'yan.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/Glasrún.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/Glasrún.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/iii.-sub-regional-governments--and--politics/02.-sub-regional-politics-of-glasrún.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/Houses-of-Oria.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/Houses-of-Oria.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/iii.-sub-regional-governments--and--politics/04.-sub-regional-politics-of-the-houses-of-oria.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/The-Fortunata-Hills.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/The-Fortunata-Hills.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/iii.-sub-regional-governments--and--politics/03.-sub-regional-politics-of-the-fortunata-hills.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/Sub-Regional-Politics/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/iii.-sub-regional-governments--and--politics/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Modern-Geopolitics/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Bovine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Bovine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/01.-bovine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Canine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Canine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/02.-canine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Celerine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Celerine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/03.-celerine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Cervine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Cervine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/04.-cervine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Equine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Equine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/05.-equine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Feline.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Feline.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/06.-feline.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ferine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ferine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/07.-ferine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Laetine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Laetine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/08.-laetine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ligonine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ligonine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/09.-ligonine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Murine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Murine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/10.-murine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ovine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ovine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/11.-ovine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Tenebrine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Tenebrine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/15.-tenebrine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ursine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Ursine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/16.-ursine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Vulpine.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Vulpine.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/17.-vulpine.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/3.-beastfolk/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Dwarf.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Dwarf.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/02.-dwarf.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Elves.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Elves.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/04.-elves.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Gnome.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Gnome.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/05.-gnome.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Goliath.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Goliath.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/07.-goliath.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Half-Orc.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Half-Orc.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/09.-half-orc.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Halfling.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Halfling.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/08.-halfling.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Human.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Human.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/10.-human.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Tiefling.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/Tiefling.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/12.-tiefling.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Brethren/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/4.-brethren/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Bat.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Bat.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/2.-avianfolk/02.-chiropterid.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Dragonborn.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Dragonborn.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/5.-mythicfolk/04.-dragonborn.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Jackal.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Jackal.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/5.-mythicfolk/07.-jackal.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Kobold.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/Kobold.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/5.-mythicfolk/08.-kobold.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Mythical-(DM-Approval)/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/5.-mythicfolk/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Active-Cults.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Active-Cults.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/iv.-faith-infrastructure,-politics--and--dissent/03.-active-cults.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Cultural-Worship.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Cultural-Worship.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/ii.-worship,-rites--and--religious-life/01.-cultural-worship.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Festivals,-Rites,-and-Prayers.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Festivals,-Rites,--and--Prayers.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/ii.-worship,-rites--and--religious-life/02.-festivals,-rites,--and--prayers.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Holy-Orders-and-Clergy.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Holy-Orders--and--Clergy.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/iii.-clergy,-orders--and--sacred-vocation/01.-holy-orders--and--clergy.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Modern-Aerathon-Pantheon.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Modern-Aerathon-Pantheon.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/i.-pantheons--and--inherited-traditions/01.-modern-aerathon-pantheon.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Modern-Faith-Infrastructure.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Modern-Faith-Infrastructure.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/iv.-faith-infrastructure,-politics--and--dissent/01.-modern-faith-infrastructure.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Paladins-and-Clerics.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Paladins--and--Clerics.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/iii.-clergy,-orders--and--sacred-vocation/02.-paladins--and--clerics.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/Religion-and-Politics.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/Religion--and--Politics.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/iv.-faith-infrastructure,-politics--and--dissent/02.-religion--and--politics.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/index.html"],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/III.-Monthly-Ledger/Bounties-and-Mission-Board/Mission-and-Bounty-Ranking-System.html",
+        "Aerathon---Eternal-Labyrinths/III.-Monthly-Ledger/Bounties--and--Mission-Board/Mission--and--Bounty-Ranking-System.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/07.-delving,-guilds--and--the-spectacle/i.-orientation,-licensing--and--classification/11.-mission--and--bounty-ranking-system.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/III.-Monthly-Ledger/Bounties-and-Mission-Board/Standard-Hunt-Bounties/Monster-Tier-I.html",
+        "Aerathon---Eternal-Labyrinths/III.-Monthly-Ledger/Bounties--and--Mission-Board/Standard-Hunt-Bounties/Monster---Tier-I.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/iii.-monthly-ledger/01.-bounties--and--mission-board/viii.-standard-hunt-bounties/01.-monster---tier-i.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/III.-Monthly-Ledger/Bounties-and-Mission-Board/Standard-Hunt-Bounties/Monster-Tier-II.html",
+        "Aerathon---Eternal-Labyrinths/III.-Monthly-Ledger/Bounties--and--Mission-Board/Standard-Hunt-Bounties/Monster---Tier-II.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/iii.-monthly-ledger/01.-bounties--and--mission-board/viii.-standard-hunt-bounties/02.-monster---tier-ii.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/III.-Monthly-Ledger/Bounties-and-Mission-Board/Standard-Hunt-Bounties/Monster-Tier-III.html",
+        "Aerathon---Eternal-Labyrinths/III.-Monthly-Ledger/Bounties--and--Mission-Board/Standard-Hunt-Bounties/Monster---Tier-III.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/iii.-monthly-ledger/01.-bounties--and--mission-board/viii.-standard-hunt-bounties/03.-monster---tier-iii.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/III.-Monthly-Ledger/Bounties-and-Mission-Board/Standard-Hunt-Bounties/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/iii.-monthly-ledger/01.-bounties--and--mission-board/viii.-standard-hunt-bounties/index.html"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/III.-Monthly-Ledger/Bounties-and-Mission-Board/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/iii.-monthly-ledger/01.-bounties--and--mission-board/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/III.-Monthly-Ledger/index.html"],
+      "to": "aerathon---eternal-labyrinths/iii.-monthly-ledger/index.html"
+    },
+    {
+      "from": ["Aerathon-Eternal-Labyrinths/index.html"],
+      "to": "aerathon---eternal-labyrinths/index.html"
+    },
+    {
+      "from": ["tags/97-H.html"],
+      "to": "tags/97-h_.html"
+    }
+  ],
+  "notices": [
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/Prehistoric-Divine-Conflicts.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/Prehistoric-Divine-Conflicts.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/i.-cosmology--and--origins/index.html",
+      "title": "Prehistoric Divine Conflicts"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/The-Afterlife.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/The-Afterlife.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/iv.-souls,-death--and--the-realms-beyond/index.html",
+      "title": "The Afterlife"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/The-Nature-of-Divinity.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/The-Nature-of-Divinity.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/iii.-divinity--and--the-two-heavens/index.html",
+      "title": "The Nature of Divinity"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/I.-Annals-and-Antiquities/Fundamentals-of-Recorded-Reality/Cosmology-and-Origins/The-Two-Heavens.html",
+        "Aerathon---Eternal-Labyrinths/I.-Annals--and--Antiquities/Fundamentals-of-Recorded-Reality/Cosmology--and--Origins/The-Two-Heavens.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/i.-annals--and--antiquities/01.-fundamentals-of-recorded-reality/iii.-divinity--and--the-two-heavens/index.html",
+      "title": "The Two Heavens"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Bestiary/Extinct-and-Disappeared/index.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/08.-bestiary--and--field-phenomena/index.html",
+      "title": "Extinct and Disappeared"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/Houses-of-Oria.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Geographic-Regions/I.-The-Material-Realms/Sub-Regions/Houses-of-Oria.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/05.-governments--and--geopolitics/iii.-sub-regional-governments--and--politics/04.-sub-regional-politics-of-the-houses-of-oria.html",
+      "title": "Houses of Oria"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Avians-(Aarakocra).html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Races-of-Aerathon/Beastfolk/Avians-(Aarakocra).html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/02.-peoples,-lineages--and--cultures/i.-peoples--and--lineages/2.-avianfolk/∅-avianfolk.html",
+      "title": "Avians (Aarakocra)"
+    },
+    {
+      "from": [
+        "Aerathon-Eternal-Labyrinths/II.-The-Living-Atlas/Religion-and-Worship/The-Old-Beastfolk-Religion.html",
+        "Aerathon---Eternal-Labyrinths/II.-The-Living-Atlas/Religion--and--Worship/The-Old-Beastfolk-Religion.html"
+      ],
+      "to": "aerathon---eternal-labyrinths/ii.-the-living-atlas/03.-religion--and--worship/i.-pantheons--and--inherited-traditions/02.-surviving-old-court-traditions.html",
+      "title": "The Old Beastfolk Religion"
+    }
+  ],
+  "assets": {
+    "Aerathon-Eternal-Labyrinths/00f66285-8746-4377-a401-a631084177f6.webp": "aerathon---eternal-labyrinths/00f66285-8746-4377-a401-a631084177f6.webp",
+    "Aerathon-Eternal-Labyrinths/13c8b5b2-ffce-4253-ad91-779645e598c8.png": "aerathon---eternal-labyrinths/13c8b5b2-ffce-4253-ad91-779645e598c8.png",
+    "Aerathon-Eternal-Labyrinths/2cc4ec2f-53a5-4cf4-86ef-f85a4e802863.png": "aerathon---eternal-labyrinths/2cc4ec2f-53a5-4cf4-86ef-f85a4e802863.png",
+    "Aerathon-Eternal-Labyrinths/430c5505-2b1d-4d81-b3f5-f4469572c8cb.png": "aerathon---eternal-labyrinths/430c5505-2b1d-4d81-b3f5-f4469572c8cb.png",
+    "Aerathon-Eternal-Labyrinths/Map-of-Aerathon.jpg": "aerathon---eternal-labyrinths/map-of-aerathon.jpg",
+    "Aerathon-Eternal-Labyrinths/Pasted-image-20250909230721.png": "aerathon---eternal-labyrinths/pasted-image-20250909230721.png",
+    "Aerathon-Eternal-Labyrinths/Pasted-image-20251221160434.png": "aerathon---eternal-labyrinths/pasted-image-20251221160434.png",
+    "Aerathon-Eternal-Labyrinths/Pasted-image-20251221160806.png": "aerathon---eternal-labyrinths/pasted-image-20251221160806.png",
+    "Aerathon-Eternal-Labyrinths/b9d6d283-d14d-41d4-9565-cc479794ac05.webp": "aerathon---eternal-labyrinths/b9d6d283-d14d-41d4-9565-cc479794ac05.webp",
+    "Aerathon-Eternal-Labyrinths/c35c6c75-7d2a-4d36-b094-9b57c5ae4325.png": "aerathon---eternal-labyrinths/c35c6c75-7d2a-4d36-b094-9b57c5ae4325.png",
+    "Aerathon-Eternal-Labyrinths/e062b816-e700-4307-bad5-91ef7bb1e809.png": "aerathon---eternal-labyrinths/e062b816-e700-4307-bad5-91ef7bb1e809.png",
+    "Aerathon-Eternal-Labyrinths/ea378bd0-bc1c-44a0-9f7d-85f5bbf0b7c6.webp": "aerathon---eternal-labyrinths/ea378bd0-bc1c-44a0-9f7d-85f5bbf0b7c6.webp",
+    "Aerathon-Eternal-Labyrinths/f98dfd19-4ffc-48a6-b5cb-0812a2a00f6f.png": "aerathon---eternal-labyrinths/f98dfd19-4ffc-48a6-b5cb-0812a2a00f6f.png",
+    "Aerathon-Eternal-Labyrinths/{0257CD77-39B1-4FC7-AB70-C9967665E4E0}.png": "aerathon---eternal-labyrinths/{0257cd77-39b1-4fc7-ab70-c9967665e4e0}.png",
+    "Aerathon-Eternal-Labyrinths/{09854EBB-A340-42C6-A5F7-A901CAA03CCE}.png": "aerathon---eternal-labyrinths/{09854ebb-a340-42c6-a5f7-a901caa03cce}.png",
+    "Aerathon-Eternal-Labyrinths/{0BB7CE9D-E488-45A2-9899-7A9FE040C5CE}.png": "aerathon---eternal-labyrinths/{0bb7ce9d-e488-45a2-9899-7a9fe040c5ce}.png",
+    "Aerathon-Eternal-Labyrinths/{10BF09C7-E377-4288-8794-96FA1E871F19}.png": "aerathon---eternal-labyrinths/{10bf09c7-e377-4288-8794-96fa1e871f19}.png",
+    "Aerathon-Eternal-Labyrinths/{177E8EA4-E1F5-46E9-ABB5-E1CAE8BAA4EA}.png": "aerathon---eternal-labyrinths/{177e8ea4-e1f5-46e9-abb5-e1cae8baa4ea}.png",
+    "Aerathon-Eternal-Labyrinths/{27EFADFD-ECCD-4AAE-8E0D-AEDE4DD68B1A}.png": "aerathon---eternal-labyrinths/{27efadfd-eccd-4aae-8e0d-aede4dd68b1a}.png",
+    "Aerathon-Eternal-Labyrinths/{2C971D64-D0B3-46B6-888A-4D436FD8A24E}.png": "aerathon---eternal-labyrinths/{2c971d64-d0b3-46b6-888a-4d436fd8a24e}.png",
+    "Aerathon-Eternal-Labyrinths/{389F0DA3-17B5-431B-A247-C9C9DF9B89FC}.png": "aerathon---eternal-labyrinths/{389f0da3-17b5-431b-a247-c9c9df9b89fc}.png",
+    "Aerathon-Eternal-Labyrinths/{495FB63D-BB44-4297-83B1-33B85FA71C25}.png": "aerathon---eternal-labyrinths/{495fb63d-bb44-4297-83b1-33b85fa71c25}.png",
+    "Aerathon-Eternal-Labyrinths/{56758E40-6CC9-449A-A15B-2904FED3BCCD}.png": "aerathon---eternal-labyrinths/{56758e40-6cc9-449a-a15b-2904fed3bccd}.png",
+    "Aerathon-Eternal-Labyrinths/{5D247DAC-62DB-4321-877E-6E39F8A52A0F}.png": "aerathon---eternal-labyrinths/{5d247dac-62db-4321-877e-6e39f8a52a0f}.png",
+    "Aerathon-Eternal-Labyrinths/{64E2E152-115C-4F1E-89B2-682466752BB2}.png": "aerathon---eternal-labyrinths/{64e2e152-115c-4f1e-89b2-682466752bb2}.png",
+    "Aerathon-Eternal-Labyrinths/{7551C6A6-BA7D-405B-BB0B-3130BEEC4F55}.png": "aerathon---eternal-labyrinths/{7551c6a6-ba7d-405b-bb0b-3130beec4f55}.png",
+    "Aerathon-Eternal-Labyrinths/{7929E4FB-BFD8-4A45-8527-21E926850625}.png": "aerathon---eternal-labyrinths/{7929e4fb-bfd8-4a45-8527-21e926850625}.png",
+    "Aerathon-Eternal-Labyrinths/{89C0C0D7-4449-48FB-AF13-5F158C9377EC}-1.png": "aerathon---eternal-labyrinths/{89c0c0d7-4449-48fb-af13-5f158c9377ec}-1.png",
+    "Aerathon-Eternal-Labyrinths/{89C0C0D7-4449-48FB-AF13-5F158C9377EC}.png": "aerathon---eternal-labyrinths/{89c0c0d7-4449-48fb-af13-5f158c9377ec}.png",
+    "Aerathon-Eternal-Labyrinths/{8DB31B74-832E-4EC0-ABD6-EE8496A83820}.png": "aerathon---eternal-labyrinths/{8db31b74-832e-4ec0-abd6-ee8496a83820}.png",
+    "Aerathon-Eternal-Labyrinths/{9B0202CA-3101-4C74-A084-3CE6183872F6}.png": "aerathon---eternal-labyrinths/{9b0202ca-3101-4c74-a084-3ce6183872f6}.png",
+    "Aerathon-Eternal-Labyrinths/{9C6F2B92-2E0D-475C-8CB7-7FD500C0B04E}.png": "aerathon---eternal-labyrinths/{9c6f2b92-2e0d-475c-8cb7-7fd500c0b04e}.png",
+    "Aerathon-Eternal-Labyrinths/{AF47A6CD-850A-4E47-A6FF-95E3449B06EB}.png": "aerathon---eternal-labyrinths/{af47a6cd-850a-4e47-a6ff-95e3449b06eb}.png",
+    "Aerathon-Eternal-Labyrinths/{B64F0FD9-4644-4FA6-8ADB-4D71932E303B}.png": "aerathon---eternal-labyrinths/{b64f0fd9-4644-4fa6-8adb-4d71932e303b}.png",
+    "Aerathon-Eternal-Labyrinths/{CD9D4D3D-F005-4DD9-B13B-DF753F3C5FCE}.png": "aerathon---eternal-labyrinths/{cd9d4d3d-f005-4dd9-b13b-df753f3c5fce}.png",
+    "Aerathon-Eternal-Labyrinths/{D5465C94-B85C-4806-BD10-2185E8A55FF4}.png": "aerathon---eternal-labyrinths/{d5465c94-b85c-4806-bd10-2185e8a55ff4}.png",
+    "Aerathon-Eternal-Labyrinths/{E2F5C473-2448-490B-A3F1-548C9903F1BE}.png": "aerathon---eternal-labyrinths/{e2f5c473-2448-490b-a3f1-548c9903f1be}.png",
+    "Aerathon-Eternal-Labyrinths/{E42B53AE-1865-4FB8-A998-20FF607D7CAD}.png": "aerathon---eternal-labyrinths/{e42b53ae-1865-4fb8-a998-20ff607d7cad}.png",
+    "Aerathon-Eternal-Labyrinths/{F1FDA9A0-8168-4A50-9EF2-6756F6EAFB3E}.png": "aerathon---eternal-labyrinths/{f1fda9a0-8168-4a50-9ef2-6756f6eafb3e}.png",
+    "Aerathon-Eternal-Labyrinths/{F5804EA9-4395-46A7-9EE9-84377120E660}.png": "aerathon---eternal-labyrinths/{f5804ea9-4395-46a7-9ee9-84377120e660}.png",
+    "Aerathon-Eternal-Labyrinths/{F7A38ACA-4347-4724-BA0C-094ACAC45875}.png": "aerathon---eternal-labyrinths/{f7a38aca-4347-4724-ba0c-094acac45875}.png"
+  }
+}

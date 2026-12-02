@@ -68,6 +68,13 @@ The workflow installs dependencies and locked Quartz plugins, runs the TypeScrip
 and wiki-consistency checks, builds the site, and deploys `public/` through GitHub Pages. Pull requests
 into `master` run the same validation in `.github/workflows/ci.yaml`.
 
+Full builds also restore public addresses from the last Quartz v4 deployment.
+The [compatibility manifest](quartz/plugins/emitters/preV5Urls.json) maps older
+addresses to their current destinations. It includes notices for records without
+a single successor and copies of public media for older image URLs. If a destination
+moves, update the manifest and run the publishing check with
+`node scripts/check-pre-v5-urls.mjs` after building.
+
 ## Authoring Notes
 
 Write campaign pages in `content/Aerathon - Eternal Labyrinths/`. Quartz ignores `private`, `templates`, and `.obsidian`.
