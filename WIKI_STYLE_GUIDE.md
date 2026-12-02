@@ -113,13 +113,13 @@ The fourth division, **Forbidden Archives**, provides a public landing page and 
   heading usually provides enough separation on its own. Save dividers for transitions that need an
   extra visual cue and reserve the decorative MDO seal for authentic filing footers.
 - The site centers short dividers and adds a short underline to H2 headings. H2 headings have extra
-  space above them on phones. Keep those choices in the shared site styles and use regular Markdown
-  headings and dividers in records.
+  space above them on phones and tablets. Keep those choices in the shared site styles and use regular
+  Markdown headings and dividers in records.
 - Published pages should not contain empty headings. Remove unused template sections before filing.
 
 Run `npm run wiki:format:check` for Markdown normalization. After changing divider or heading styles,
-run `npm run build` and `npm run site:check`, and preview a major section and a subsection at desktop
-and phone widths.
+run `npm run build` and `npm run site:check`, and preview a major section and a subsection at desktop,
+tablet, and phone widths.
 
 ## 5. Page Families and Templates
 

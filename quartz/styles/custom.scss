@@ -274,7 +274,7 @@ article {
     padding-bottom: 0.35rem;
     border-bottom: 1px solid var(--lorevault-divider);
 
-    @media all and ($mobile) {
+    @media all and not ($desktop) {
       margin-top: 1.75rem;
     }
   }

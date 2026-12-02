@@ -42,11 +42,11 @@ function checkArticleSectionStyles(css) {
     errors.push("Major article headings need a short underline shared across page types.")
   }
   if (
-    !/@media(?:alland)?\((?:max-width:800px|width<=800px)\)\{(?:[^{}]*\{[^{}]*\})*?articleh2\{[^{}]*margin-top:1\.75rem(?:;|\})/u.test(
+    !/@media(?:(?:alland)?not\(min-width:1200px\)|\(width<1200px\))\{(?:[^{}]*\{[^{}]*\})*?articleh2\{[^{}]*margin-top:1\.75rem(?:;|\})/u.test(
       rules,
     )
   ) {
-    errors.push("Major article headings need extra top spacing at the mobile breakpoint.")
+    errors.push("Major article headings need extra top spacing on phones and tablets.")
   }
   return errors
 }
