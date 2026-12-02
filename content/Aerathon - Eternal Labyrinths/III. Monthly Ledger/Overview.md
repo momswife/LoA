@@ -25,7 +25,7 @@ The Monthly Ledger contains the archive's most immediate and least settled mater
 Use these records to understand what is happening now—not what history will eventually decide occurred.
 
 > [!danger] Provisional Record
-> Ledger entries may be amended, sealed, reclassified, or superseded without notice. Verify critical information against the most recent filing.
+> Ledger entries may be amended, sealed, reclassified, or superseded. Check the most recent filing and any visible amendments before acting on critical information.
 
 ## Filing Lifecycle
 

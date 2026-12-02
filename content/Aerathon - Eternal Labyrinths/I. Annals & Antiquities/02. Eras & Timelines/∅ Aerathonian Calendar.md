@@ -33,6 +33,8 @@ The purpose of the standard is not to tell every people how time must be remembe
 
 It is to ensure that, when lives depend upon the answer, all parties can agree upon when something occurred.
 
+For filing date formats, see [Official Dates and the Louvain Meridian](#viii-official-dates-and-the-louvain-meridian). For year and Cycle lengths, see [Structure of the Wreath](#iv-structure-of-the-wreath).
+
 ---
 
 ## II. Origins of the Standard Reckoning

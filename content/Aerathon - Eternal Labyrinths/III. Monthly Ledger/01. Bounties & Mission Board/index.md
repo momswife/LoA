@@ -23,6 +23,6 @@ Mission records use the stable Living Atlas ranking standard. A bounty appears h
 
 The surviving copies below do not preserve an original posting date or effective period. They remain public for archival review but must not be treated as active contracts without reissue by the named office.
 
-- [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/01. Bounties & Mission Board/VIII. Standard Hunt Bounties/01. Monster - Tier I|Monster — Tier I]]
-- [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/01. Bounties & Mission Board/VIII. Standard Hunt Bounties/02. Monster - Tier II|Monster — Tier II]]
-- [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/01. Bounties & Mission Board/VIII. Standard Hunt Bounties/03. Monster - Tier III|Monster — Tier III]]
+- [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/01. Bounties & Mission Board/VIII. Standard Hunt Bounties/01. Monster - Tier I|Chasm Gnawer: Brookhollow Grain Road]]
+- [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/01. Bounties & Mission Board/VIII. Standard Hunt Bounties/02. Monster - Tier II|Gloomback Strider: Southridge Farmlands]]
+- [[Aerathon - Eternal Labyrinths/III. Monthly Ledger/01. Bounties & Mission Board/VIII. Standard Hunt Bounties/03. Monster - Tier III|Pinehide Mauler: Northwall Timber Expanse]]

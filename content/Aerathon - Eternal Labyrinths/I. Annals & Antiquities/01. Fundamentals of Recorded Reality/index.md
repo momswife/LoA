@@ -12,7 +12,7 @@ tags:
 
 # Fundamentals of Recorded Reality
 
-These records establish the shared metaphysical foundations used throughout the Annals, from the First Making and the Two Heavens to mortal magic, death, and early Labyrinth theory.
+These records gather the Annals’ accounts of the First Making, the Two Heavens, mortal magic, death, and the earliest Labyrinths. Several subjects have competing reconstructions.
 
 ## I. Cosmology & Origins
 
