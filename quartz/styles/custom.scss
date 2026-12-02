@@ -273,6 +273,10 @@ article {
     margin-top: var(--lorevault-section-gap);
     padding-bottom: 0.35rem;
     border-bottom: 1px solid var(--lorevault-divider);
+
+    @media all and ($mobile) {
+      margin-top: 1.75rem;
+    }
   }
 
   h3,
@@ -483,7 +487,7 @@ article {
   }
 }
 
-.markdown-preview-view:has(> .record-details) {
+article > .markdown-preview-view {
   > h2 {
     position: relative;
     padding-bottom: 0.58rem;

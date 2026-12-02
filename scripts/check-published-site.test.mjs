@@ -15,6 +15,19 @@ const map = `${vault}/explore-locations`
 const dossier = `${vault}/iv.-forbidden-archives/01.-the-black-writ`
 const searchIndex = "static/contentIndex.json"
 const explorerIndex = "static/explorerIndex.json"
+const articleSectionStyles = `
+article > .markdown-preview-view > h2 { border-bottom: 0; }
+article > .markdown-preview-view > h2::after { width: 3rem; }
+article > .markdown-preview-view > hr:not(.record-header-divider, .record-footer-divider) {
+  margin-inline: auto;
+  width: 3.25rem;
+}
+article hr:has(+ :is(h3, h4, h5, h6)) { margin-block: var(--lorevault-stack-gap); }
+@media (width <= 800px) {
+  body { background: white; }
+  article h2 { margin-top: 1.75rem; }
+}
+`
 
 function redirect(target) {
   return `<meta http-equiv="refresh" content="0; url=${target}">`
@@ -61,7 +74,7 @@ async function createArtifact(t) {
   const files = {
     "index.html":
       '<link href="./index-f00.css"><script src="./postscript-f00.js"></script><body data-basepath="/LoA">',
-    "index-f00.css": "body {}",
+    "index-f00.css": articleSectionStyles,
     "postscript-f00.js": "void 0",
     "sitemap.xml": `<urlset><loc>${site}/${compact}</loc><loc>${site}/${map}</loc></urlset>`,
     "index.xml": `<rss><channel><link>${site}</link><item></item></channel></rss>`,
@@ -92,6 +105,35 @@ test("accepts a generated artifact with the expected routes and discovery bounda
   const { run } = await createArtifact(t)
   const result = run()
   assert.equal(result.status, 0, result.stderr)
+})
+
+test("rejects divider and underline styles limited to articles with a record details block", async (t) => {
+  const { write, run } = await createArtifact(t)
+  await write(
+    "index-f00.css",
+    articleSectionStyles.replaceAll(
+      "article > .markdown-preview-view",
+      ".markdown-preview-view:has(> .record-details)",
+    ),
+  )
+  const result = run()
+  assert.equal(result.status, 1)
+  assert.match(result.stderr, /short, centered dividers shared across page types/)
+  assert.match(result.stderr, /short underline shared across page types/)
+})
+
+test("rejects missing subsection divider spacing and heading spacing outside the mobile breakpoint", async (t) => {
+  const { write, run } = await createArtifact(t)
+  await write(
+    "index-f00.css",
+    articleSectionStyles
+      .replace("var(--lorevault-stack-gap)", "var(--lorevault-section-gap)")
+      .replace("@media (width <= 800px)", "@media (width >= 800px)"),
+  )
+  const result = run()
+  assert.equal(result.status, 1)
+  assert.match(result.stderr, /subsection dividers need compact block spacing/)
+  assert.match(result.stderr, /headings need extra top spacing at the mobile breakpoint/)
 })
 
 test("rejects missing core files and HTML referenced by the index", async (t) => {

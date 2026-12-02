@@ -15,6 +15,42 @@ const explorerIndex = "static/explorerIndex.json"
 const excludedPath =
   /(?:^|\/)(?:private|templates|\.obsidian)(?:\/|$)|(?:^|\/)agents\.(?:md|html)$/i
 
+function checkArticleSectionStyles(css) {
+  // The emitted stylesheet is minified. Ignore whitespace and declaration order.
+  const rules = css.replace(/\s+/gu, "")
+  const errors = []
+  const divider =
+    /article>\.markdown-preview-view>hr:not\(\.record-header-divider,\.record-footer-divider\)\{([^{}]*)\}/u
+  const dividerStyle = rules.match(divider)?.[1] ?? ""
+  if (
+    !/\bwidth:3\.25rem(?:;|$)/u.test(dividerStyle) ||
+    !/\bmargin-inline:auto(?:;|$)/u.test(dividerStyle)
+  ) {
+    errors.push("Article sections need short, centered dividers shared across page types.")
+  }
+  if (
+    !/articlehr:has\(\+:is\(h3,h4,h5,h6\)\)\{[^{}]*margin-block:var\(--lorevault-stack-gap\)(?:;|\})/u.test(
+      rules,
+    )
+  ) {
+    errors.push("Article subsection dividers need compact block spacing.")
+  }
+  if (
+    !/article>\.markdown-preview-view>h2\{[^{}]*border-bottom:0(?:;|\})/u.test(rules) ||
+    !/article>\.markdown-preview-view>h2::?after\{[^{}]*width:3rem(?:;|\})/u.test(rules)
+  ) {
+    errors.push("Major article headings need a short underline shared across page types.")
+  }
+  if (
+    !/@media(?:alland)?\((?:max-width:800px|width<=800px)\)\{(?:[^{}]*\{[^{}]*\})*?articleh2\{[^{}]*margin-top:1\.75rem(?:;|\})/u.test(
+      rules,
+    )
+  ) {
+    errors.push("Major article headings need extra top spacing at the mobile breakpoint.")
+  }
+  return errors
+}
+
 async function checkArtifact(directory) {
   const entries = await readdir(directory, { recursive: true, withFileTypes: true })
   const files = new Set(
@@ -54,10 +90,12 @@ async function checkArtifact(directory) {
   if (!home.includes(`data-basepath="${site.pathname.slice(0, -1)}"`)) {
     errors.push(`Homepage is missing the ${site.pathname} base path.`)
   }
-  const homeResources = [/(index-[\w-]+\.css)"/u, /(postscript-[\w-]+\.js)"/u]
-  if (!homeResources.every((resource) => files.has(home.match(resource)?.[1]))) {
+  const stylesheet = home.match(/(index-[\w-]+\.css)"/u)?.[1]
+  const script = home.match(/(postscript-[\w-]+\.js)"/u)?.[1]
+  if (!files.has(stylesheet) || !files.has(script)) {
     errors.push("Homepage is missing a generated stylesheet or script.")
   }
+  if (files.has(stylesheet)) errors.push(...checkArticleSectionStyles(await read(stylesheet)))
 
   const publishedSlugs = Object.values(shortLinks)
   if (!publishedSlugs.every((slug) => sitemap.includes(`<loc>${new URL(slug, site).href}</loc>`))) {

@@ -109,9 +109,17 @@ The fourth division, **Forbidden Archives**, provides a public landing page and 
 - Formal long records normally use Roman numerals for H2 sections. Brief notices, profiles, indexes,
   and operational records may omit them.
 - Preserve heading anchors when renaming a heading. Search for `[[Page#Old Heading]]` first.
-- Use `---` for ordinary thematic breaks. Reserve the decorative MDO seal divider for authentic filing
-  footers rather than routine section separation.
+- Use a single `---` on its own line, with a blank line on either side, for a thematic break. A
+  heading usually provides enough separation on its own. Save dividers for transitions that need an
+  extra visual cue and reserve the decorative MDO seal for authentic filing footers.
+- The site centers short dividers and adds a short underline to H2 headings. H2 headings have extra
+  space above them on phones. Keep those choices in the shared site styles and use regular Markdown
+  headings and dividers in records.
 - Published pages should not contain empty headings. Remove unused template sections before filing.
+
+Run `npm run wiki:format:check` for Markdown normalization. After changing divider or heading styles,
+run `npm run build` and `npm run site:check`, and preview a major section and a subsection at desktop
+and phone widths.
 
 ## 5. Page Families and Templates
 
