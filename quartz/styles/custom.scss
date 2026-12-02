@@ -283,7 +283,11 @@ article {
   hr {
     background-color: var(--lorevault-divider);
     height: 1px;
-    margin: 2.5rem 0;
+    margin: var(--lorevault-section-gap) 0;
+
+    &:has(+ :is(h3, h4, h5, h6)) {
+      margin-block: var(--lorevault-stack-gap);
+    }
   }
 
   blockquote {
@@ -499,7 +503,7 @@ article {
   > hr:not(.record-header-divider, .record-footer-divider) {
     width: 3.25rem;
     height: 1px;
-    margin: 2.6rem auto;
+    margin-inline: auto;
     background: color-mix(in srgb, var(--secondary) 48%, var(--lorevault-divider));
   }
 }
