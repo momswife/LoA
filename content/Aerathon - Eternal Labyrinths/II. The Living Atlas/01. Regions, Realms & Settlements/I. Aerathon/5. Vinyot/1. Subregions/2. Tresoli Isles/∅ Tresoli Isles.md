@@ -19,7 +19,7 @@ facts:
 
 The **Tresoli Isles** are a confirmed Vinyotian island group above the outer shelf of the Tiger Sea. **Tresoli Islands** and the shorter **Tresoli** are retained as aliases, but the archive has not yet authenticated a regional government or shared island identity.
 
-[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]] lies in a submerged basin within the isles' maritime extent. The city was relocated here after the Abyssal Breach destroyed its former site. It is geographically part of the Tresoli Isles but remains politically and archivally Al'Ari rather than a Vinyotian settlement.
+[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/01. Thalassar|Thalassar]] lies in a submerged basin within the isles' maritime extent. The city was relocated here after the Abyssal Breach destroyed its former site. It is geographically part of the Tresoli Isles but remains politically and archivally Al'Ari rather than a Vinyotian settlement.
 
 ## II. Current Assessment
 
@@ -34,4 +34,4 @@ A fuller record should establish the chain's members, coastlines, settlements, j
 
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/∅ Vinyot|Vinyot]]
 - [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/3. Geography & Landmarks/index|Geography & Landmarks of Vinyot]]
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]]
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/01. Thalassar|Thalassar]]

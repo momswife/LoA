@@ -1,5 +1,5 @@
 ---
-title: Settlements
+title: Settlement Register
 description: The maintained Al'Ari civic register, organized by subregion and including clearly marked provisional placements.
 quartz-properties: false
 recordType: Settlement Index
@@ -15,11 +15,11 @@ This is the maintained Al'Ari civic register. Canonical settlement articles are 
 
 ## 1. Greater Al'Ar
 
-[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/index|Open the Greater Al'Ar settlement register.]]
+[[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/index|Open the Greater Al'Ar settlement register.]]
 
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]]
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/02. Neraval|Neraval]]
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/03. Vitrassa|Vitrassa]]
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/01. Thalassar|Thalassar]]
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/02. Neraval|Neraval]]
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/03. Vitrassa|Vitrassa]]
 
 > [!note] Geographic and civic filing
 > Thalassar lies within the Tresoli Isles and retains its Al'Ari civic affiliation. This filing records that affiliation and leaves jurisdiction over the surrounding waters to the applicable agreements.

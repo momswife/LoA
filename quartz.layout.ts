@@ -18,11 +18,21 @@ const siteExplorerOptions = {
       !node.isFolder &&
       (node.slugSegment === "overview" || /^∅(?:-|$)/.test(node.slugSegment ?? ""))
     const slugPrefix = (node.slugSegment ?? "").match(/^([IVXLCDM]+|\d+)\.(?:-|$)/i)?.[1]
-    const displayPrefix = currentDisplayName.match(/^([IVXLCDM]+|\d+)\.\s+/i)?.[1]
+    const displayPrefixPattern = /^([IVXLCDM]+|\d+)\.\s+/i
+
+    // Landmark record numbers remain in the slugs used for ordering and links.
+    if (
+      slugPrefix &&
+      !node.isFolder &&
+      node.slugSegments?.at(-2) === "3.-geography--and--landmarks"
+    ) {
+      node.displayName = currentDisplayName.replace(displayPrefixPattern, "")
+      return node
+    }
 
     // Reader-facing titles may intentionally omit archival prefixes. Recover
     // each prefix from the slug without replacing the human-readable title.
-    if (slugPrefix && !displayPrefix) {
+    if (slugPrefix && !displayPrefixPattern.test(currentDisplayName)) {
       const normalizedPrefix = /^\d+$/.test(slugPrefix) ? slugPrefix : slugPrefix.toUpperCase()
       node.displayName = `${normalizedPrefix}. ${currentDisplayName}`
     }

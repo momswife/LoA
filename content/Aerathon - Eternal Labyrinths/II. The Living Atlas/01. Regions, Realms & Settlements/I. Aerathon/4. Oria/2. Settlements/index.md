@@ -1,5 +1,5 @@
 ---
-title: Settlements
+title: Settlement Register
 description: The complete Oric civic register, organized by subregion.
 quartz-properties: false
 recordType: Settlement Index

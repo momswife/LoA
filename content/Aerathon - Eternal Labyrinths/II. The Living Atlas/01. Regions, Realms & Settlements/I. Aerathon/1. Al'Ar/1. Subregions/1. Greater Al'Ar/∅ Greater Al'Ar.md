@@ -33,9 +33,9 @@ The boundary of Greater Al'Ar is archival rather than a claim that every remaini
 
 This register brings together settlements outside Al'Ar's named island subregions. Each has its own history and local authority.
 
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]] lies below the distant Tresoli Shelf. Its presence here records a strong Al'Ari cultural affiliation, not an authenticated Al'Ari territorial claim.
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/02. Neraval|Neraval]] lies beneath the shared Kandela–Aurica passage and maintains refuge, rescue, and deep-navigation infrastructure for the inner circuit.
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/03. Vitrassa|Vitrassa]] occupies the volcanic shelf between Dakshin and Jarik, where its foundries and reef nurseries support ports throughout Al'Ar.
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/01. Thalassar|Thalassar]] lies below the distant Tresoli Shelf. Its presence here records a strong Al'Ari cultural affiliation, not an authenticated Al'Ari territorial claim.
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/02. Neraval|Neraval]] lies beneath the shared Kandela–Aurica passage and maintains refuge, rescue, and deep-navigation infrastructure for the inner circuit.
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/03. Vitrassa|Vitrassa]] occupies the volcanic shelf between Dakshin and Jarik, where its foundries and reef nurseries support ports throughout Al'Ar.
 
 ## IV. Authority & Present Conditions
 
@@ -43,7 +43,7 @@ No new government is created by this label. Jurisdiction follows the authority d
 
 ## Browse the Subregion
 
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/index|Settlements]]
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/index|Settlements]]
 
 ## Related Records
 

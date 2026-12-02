@@ -11,7 +11,7 @@ tags: [atlas, sub-region, settlements]
 
 One settlement is authenticated within the maritime extent of this subregion:
 
-- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/Settlements/01. Thalassar|Thalassar]] — a relocated, wholly submerged city geographically within the Tresoli Isles but politically and archivally part of Al'Ar.
+- [[Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/1. Al'Ar/1. Subregions/1. Greater Al'Ar/1. Settlements/01. Thalassar|Thalassar]] — a relocated, wholly submerged city geographically within the Tresoli Isles but politically and archivally part of Al'Ar.
 
 ## Browse
 
