@@ -222,7 +222,7 @@ plugins:
     options:
       enableCopyTool: false
   - source: github:quartz-community/obsidian-plugin-excalidraw
-    enabled: true
+    enabled: false
     options:
       enableInteraction: true
       darkMode: auto

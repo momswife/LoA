@@ -6,6 +6,7 @@ import { FullSlug } from "../util/path"
 import { GlobalConfiguration } from "../cfg"
 import { QuartzComponentProps } from "./types"
 import { StaticResources } from "../util/resources"
+import type { BuildCtx } from "../util/ctx"
 
 function makeTranscludeBlockquote(targetSlug: string, block?: string): Element {
   return {
@@ -359,5 +360,25 @@ describe("pageResources", () => {
       !inlineJsServe.script.includes("/quartz/static/contentIndex.json"),
       `expected contentIndex fetch without /quartz/ prefix in serve mode, got: ${inlineJsServe.script}`,
     )
+  })
+
+  test("both index requests stay rooted across nested production and preview routes", () => {
+    const ctx = {
+      argv: { serve: false },
+      cfg: { configuration: { baseUrl: "example.org/LoA" } },
+    } as BuildCtx
+    const resourceScripts = () =>
+      pageResources("../.." as FullSlug, emptyResources, ctx)
+        .js.flatMap((resource) => (resource.contentType === "inline" ? [resource.script] : []))
+        .join("\n")
+    for (const index of ["contentIndex.json", "explorerIndex.json"]) {
+      assert.ok(resourceScripts().includes(`/LoA/static/${index}`))
+    }
+
+    ctx.argv.serve = true
+    ctx.argv.baseDir = "/preview"
+    for (const index of ["contentIndex.json", "explorerIndex.json"]) {
+      assert.ok(resourceScripts().includes(`/preview/static/${index}`))
+    }
   })
 })

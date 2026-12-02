@@ -17,6 +17,7 @@ import { resolveFrame } from "./frames"
 import type { TreeTransform } from "../plugins/types"
 import type { BuildCtx } from "../util/ctx"
 import { isSpoilerFrontmatter, spoilerWarningFor } from "../util/spoilers"
+import { siteIndexScript } from "../util/siteIndexes"
 
 interface RenderComponents {
   head: QuartzComponent
@@ -31,6 +32,11 @@ interface RenderComponents {
 }
 
 const headerRegex = new RegExp(/h[1-6]/)
+
+function siteBasePath(cfg: GlobalConfiguration, serve: boolean) {
+  return serve || !cfg.baseUrl ? "" : new URL(`https://${cfg.baseUrl}`).pathname.replace(/\/$/, "")
+}
+
 export function pageResources(
   baseDir: FullSlug | RelativeURL,
   staticResources: StaticResources,
@@ -72,8 +78,11 @@ export function pageResources(
     }
   })
 
-  const contentIndexPath = joinSegments(baseDir, "static/contentIndex.json")
-  const contentIndexScript = `const fetchData = fetch("${contentIndexPath}").then(data => data.json())`
+  // The index loader survives SPA navigation. Anchor its delayed request to the
+  // site root so opening Search on a nested page uses the same URL.
+  const indexMount =
+    ctx && (ctx.argv.serve ? ctx.argv.baseDir : siteBasePath(ctx.cfg.configuration, false))
+  const indexBaseDir = ctx ? indexMount || "/" : baseDir
 
   const resources: StaticResources = {
     css: [
@@ -93,7 +102,7 @@ export function pageResources(
         loadTime: "beforeDOMReady",
         contentType: "inline",
         spaPreserve: true,
-        script: contentIndexScript,
+        script: siteIndexScript(indexBaseDir),
       },
       ...resolvedJs,
     ],
@@ -379,10 +388,7 @@ export function renderPage(
   const direction = i18n(cfg.locale).direction ?? "ltr"
   // During local dev (--serve), the dev server serves from root without the
   // baseUrl subpath, so basePath must be empty to avoid broken links.
-  const basePath =
-    componentData.ctx.argv.serve || !cfg.baseUrl
-      ? ""
-      : new URL(`https://${cfg.baseUrl}`).pathname.replace(/\/$/, "")
+  const basePath = siteBasePath(cfg, componentData.ctx.argv.serve)
   const doc = (
     <html lang={lang} dir={direction}>
       <Head {...componentData} />

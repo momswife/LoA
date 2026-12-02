@@ -64,16 +64,16 @@ retaining each page's title, description, and spoiler protection.
 
 GitHub Pages is deployed from branch `master` by `.github/workflows/deploy.yml`.
 
-The workflow installs dependencies and locked Quartz plugins, runs the TypeScript, formatting, test,
-and wiki-consistency checks, builds the site, and deploys `public/` through GitHub Pages. Pull requests
-into `master` run the same validation in `.github/workflows/ci.yaml`.
+The Pages workflow and the pull-request workflow in `.github/workflows/ci.yaml` both use
+`.github/actions/build-site/action.yml` to install dependencies and locked Quartz plugins, run checks,
+build the site, and verify the generated files. The Pages workflow then uploads `public/` for
+deployment. Run `npm run site:check` after `npm run build` to check the local artifact.
 
 Full builds also restore public addresses from the last Quartz v4 deployment.
 The [compatibility manifest](quartz/plugins/emitters/preV5Urls.json) maps older
 addresses to their current destinations. It includes notices for records without
 a single successor and copies of public media for older image URLs. If a destination
-moves, update the manifest and run the publishing check with
-`node scripts/check-pre-v5-urls.mjs` after building.
+moves, update the manifest and run the publishing artifact check.
 
 ## Authoring Notes
 
