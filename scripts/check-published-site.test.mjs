@@ -23,10 +23,7 @@ article > .markdown-preview-view > hr:not(.record-header-divider, .record-footer
   width: 3.25rem;
 }
 article hr:has(+ :is(h3, h4, h5, h6)) { margin-block: var(--lorevault-stack-gap); }
-@media not (min-width: 1200px) {
-  body { background: white; }
-  article h2 { margin-top: 1.75rem; }
-}
+article h2 { margin-top: 1.75rem; }
 `
 
 function redirect(target) {
@@ -122,18 +119,22 @@ test("rejects divider and underline styles limited to articles with a record det
   assert.match(result.stderr, /short underline shared across page types/)
 })
 
-test("rejects missing subsection divider spacing and heading spacing limited to phones", async (t) => {
+test("rejects missing subsection divider spacing and a smaller default heading margin", async (t) => {
   const { write, run } = await createArtifact(t)
   await write(
     "index-f00.css",
     articleSectionStyles
       .replace("var(--lorevault-stack-gap)", "var(--lorevault-section-gap)")
-      .replace("@media not (min-width: 1200px)", "@media (max-width: 800px)"),
+      .replace(
+        "article h2 { margin-top: 1.75rem; }",
+        "article h2 { margin-top: var(--lorevault-section-gap); } " +
+          "@media not (min-width: 1200px) { article h2 { margin-top: 1.75rem; } }",
+      ),
   )
   const result = run()
   assert.equal(result.status, 1)
   assert.match(result.stderr, /subsection dividers need compact block spacing/)
-  assert.match(result.stderr, /headings need extra top spacing on phones and tablets/)
+  assert.match(result.stderr, /headings need the same top margin across screen sizes/)
 })
 
 test("rejects missing core files and HTML referenced by the index", async (t) => {

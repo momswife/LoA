@@ -112,9 +112,9 @@ The fourth division, **Forbidden Archives**, provides a public landing page and 
 - Use a single `---` on its own line, with a blank line on either side, for a thematic break. A
   heading usually provides enough separation on its own. Save dividers for transitions that need an
   extra visual cue and reserve the decorative MDO seal for authentic filing footers.
-- The site centers short dividers and adds a short underline to H2 headings. H2 headings have extra
-  space above them on phones and tablets. Keep those choices in the shared site styles and use regular
-  Markdown headings and dividers in records.
+- The site centers short dividers and gives H2 headings a short underline and a consistent top
+  margin across screen sizes. Keep those choices in the shared site styles and use regular Markdown
+  headings and dividers in records.
 - Published pages should not contain empty headings. Remove unused template sections before filing.
 
 Run `npm run wiki:format:check` for Markdown normalization. After changing divider or heading styles,

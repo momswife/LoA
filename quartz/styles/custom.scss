@@ -1,7 +1,13 @@
+@use "sass:map";
 @use "./variables.scss" as *;
 
 // Lore Vault project-level styling. Keep broad site identity here and leave
 // Quartz engine styles in the component/base files unless the engine changes.
+
+// Leave room for a 52.5rem reading column beside both sidebars.
+$contentsSidebarBreakpoint: 93.75rem;
+$contentsSidebar: "(min-width: #{$contentsSidebarBreakpoint})";
+$twoColumnReading: "(#{map.get($breakpoints, mobile)} < width < #{$contentsSidebarBreakpoint})";
 
 :root {
   --lorevault-divider: color-mix(in srgb, var(--secondary) 28%, var(--lightgray));
@@ -270,13 +276,9 @@ article {
   }
 
   h2 {
-    margin-top: var(--lorevault-section-gap);
+    margin-top: 1.75rem;
     padding-bottom: 0.35rem;
     border-bottom: 1px solid var(--lorevault-divider);
-
-    @media all and not ($desktop) {
-      margin-top: 1.75rem;
-    }
   }
 
   h3,
@@ -821,8 +823,10 @@ a.home-gateway__card--current.internal {
     max-width: min(100vw, 1760px);
     margin: 0 auto;
   }
+}
 
-  .page > #quartz-body {
+@media all and ($contentsSidebar) {
+  .page[data-frame="default"] > #quartz-body {
     grid-template-columns:
       minmax(15rem, 19rem)
       minmax(0, 56rem)
@@ -1075,7 +1079,7 @@ ul.toc-content.overflow > li:is(.depth-2, .depth-3, .depth-4, .depth-5, .depth-6
     overflow-wrap: anywhere;
   }
 
-  @media all and ($desktop) {
+  @media all and ($contentsSidebar) {
     display: none;
   }
 }
@@ -1084,11 +1088,13 @@ ul.toc-content.overflow > li:is(.depth-2, .depth-3, .depth-4, .depth-5, .depth-6
   display: none;
 }
 
-@media all and not ($desktop) {
-  .page > #quartz-body .sidebar.right > .toc {
+@media all and not ($contentsSidebar) {
+  .page[data-frame="default"] > #quartz-body > .sidebar.right {
     display: none;
   }
+}
 
+@media all and not ($desktop) {
   .site-toolbar .site-nav__map {
     width: var(--lorevault-control-size);
     justify-content: center;
@@ -1100,10 +1106,23 @@ ul.toc-content.overflow > li:is(.depth-2, .depth-3, .depth-4, .depth-5, .depth-6
   }
 }
 
-@media all and ($tablet) {
-  .page > #quartz-body {
+@media all and ($twoColumnReading) {
+  .page[data-frame="default"] > #quartz-body {
     grid-template-columns: clamp(14rem, 28vw, 18rem) minmax(0, 1fr);
+    grid-template-rows: #{map.get($tabletGrid, templateRows)};
+    grid-template-areas: #{map.get($tabletGrid, templateAreas)};
     column-gap: 1.25rem;
+
+    > .center,
+    > footer {
+      width: min(100%, 52.5rem);
+      min-width: 0;
+      margin-inline: 0;
+    }
+
+    > .center {
+      grid-area: grid-center;
+    }
 
     & .sidebar.left {
       padding-top: 2rem;

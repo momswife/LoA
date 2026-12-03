@@ -41,12 +41,9 @@ function checkArticleSectionStyles(css) {
   ) {
     errors.push("Major article headings need a short underline shared across page types.")
   }
-  if (
-    !/@media(?:(?:alland)?not\(min-width:1200px\)|\(width<1200px\))\{(?:[^{}]*\{[^{}]*\})*?articleh2\{[^{}]*margin-top:1\.75rem(?:;|\})/u.test(
-      rules,
-    )
-  ) {
-    errors.push("Major article headings need extra top spacing on phones and tablets.")
+  const headingStyle = rules.match(/articleh2\{([^{}]*)\}/u)?.[1] ?? ""
+  if (!/\bmargin-top:1\.75rem(?:;|$)/u.test(headingStyle)) {
+    errors.push("Major article headings need the same top margin across screen sizes.")
   }
   return errors
 }
