@@ -52,6 +52,21 @@ npm run wiki:format:check
 npm run wiki:check
 ```
 
+`npm run site:check` enforces size budgets for the search indexes and map overviews.
+Run the optional mobile browser check after a build to measure the first search result and the
+time to open and use the map location list. It also checks keyboard navigation and deferred map detail.
+
+```sh
+npm install --no-save --package-lock=false playwright
+npx playwright install chromium
+npm run site:perf
+```
+
+Set `LOA_CHROME_PATH` to use an existing Chrome installation. Set `LOA_PLAYWRIGHT_MODULE` to
+the Playwright entry file if Playwright is installed outside the project.
+When updating either interactive map's art, regenerate its sibling `Overview.webp` from the
+`Viewer.webp` at the same aspect ratio. The current overviews fit within 1600 × 1200 pixels.
+
 ## Publishing
 
 The Labyrinth Heart is the MDO's official sigil and the Lore Vault brand mark;

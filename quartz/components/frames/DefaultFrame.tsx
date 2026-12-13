@@ -35,7 +35,7 @@ export const DefaultFrame: PageFrame = {
             <BodyComponent {...componentData} />
           ))}
         </div>
-        <div class="center">
+        <main class="center" id="vault-content" tabIndex={-1}>
           <div class="page-header">
             <div class="popover-hint">
               {beforeBody.map((BodyComponent) => (
@@ -50,7 +50,7 @@ export const DefaultFrame: PageFrame = {
               <BodyComponent {...componentData} />
             ))}
           </div>
-        </div>
+        </main>
         <div class="right sidebar">
           {right.map((BodyComponent) => (
             <BodyComponent {...componentData} />

@@ -288,7 +288,15 @@ function renderMap(
   if (!image) return `<p><strong>Map error:</strong> missing image.</p>`
 
   const imageSlug = slugifyFilePath(image as FilePath)
-  const imageUrl = resolveRelative(currentSlug, imageSlug)
+  // Sibling WebPs let the viewer start with an overview and load detail on demand.
+  const viewerImageSlug = imageSlug.replace(/\.(?:jpe?g|png)$/i, "-viewer.webp") as FullSlug
+  const overviewImageSlug = imageSlug.replace(/\.(?:jpe?g|png)$/i, "-overview.webp") as FullSlug
+  const detailImage = allSlugs.includes(viewerImageSlug) ? viewerImageSlug : imageSlug
+  const hasOverview = overviewImageSlug !== imageSlug && allSlugs.includes(overviewImageSlug)
+  const imageUrl = resolveRelative(currentSlug, hasOverview ? overviewImageSlug : detailImage)
+  const detailSource = hasOverview
+    ? ` data-map-detail-src="${escapeAttribute(resolveRelative(currentSlug, detailImage))}"`
+    : ""
   const label = isString(config.label)
     ? config.label
     : isString(rawDatasetMap.label)
@@ -354,12 +362,12 @@ function renderMap(
   return `<div class="aerathon-map" style="--aerathon-map-height: ${escapeAttribute(
     height,
   )}" data-map='${mapData}' data-map-id="${escapeAttribute(mapId)}">
-  <div class="aerathon-map__viewport" aria-label="Interactive map of ${escapeAttribute(label)}">
-    <div class="aerathon-map__controls" aria-label="Map controls">
+  <div class="aerathon-map__toolbar" role="group" aria-label="Map controls">
+    <div class="aerathon-map__controls">
+      <button class="aerathon-map__control aerathon-map__locations-toggle" type="button" data-map-locations="toggle" aria-expanded="false">Find a location</button>
       <button class="aerathon-map__control" type="button" data-map-zoom="in" aria-label="Zoom in">+</button>
       <button class="aerathon-map__control" type="button" data-map-zoom="out" aria-label="Zoom out">-</button>
       <button class="aerathon-map__control" type="button" data-map-zoom="reset" aria-label="Reset map view">Reset</button>
-      <button class="aerathon-map__control aerathon-map__locations-toggle" type="button" data-map-locations="toggle">Locations</button>
       <button class="aerathon-map__control aerathon-map__fullscreen-toggle" type="button" data-map-fullscreen aria-label="Expand map to fullscreen">Expand</button>
       <button class="aerathon-map__control aerathon-map__pins-toggle" type="button" data-map-export="copy">${exportLabel}</button>
       <span class="aerathon-map__export-status" data-map-export="status" role="status" aria-live="polite"></span>
@@ -368,22 +376,32 @@ function renderMap(
       <summary>Map Key</summary>
       <ul>${legend}</ul>
     </details>
-    <div class="aerathon-map__stage">
-      <img class="aerathon-map__image" src="${escapeAttribute(
-        imageUrl,
-      )}" alt="Map of ${escapeAttribute(label)}" draggable="false" />
-      <div class="aerathon-map__pins"></div>
+  </div>
+  <div class="aerathon-map__viewport" role="region" aria-label="Interactive map of ${escapeAttribute(label)}">
+    <div class="aerathon-map__canvas">
+      <div class="aerathon-map__stage">
+        <img class="aerathon-map__image" src="${escapeAttribute(
+          imageUrl,
+        )}" alt="${escapeAttribute(label)}" loading="lazy" decoding="async" draggable="false"${detailSource} />
+        <div class="aerathon-map__pins" role="group" aria-label="Map pins" aria-description="Use the arrow keys to move between pins."></div>
+      </div>
     </div>
     <section class="aerathon-map__locations-panel" hidden aria-label="Map locations">
       <button class="aerathon-map__locations-close" type="button" data-map-locations="close" aria-label="Close locations">&times;</button>
       <div class="aerathon-map__locations-header">
         <h3>Locations</h3>
         <div class="aerathon-map__locations-meta">
-          <span class="aerathon-map__locations-progress"></span>
+          <span class="aerathon-map__locations-progress" role="status"></span>
           <span class="aerathon-map__locations-save-state" data-state="ready">Ready to export</span>
         </div>
       </div>
       <input class="aerathon-map__locations-search" type="search" placeholder="Search locations" aria-label="Search locations" />
+      <div class="aerathon-map__locations-view-filters">
+        <label>Category
+          <select data-map-category-filter><option value="">All categories</option>${categoryOptions}</select>
+        </label>
+        <label class="aerathon-map__locations-quests"><input type="checkbox" data-map-quest-filter /> Quest locations only</label>
+      </div>
       <div class="aerathon-map__locations-filters" aria-label="Filter locations">
         <button type="button" data-map-location-filter="all" aria-pressed="true">All</button>
         <button type="button" data-map-location-filter="unplaced" aria-pressed="false">Unplaced</button>
@@ -392,22 +410,31 @@ function renderMap(
       <p class="aerathon-map__locations-hint">Select an unplaced location, then click the map to position it.</p>
       <ol class="aerathon-map__locations-list"></ol>
     </section>
-    <section class="aerathon-map__popup" hidden aria-live="polite">
+    <section class="aerathon-map__popup" hidden aria-label="Map location details">
       <button class="aerathon-map__popup-close" type="button" aria-label="Close map pin details">&times;</button>
       <span class="aerathon-map__popup-quest" hidden>! Possible quest</span>
-      <h3 class="aerathon-map__popup-title"></h3>
+      <h3 class="aerathon-map__popup-title" tabindex="-1"></h3>
       <div class="aerathon-map__popup-meta">
         <span class="aerathon-map__popup-number"></span>
         <span class="aerathon-map__popup-category"></span>
         <span class="aerathon-map__popup-status"></span>
       </div>
       <p class="aerathon-map__popup-summary"></p>
+      <div class="aerathon-map__popup-actions">
+        <a class="aerathon-map__popup-link aerathon-map__control"${
+          dataset ? "" : ' target="_blank" rel="noopener noreferrer"'
+        } hidden>${dataset ? "Read entry" : "Open record"}</a>
+        <div class="aerathon-map__pin-share" hidden>
+          <button type="button" class="aerathon-map__control" data-map-pin-share>Copy pin link</button>
+          <span role="status"></span>
+          <input type="text" aria-label="Pin link" readonly hidden />
+        </div>
+      </div>
       <ul class="aerathon-map__popup-quests" hidden aria-label="Quest hooks"></ul>
       <details class="aerathon-map__popup-more" hidden>
         <summary>More details</summary>
         <p class="aerathon-map__popup-description"></p>
       </details>
-      <a class="aerathon-map__popup-link" href="#" target="_blank" rel="noopener noreferrer" hidden>Open record</a>
     </section>
     <section class="aerathon-map__editor" hidden aria-label="Map location editor">
       <button class="aerathon-map__editor-close" type="button" data-map-editor="cancel" aria-label="Cancel editing location">&times;</button>

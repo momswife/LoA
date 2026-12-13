@@ -15,6 +15,7 @@ const map = `${vault}/explore-locations`
 const dossier = `${vault}/iv.-forbidden-archives/01.-the-black-writ`
 const searchIndex = "static/contentIndex.json"
 const explorerIndex = "static/explorerIndex.json"
+const searchTitles = "static/searchTitles.json"
 const articleSectionStyles = `
 article > .markdown-preview-view > h2 { border-bottom: 0; }
 article > .markdown-preview-view > h2::after { width: 3rem; }
@@ -70,7 +71,7 @@ async function createArtifact(t) {
   )
   const files = {
     "index.html":
-      '<link href="./index-f00.css"><script src="./postscript-f00.js"></script><body data-basepath="/LoA">',
+      '<link href="./index-f00.css"><script src="./postscript-f00.js"></script><body data-basepath="/LoA"><a href="#vault-content">Skip to content</a><main id="vault-content"></main>',
     "index-f00.css": articleSectionStyles,
     "postscript-f00.js": "void 0",
     "sitemap.xml": `<urlset><loc>${site}/${compact}</loc><loc>${site}/${map}</loc></urlset>`,
@@ -80,10 +81,15 @@ async function createArtifact(t) {
     [`${compact}.html`]: "<article>Published record</article>",
     [`${map}.html`]: "<article>Map</article>",
     [`${vault}/malarthain-stronghold.png`]: "map attachment",
+    [`${vault}/malarthain-stronghold-overview.webp`]: "map overview",
+    [`${vault}/map-of-aerathon-overview.webp`]: "map overview",
     [`${dossier}.html`]: '<section class="spoiler-gate"></section>',
     "another-record.html": "<article>Another record</article>",
     [searchIndex]: JSON.stringify(index),
     [explorerIndex]: JSON.stringify(navigation),
+    [searchTitles]: JSON.stringify(
+      Object.values(navigation).map(({ slug, title }) => [slug, title]),
+    ),
   }
   for (const route of routes) {
     files[route.to] ??= "<article>Current record</article>"
@@ -102,6 +108,22 @@ test("accepts a generated artifact with the expected routes and discovery bounda
   const { run } = await createArtifact(t)
   const result = run()
   assert.equal(result.status, 0, result.stderr)
+})
+
+test("rejects oversized map overviews and private title records", async (t) => {
+  const { write, run } = await createArtifact(t)
+  await write(`${vault}/map-of-aerathon-overview.webp`, Buffer.alloc(200_001))
+  await write(
+    searchTitles,
+    JSON.stringify([
+      ["index", "index"],
+      [dossier, "Sealed"],
+    ]),
+  )
+  const result = run()
+  assert.equal(result.status, 1)
+  assert.match(result.stderr, /map-of-aerathon-overview\.webp exceeds/)
+  assert.match(result.stderr, /searchTitles\.json must contain unique published titles/)
 })
 
 test("rejects divider and underline styles limited to articles with a record details block", async (t) => {

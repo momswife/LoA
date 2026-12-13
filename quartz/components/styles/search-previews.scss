@@ -1,0 +1,115 @@
+@use "../../styles/variables.scss" as *;
+
+.search > .search-container > .search-space:has(> .vault-search-filter) {
+  > input.search-bar {
+    margin-bottom: 0.5rem;
+  }
+
+  > .vault-search-filter {
+    display: flex;
+    box-sizing: border-box;
+    flex: none;
+    align-items: center;
+    gap: 0.7rem;
+    margin-bottom: 0.65rem;
+    padding: 0.35rem 0.65rem;
+    border: 1px solid var(--lorevault-border);
+    background: var(--lorevault-surface);
+    color: var(--lorevault-muted-text);
+    font: 650 0.8rem/1.35 var(--lorevault-ui-font);
+
+    select {
+      min-width: 0;
+      min-height: var(--lorevault-control-size);
+      padding-inline: 0.45rem;
+      border: 1px solid var(--lorevault-border);
+      border-radius: 0.45rem;
+      background: var(--light);
+      color: var(--dark);
+      color-scheme: light dark;
+      font: inherit;
+    }
+  }
+}
+
+.search > .search-container > .search-space > .search-layout:has(> .vault-search-preview) {
+  background: var(--lorevault-surface);
+
+  > .results-container {
+    min-width: 0;
+    flex: 1 1 0;
+    border-inline-end: 0;
+
+    .result-card:focus-visible {
+      outline: 2px solid var(--tertiary);
+      outline-offset: -2px;
+    }
+
+    .result-card > .card-description {
+      display: -webkit-box;
+      overflow: hidden;
+      -webkit-box-orient: vertical;
+      -webkit-line-clamp: 2;
+      color: var(--lorevault-muted-text);
+      line-height: 1.4;
+
+      &:empty {
+        display: none;
+      }
+    }
+
+    .result-card .highlight {
+      background: color-mix(in srgb, var(--secondary) 20%, transparent);
+      color: var(--dark);
+    }
+  }
+
+  > .vault-search-preview {
+    min-width: 0;
+    flex: 1 1 0;
+    box-sizing: border-box;
+    padding: clamp(1rem, 3vw, 2rem);
+    border-inline-start: 1px solid var(--lorevault-divider);
+    background: var(--lorevault-surface-raised);
+    overflow: auto;
+
+    &[hidden] {
+      display: none;
+    }
+
+    @media all and ($mobile) {
+      display: none;
+    }
+  }
+}
+
+.vault-search-type {
+  display: inline-block;
+  margin-block-start: 0.35rem;
+  color: var(--lorevault-muted-text);
+  font: 700 0.72rem/1.4 var(--lorevault-ui-font);
+}
+
+.vault-search-preview__title {
+  margin: 0.5rem 0;
+  color: var(--dark);
+  font: 700 clamp(1.45rem, 3vw, 2rem) / 1.15 var(--headerFont);
+  overflow-wrap: anywhere;
+}
+
+.vault-search-preview__summary {
+  max-width: 48ch;
+  margin: 0;
+  color: var(--darkgray);
+  font: 400 1rem/1.6 var(--bodyFont);
+  overflow-wrap: anywhere;
+}
+.vault-search-status {
+  margin: 0.35rem 0;
+  color: var(--lorevault-muted-text);
+  font: 600 0.78rem/1.4 var(--lorevault-ui-font);
+
+  &:empty {
+    margin: 0;
+  }
+}

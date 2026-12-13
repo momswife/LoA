@@ -5,7 +5,7 @@ description: A zoomable interactive map of Malarthain Stronghold for tracking lo
 quartz-properties: false
 ---
 
-Open Locations to search by name, or select a map pin to read its entry.
+Use the location list to search by name, filter by category, or show only quest locations. On smaller screens, select **Find a location** to open the list. Select a pin for details or to copy its link. Use **Read entry** to open the location’s article or guide entry where available.
 
 ```aerathon-map
 label: "Malarthain Stronghold Map"

@@ -389,6 +389,7 @@ export function renderPage(
   // During local dev (--serve), the dev server serves from root without the
   // baseUrl subpath, so basePath must be empty to avoid broken links.
   const basePath = siteBasePath(cfg, componentData.ctx.argv.serve)
+  const builtinFrame = ["default", "full-width", "minimal"].includes(frame.name)
   const doc = (
     <html lang={lang} dir={direction}>
       <Head {...componentData} />
@@ -397,6 +398,13 @@ export function renderPage(
         <div id="quartz-root" class="page" data-frame={frame.name}>
           <Body {...componentData}>
             {[
+              ...(builtinFrame
+                ? [
+                    <a class="vault-skip-link" href="#vault-content" data-router-ignore>
+                      Skip to content
+                    </a>,
+                  ]
+                : []),
               frame.render({
                 componentData,
                 head: Head,

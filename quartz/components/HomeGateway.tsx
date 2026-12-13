@@ -1,68 +1,93 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
-import { FullSlug, resolveRelative } from "../util/path"
+import { archiveRoot, publicDivisions } from "../util/archiveDivisions"
+import { FilePath, FullSlug, resolveRelative, simplifySlug, slugifyFilePath } from "../util/path"
+import { isSpoilerFrontmatter } from "../util/spoilers"
 
-const destinations = [
-  {
-    numeral: "I",
-    title: "Annals & Antiquities",
-    description:
-      "Foundational histories, vanished civilizations, relics, and disputed chronologies.",
-    slug: "aerathon---eternal-labyrinths/i.-annals--and--antiquities/overview" as FullSlug,
-  },
-  {
-    numeral: "II",
-    title: "The Living Atlas",
-    description: "The present-day world: its peoples, powers, settlements, and institutions.",
-    slug: "aerathon---eternal-labyrinths/ii.-the-living-atlas/overview" as FullSlug,
-  },
-  {
-    numeral: "III",
-    title: "Monthly Ledger",
-    description: "Developing events, field intelligence, notices, rumors, and active threats.",
-    slug: "aerathon---eternal-labyrinths/iii.-monthly-ledger/overview" as FullSlug,
-  },
-]
+const descriptions = {
+  I: "Foundational histories, vanished civilizations, relics, and disputed chronologies.",
+  II: "The present-day world: its peoples, powers, settlements, and institutions.",
+  III: "Developing events, field intelligence, notices, rumors, and active threats.",
+}
 
-const mapSlug = "aerathon---eternal-labyrinths/explore-locations" as FullSlug
+type HomePath = {
+  title: string
+  description: string
+  links: { label: string; slug: FullSlug }[]
+}
 
-const HomeGateway: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
+function homePaths({ fileData, allFiles }: QuartzComponentProps): HomePath[] {
+  const paths: unknown = fileData.frontmatter?.homePaths
+  if (!Array.isArray(paths)) return []
+
+  const publicSlugs = new Set(
+    allFiles
+      .filter(
+        (file) => !file.unlisted && !file.encrypted && !isSpoilerFrontmatter(file.frontmatter),
+      )
+      .map((file) => file.slug),
+  )
+
+  return paths.flatMap((group) => {
+    if (typeof group?.title !== "string" || !Array.isArray(group.links)) return []
+    const links = group.links.flatMap((link: unknown) => {
+      if (typeof link !== "object" || !link || !("label" in link) || !("path" in link)) return []
+      if (typeof link.label !== "string" || typeof link.path !== "string") return []
+      const slug = slugifyFilePath(link.path as FilePath)
+      return publicSlugs.has(slug) ? [{ label: link.label, slug }] : []
+    })
+    const description = typeof group.description === "string" ? group.description : ""
+    return links.length ? [{ title: group.title, description, links }] : []
+  })
+}
+
+const HomeGateway: QuartzComponent = (props: QuartzComponentProps) => {
+  const { slug } = props.fileData
+  if (!slug) return null
+  const paths = homePaths(props)
+
   return (
-    <section class="home-gateway" aria-labelledby="home-gateway-title">
-      <div class="home-gateway__intro">
-        <p class="home-gateway__eyebrow">Archive index</p>
-        <h2 id="home-gateway-title">Enter the Lore Vault</h2>
-        <p>
-          Choose a division or follow the party&apos;s current arc through Malarthain Stronghold.
-        </p>
-      </div>
-      <div class="home-gateway__grid">
-        {destinations.map((destination) => (
-          <a
-            class="home-gateway__card internal"
-            href={resolveRelative(fileData.slug!, destination.slug)}
-          >
-            <span class="home-gateway__numeral">{destination.numeral}</span>
-            <span class="home-gateway__card-copy">
-              <strong>{destination.title}</strong>
-              <span>{destination.description}</span>
-            </span>
-          </a>
-        ))}
-        <a
-          class="home-gateway__card home-gateway__card--current internal"
-          href={resolveRelative(fileData.slug!, mapSlug)}
-        >
-          <span class="home-gateway__status">Current arc</span>
-          <span class="home-gateway__card-copy">
-            <strong>Explore Malarthain Stronghold Map</strong>
-            <span>Open the interactive map and follow the locations shaping the adventure.</span>
-          </span>
-          <span class="home-gateway__arrow" aria-hidden="true">
-            →
-          </span>
-        </a>
-      </div>
-    </section>
+    <nav class="home-gateway" aria-label="Explore the Lore Vault">
+      {paths.length > 0 && (
+        <div class="home-gateway__paths">
+          {paths.map((path) => (
+            <section class="home-gateway__path" key={path.title}>
+              <h2>{path.title}</h2>
+              {path.description && <p>{path.description}</p>}
+              <ul>
+                {path.links.map((link) => (
+                  <li key={link.slug}>
+                    <a class="internal" href={resolveRelative(slug, simplifySlug(link.slug))}>
+                      {link.label}
+                      <span aria-hidden="true">→</span>
+                    </a>
+                  </li>
+                ))}
+              </ul>
+            </section>
+          ))}
+        </div>
+      )}
+      <section class="home-gateway__archive" aria-labelledby="home-gateway-title">
+        <h2 id="home-gateway-title">Browse the archive</h2>
+        <div class="home-gateway__grid">
+          {publicDivisions.map(({ numeral, label, folder }) => (
+            <a
+              key={folder}
+              class="home-gateway__card internal"
+              href={resolveRelative(slug, `${archiveRoot}/${folder}/overview` as FullSlug)}
+            >
+              <span class="home-gateway__numeral" aria-hidden="true">
+                {numeral}
+              </span>
+              <span class="home-gateway__card-copy">
+                <strong>{label}</strong>
+                <span>{descriptions[numeral]}</span>
+              </span>
+            </a>
+          ))}
+        </div>
+      </section>
+    </nav>
   )
 }
 

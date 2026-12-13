@@ -1,5 +1,6 @@
 @use "sass:map";
 @use "./variables.scss" as *;
+@use "../components/styles/search-previews.scss";
 
 // Lore Vault project-level styling. Keep broad site identity here and leave
 // Quartz engine styles in the component/base files unless the engine changes.
@@ -14,6 +15,7 @@ $twoColumnReading: "(#{map.get($breakpoints, mobile)} < width < #{$contentsSideb
   --lorevault-surface: color-mix(in srgb, var(--light) 94%, var(--lightgray));
   --lorevault-surface-raised: color-mix(in srgb, var(--light) 97%, var(--secondary));
   --lorevault-border: color-mix(in srgb, var(--gray) 32%, transparent);
+  --lorevault-muted-text: color-mix(in srgb, var(--darkgray) 80%, var(--gray));
   --lorevault-shadow: 0 18px 45px rgb(43 32 20 / 7%);
   --lorevault-radius: 0.75rem;
   --lorevault-ui-font:
@@ -53,6 +55,22 @@ body {
 :where(a, button, input, textarea, select, .inline-toc summary):focus-visible {
   outline: 2px solid var(--tertiary);
   outline-offset: 3px;
+}
+
+a.vault-skip-link {
+  position: fixed;
+  z-index: 1000;
+  inset-block-start: 0.5rem;
+  inset-inline-start: var(--lorevault-gutter);
+  padding: 0.65rem 0.9rem;
+  border: 1px solid var(--lorevault-divider);
+  border-radius: var(--lorevault-radius);
+  background: var(--light);
+  color: var(--dark);
+
+  &:not(:focus) {
+    transform: translateY(calc(-100% - 1rem));
+  }
 }
 
 html:has(.site-toolbar) {
@@ -235,7 +253,7 @@ html:has(.site-toolbar) {
   display: flex;
   width: fit-content;
   align-items: center;
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   margin-top: 0.75rem;
   padding: 0.14rem 0.42rem;
   border: 1px solid var(--lorevault-border);
@@ -624,7 +642,7 @@ article > .markdown-preview-view {
 
 .breadcrumbs,
 .breadcrumb-container {
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font-family: var(--lorevault-ui-font);
   font-size: 0.82rem;
 }
@@ -636,7 +654,7 @@ article > .markdown-preview-view {
 
 .explorer .title-button h2,
 .toc h3 {
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font-family: var(--bodyFont);
   font-size: 0.72rem;
   font-weight: 600;
@@ -697,31 +715,86 @@ body[data-slug$="/explore-locations"] {
   box-shadow: var(--lorevault-shadow);
 }
 
-.home-gateway__intro {
-  max-width: 44rem;
-  margin-bottom: 1.1rem;
+.home-gateway h2 {
+  margin: 0 0 0.4rem;
+  font-size: clamp(1.4rem, 2.5vw, 1.85rem);
+  line-height: 1.15;
+}
 
-  h2 {
-    margin: 0.15rem 0 0.35rem;
-    font-size: clamp(1.5rem, 3vw, 2rem);
-    line-height: 1.1;
+.home-gateway__paths {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 0.7rem;
+}
+
+.home-gateway__path {
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  padding: clamp(0.85rem, 2vw, 1.15rem);
+  border: 1px solid var(--lorevault-border);
+  border-radius: var(--lorevault-radius);
+  background: var(--lorevault-surface-raised);
+
+  &:nth-child(2) {
+    border-color: var(--lorevault-divider);
+    background: color-mix(in srgb, var(--secondary) 8%, var(--lorevault-surface-raised));
   }
 
-  > p:last-child {
-    margin: 0;
-    color: var(--darkgray);
-    font-size: 0.95rem;
+  > p {
+    margin: 0 0 0.75rem;
+    color: var(--lorevault-muted-text);
+    font-size: 0.9rem;
+    line-height: 1.45;
+  }
+
+  > ul {
+    margin: auto 0 0;
+    padding: 0;
+    list-style: none;
+  }
+
+  li {
+    border-top: 1px solid var(--lorevault-border);
+  }
+
+  a.internal {
+    display: flex;
+    min-height: 2.75rem;
+    align-items: center;
+    justify-content: space-between;
+    gap: 0.65rem;
+    padding: 0.3rem 0;
+    background: none;
+    color: var(--dark);
+    font: 650 0.86rem/1.4 var(--lorevault-ui-font);
+    text-decoration: none;
+
+    &:hover {
+      text-decoration: underline;
+    }
+
+    span {
+      color: var(--secondary);
+    }
+  }
+
+  li:first-child {
+    margin-bottom: 0.35rem;
+    border: 0;
+
+    > a.internal {
+      padding-inline: 0.75rem;
+      border: 1px solid var(--lorevault-divider);
+      border-radius: var(--lorevault-radius);
+      background: color-mix(in srgb, var(--secondary) 13%, var(--light));
+      font-weight: 750;
+    }
   }
 }
 
-.home-gateway__eyebrow {
-  margin: 0;
-  color: var(--secondary);
-  font-family: var(--lorevault-ui-font);
-  font-size: 0.7rem;
-  font-weight: 700;
-  letter-spacing: 0.13em;
-  text-transform: uppercase;
+.home-gateway__paths + .home-gateway__archive {
+  margin-top: 1.2rem;
 }
 
 .home-gateway__grid {
@@ -780,42 +853,14 @@ a.home-gateway__card.internal {
   }
 
   > span {
-    color: var(--gray);
+    color: var(--lorevault-muted-text);
     font-size: 0.78rem;
   }
-}
-
-.home-gateway__arrow {
-  color: var(--secondary);
-  font-size: 1rem;
-  transition: transform 180ms ease;
-}
-
-.home-gateway__card:hover .home-gateway__arrow {
-  transform: translateX(3px);
 }
 
 body[data-slug="index"] .page-header {
   padding-bottom: 0;
   border-bottom: 0;
-}
-
-a.home-gateway__card--current.internal {
-  grid-column: 1 / -1;
-  grid-template-columns: auto minmax(0, 1fr) auto;
-  align-items: center;
-  background: color-mix(in srgb, var(--secondary) 9%, var(--lorevault-surface-raised));
-}
-
-.home-gateway__status {
-  padding: 0.28rem 0.48rem;
-  border-radius: 999px;
-  background: var(--secondary);
-  color: var(--light);
-  font-size: 0.64rem;
-  font-weight: 800;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
 }
 
 @media all and ($desktop) {
@@ -871,6 +916,17 @@ a.home-gateway__card--current.internal {
 }
 
 .explorer-content {
+  .folder-outer > ul {
+    margin-inline-start: 0.15rem;
+    padding-inline-start: 0.45rem;
+  }
+
+  :where(.folder-outer .folder-outer .folder-outer .folder-outer .folder-outer) .folder-outer > ul {
+    margin-inline-start: 0;
+    padding-inline-start: 0;
+    border-inline-start: 0;
+  }
+
   a,
   .folder-container span {
     white-space: normal;
@@ -882,6 +938,8 @@ a.home-gateway__card--current.internal {
     display: block;
     margin: 0.08rem 0;
     padding: 0.22rem 0.38rem;
+    color: var(--darkgray);
+    opacity: 1;
     border-radius: 0.4rem;
     transition:
       color 160ms ease,
@@ -936,6 +994,12 @@ a.home-gateway__card--current.internal {
 @media all and ($mobile) {
   html.mobile-no-scroll {
     overflow: hidden;
+  }
+
+  // The Explorer is a fixed drawer, so the page can stay in place behind it.
+  .page > #quartz-body.lock-scroll > :not(.sidebar.left:has(.explorer)) {
+    transform: none;
+    transition: none;
   }
 
   .page > #quartz-body .sidebar.left:has(.explorer) {
@@ -1228,15 +1292,33 @@ ul.toc-content.overflow > li:is(.depth-2, .depth-3, .depth-4, .depth-5, .depth-6
   .home-gateway__grid {
     grid-template-columns: 1fr;
   }
+}
 
-  a.home-gateway__card--current.internal {
-    grid-column: auto;
-    grid-template-columns: minmax(0, 1fr) auto;
+:root[reader-mode="on"] .page[data-frame="default"] > #quartz-body {
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: repeat(3, auto);
+  grid-template-areas:
+    "grid-site-header"
+    "grid-center"
+    "grid-footer";
 
-    .home-gateway__status {
-      grid-column: 1 / -1;
-      width: fit-content;
-    }
+  > .sidebar {
+    display: none;
+  }
+
+  > .center,
+  > footer {
+    width: min(100%, 52rem);
+    min-width: 0;
+    margin-inline: auto;
+  }
+
+  > .center {
+    grid-area: grid-center;
+  }
+
+  .inline-toc {
+    display: block;
   }
 }
 

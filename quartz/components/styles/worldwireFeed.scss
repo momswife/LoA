@@ -49,7 +49,7 @@
 
 .worldwire__dek {
   margin-top: 0.25rem !important;
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font-size: 0.76rem;
   letter-spacing: 0.04em;
 }
@@ -200,7 +200,7 @@
 
   > span:last-child {
     overflow: hidden;
-    color: var(--gray);
+    color: var(--lorevault-muted-text);
     font-size: 0.65rem;
     text-overflow: ellipsis;
     white-space: nowrap;
@@ -281,7 +281,7 @@
   box-sizing: border-box;
   padding: 0.8rem 1.1rem;
   border-top: 1px solid var(--lorevault-divider);
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font-family: var(--lorevault-ui-font);
   font-size: 0.7rem;
   font-style: italic;

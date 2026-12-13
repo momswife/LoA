@@ -1,6 +1,22 @@
+@use "../../styles/variables.scss" as *;
+
 .aerathon-map {
   margin: 1.5rem 0;
   width: 100%;
+}
+
+.aerathon-map__toolbar {
+  position: relative;
+  z-index: 4;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  gap: 0.35rem 0.6rem;
+  padding: 0.45rem;
+  border: 1px solid var(--lorevault-divider);
+  border-bottom: 0;
+  border-radius: 8px 8px 0 0;
+  background: var(--lorevault-surface);
 }
 
 .aerathon-map__viewport {
@@ -9,26 +25,22 @@
   min-height: 24rem;
   overflow: hidden;
   border: 1px solid color-mix(in srgb, var(--secondary) 30%, var(--lightgray));
-  border-radius: 8px;
+  border-radius: 0 0 8px 8px;
   background: var(--lightgray);
+}
+
+.aerathon-map__canvas {
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
   touch-action: none;
   cursor: grab;
 }
 
 .aerathon-map__controls {
-  position: absolute;
-  top: 1rem;
-  right: 1rem;
-  z-index: 3;
   display: flex;
   flex-wrap: wrap;
   gap: 0.25rem;
-  padding: 0.25rem;
-  border: 1px solid color-mix(in srgb, var(--dark) 14%, transparent);
-  border-radius: 999px;
-  background: color-mix(in srgb, var(--light) 88%, transparent);
-  box-shadow: 0 0.35rem 1rem color-mix(in srgb, var(--dark) 18%, transparent);
-  cursor: default;
 }
 
 .aerathon-map__pins-toggle,
@@ -45,9 +57,12 @@
   display: inline-block;
 }
 
-.aerathon-map.is-editing .aerathon-map__pins-toggle,
-.aerathon-map.is-editing .aerathon-map__locations-toggle {
+.aerathon-map.is-editing .aerathon-map__pins-toggle {
   display: inline-block;
+}
+
+.aerathon-map.has-docked-locations .aerathon-map__locations-toggle {
+  display: none;
 }
 
 .aerathon-map__export-status {
@@ -62,8 +77,8 @@
 }
 
 .aerathon-map__control {
-  min-width: 1.7rem;
-  height: 1.7rem;
+  min-width: var(--lorevault-control-size);
+  min-height: var(--lorevault-control-size);
   padding: 0 0.45rem;
   border: 1px solid color-mix(in srgb, var(--gray) 55%, transparent);
   border-radius: 999px;
@@ -81,32 +96,43 @@
 }
 
 .aerathon-map__legend {
-  position: absolute;
-  top: 1rem;
-  right: auto;
-  left: 1rem;
-  z-index: 3;
-  width: min(13rem, calc(100% - 2rem));
-  border: 1px solid color-mix(in srgb, var(--dark) 14%, transparent);
-  border-radius: 8px;
-  background: color-mix(in srgb, var(--light) 90%, transparent);
-  box-shadow: 0 0.35rem 1rem color-mix(in srgb, var(--dark) 16%, transparent);
+  margin-inline-start: auto;
   color: var(--darkgray);
-  cursor: default;
 }
 
 .aerathon-map__legend summary {
-  padding: 0.42rem 0.58rem;
+  box-sizing: border-box;
+  min-height: var(--lorevault-control-size);
+  padding: 0 0.7rem;
+  border: 1px solid var(--lorevault-divider);
+  border-radius: 999px;
+  background: var(--light);
   cursor: pointer;
-  font-size: 0.85rem;
-  font-weight: 700;
+  font: 700 0.8rem/calc(var(--lorevault-control-size) - 2px) var(--bodyFont);
+  white-space: nowrap;
+
+  &:focus-visible {
+    outline: 2px solid var(--tertiary);
+    outline-offset: 2px;
+  }
 }
 
 .aerathon-map__legend ul {
+  position: absolute;
+  inset-block-start: 100%;
+  inset-inline-end: 0.45rem;
   display: grid;
   gap: 0.3rem;
+  box-sizing: border-box;
+  width: min(16rem, calc(100% - 0.9rem));
+  max-height: 50dvh;
   margin: 0;
-  padding: 0 0.58rem 0.58rem;
+  padding: 0.65rem;
+  overflow: auto;
+  border: 1px solid var(--lorevault-divider);
+  border-radius: 8px;
+  background: var(--light);
+  box-shadow: var(--lorevault-shadow);
   list-style: none;
 }
 
@@ -127,12 +153,12 @@
   box-shadow: 0 0 0 1px color-mix(in srgb, var(--dark) 35%, transparent);
 }
 
-.aerathon-map__viewport:active {
+.aerathon-map__canvas:active {
   cursor: grabbing;
 }
 
-.aerathon-map.is-placing-location .aerathon-map__viewport,
-.aerathon-map.is-placing-location .aerathon-map__viewport:active {
+.aerathon-map.is-placing-location .aerathon-map__canvas,
+.aerathon-map.is-placing-location .aerathon-map__canvas:active {
   cursor: crosshair;
 }
 
@@ -223,6 +249,10 @@
 .aerathon-map__pin[aria-expanded="true"] {
   outline: 2px solid color-mix(in srgb, var(--aerathon-marker-color, var(--secondary)) 72%, white);
   outline-offset: 4px;
+}
+
+.aerathon-map__pin[aria-expanded="true"] {
+  z-index: 2;
 }
 
 .aerathon-map__pin[data-type="country"],
@@ -320,9 +350,11 @@
   right: 1rem;
   bottom: 1rem;
   z-index: 2;
+  box-sizing: border-box;
   width: min(24rem, calc(100% - 2rem));
   max-height: calc(100% - 2rem);
   overflow-y: auto;
+  overscroll-behavior: contain;
   padding: 1rem 1.05rem;
   border: 1px solid color-mix(in srgb, var(--secondary) 34%, var(--lightgray));
   border-radius: 12px;
@@ -334,6 +366,9 @@
 }
 
 .aerathon-map__popup[hidden],
+.aerathon-map__pin[hidden],
+.aerathon-map__pin-share[hidden],
+.aerathon-map__pin-share input[hidden],
 .aerathon-map__popup-meta[hidden],
 .aerathon-map__popup-meta > span[hidden],
 .aerathon-map__popup-quest[hidden],
@@ -346,7 +381,7 @@
 
 .aerathon-map__popup-title {
   margin: 0.35rem 0 0;
-  padding-right: 1.5rem;
+  padding-inline-end: var(--lorevault-control-size);
   font-size: 1.1rem;
   line-height: 1.25;
 }
@@ -381,6 +416,38 @@
 .aerathon-map__popup-summary {
   margin: 0.55rem 0 0;
   line-height: 1.45;
+}
+
+.aerathon-map__popup-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+
+  &:has(> :not([hidden])) {
+    margin-top: 0.6rem;
+  }
+}
+
+.aerathon-map__pin-share {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.65rem;
+  min-width: 0;
+  color: var(--lorevault-muted-text);
+  font: 500 0.75rem/1.35 var(--lorevault-ui-font);
+
+  input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 0.45rem;
+    border: 1px solid var(--lorevault-border);
+    border-radius: 6px;
+    background: var(--light);
+    color: var(--dark);
+    font: inherit;
+  }
 }
 
 .aerathon-map__popup-more {
@@ -424,17 +491,17 @@
 }
 
 .aerathon-map__popup-link {
-  display: inline-block;
-  margin-top: 0.65rem;
-  font-weight: 700;
+  display: inline-flex;
+  align-items: center;
+  color: var(--secondary);
 }
 
 .aerathon-map__popup-close {
   position: absolute;
   top: 0.5rem;
   right: 0.5rem;
-  width: 1.8rem;
-  height: 1.8rem;
+  width: var(--lorevault-control-size);
+  height: var(--lorevault-control-size);
   padding: 0;
   border: 0;
   border-radius: 999px;
@@ -641,9 +708,18 @@
   display: none;
 }
 
+.aerathon-map__locations-panel--above-map {
+  position: relative;
+  inset: auto;
+  width: 100%;
+  max-height: min(60dvh, 28rem);
+  margin-block: 0.45rem;
+  box-shadow: none;
+}
+
 .aerathon-map__locations-header {
   position: relative;
-  padding-right: 2rem;
+  padding-inline-end: var(--lorevault-control-size);
 }
 
 .aerathon-map__locations-header h3 {
@@ -661,7 +737,7 @@
 .aerathon-map__locations-progress,
 .aerathon-map__locations-hint {
   margin: 0.25rem 0 0;
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font-size: 0.78rem;
   line-height: 1.35;
 }
@@ -690,10 +766,11 @@
 
 .aerathon-map__locations-close {
   position: absolute;
-  top: -0.35rem;
-  right: -0.35rem;
-  width: 1.75rem;
-  height: 1.75rem;
+  z-index: 1;
+  top: 0.25rem;
+  right: 0.25rem;
+  width: var(--lorevault-control-size);
+  height: var(--lorevault-control-size);
   padding: 0;
   border: 0;
   border-radius: 999px;
@@ -711,15 +788,56 @@
   outline-offset: 2px;
 }
 
+.aerathon-map__locations-view-filters select,
 .aerathon-map__locations-search {
   width: 100%;
-  margin-top: 0.65rem;
+  min-height: var(--lorevault-control-size);
   padding: 0.45rem 0.55rem;
   border: 1px solid color-mix(in srgb, var(--gray) 55%, transparent);
   border-radius: 6px;
   background: var(--light);
   color: var(--darkgray);
   font: 400 0.85rem/1.25 var(--bodyFont);
+}
+
+.aerathon-map__locations-search {
+  margin-top: 0.65rem;
+}
+
+.aerathon-map__locations-view-filters {
+  display: grid;
+  gap: 0.2rem;
+  margin-top: 0.55rem;
+  color: var(--darkgray);
+  font: 600 0.78rem/1.3 var(--lorevault-ui-font);
+
+  select {
+    margin-top: 0.25rem;
+    font-family: var(--lorevault-ui-font);
+  }
+
+  .aerathon-map__locations-quests {
+    display: flex;
+    min-height: var(--lorevault-control-size);
+    align-items: center;
+    gap: 0.45rem;
+    cursor: pointer;
+  }
+
+  input {
+    width: 1rem;
+    height: 1rem;
+    margin: 0;
+    accent-color: var(--secondary);
+  }
+}
+
+:root[saved-theme="dark"] .aerathon-map__locations-view-filters select {
+  color-scheme: dark;
+}
+
+.aerathon-map__locations-panel.is-editing .aerathon-map__locations-view-filters {
+  display: none;
 }
 
 .aerathon-map__locations-search:focus-visible {
@@ -756,7 +874,8 @@
   flex: 1 1 auto;
   gap: 0.3rem;
   margin: 0;
-  padding: 0.05rem 0.15rem 0.05rem 0;
+  padding-block: 0.25rem;
+  padding-inline: 0.25rem 0.4rem;
   overflow-y: auto;
   list-style: none;
   overscroll-behavior: contain;
@@ -771,12 +890,16 @@
 }
 
 .aerathon-map__location-item {
+  display: flex;
+  align-items: stretch;
+  gap: 0.25rem;
   min-width: 0;
 }
 
 .aerathon-map__location-button {
   display: grid;
   width: 100%;
+  min-width: 0;
   grid-template-columns: 1.8rem minmax(0, 1fr) auto;
   align-items: center;
   gap: 0.5rem;
@@ -825,16 +948,28 @@
 .aerathon-map__location-category {
   min-width: 0;
   overflow: hidden;
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font: 500 0.66rem/1.2 var(--bodyFont);
   text-overflow: ellipsis;
   white-space: nowrap;
 }
 
 .aerathon-map__location-state {
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font: 700 0.68rem/1 var(--bodyFont);
   text-transform: uppercase;
+}
+
+a.aerathon-map__location-entry {
+  display: grid;
+  min-width: 3.4rem;
+  min-height: var(--lorevault-control-size);
+  place-items: center;
+  padding: 0.2rem 0.3rem;
+  color: var(--darkgray);
+  font: 650 0.72rem/1.2 var(--lorevault-ui-font);
+  text-align: center;
+  text-decoration: underline;
 }
 
 .aerathon-map__location-button.has-quest .aerathon-map__location-state {
@@ -899,16 +1034,6 @@
   --aerathon-marker-color: #a95d82;
 }
 
-.right.sidebar > .aerathon-map__legend--sidebar {
-  position: sticky;
-  top: 5.5rem;
-  right: auto;
-  z-index: 0;
-  width: 100%;
-  margin-bottom: 1rem;
-  box-shadow: none;
-}
-
 .right.sidebar > .aerathon-map__locations-panel--sidebar {
   position: sticky;
   top: 5.5rem;
@@ -932,14 +1057,24 @@
   position: relative;
   z-index: 9999;
   display: grid;
+  box-sizing: border-box;
   width: 100%;
   height: 100%;
-  grid-template-columns: minmax(0, 1fr) minmax(17rem, 22rem);
-  gap: 0.75rem;
+  grid-template-columns: minmax(0, 1fr);
+  grid-template-rows: auto minmax(0, 1fr);
+  column-gap: 0.75rem;
   margin: 0;
   padding: 0.75rem;
   overflow: hidden;
   background: var(--light);
+}
+
+.aerathon-map.is-fullscreen.has-docked-locations {
+  grid-template-columns: minmax(0, 1fr) clamp(14rem, 29vw, 22rem);
+}
+
+.aerathon-map.is-fullscreen > .aerathon-map__toolbar {
+  grid-column: 1 / -1;
 }
 
 .aerathon-map.is-fallback-fullscreen {
@@ -955,9 +1090,10 @@
 }
 
 .aerathon-map.is-fullscreen > .aerathon-map__viewport {
-  height: 100%;
+  height: auto;
   min-height: 0;
   grid-column: 1;
+  grid-row: 2;
 }
 
 .aerathon-map.is-fullscreen .aerathon-map__pin {
@@ -993,38 +1129,41 @@
   min-height: 0;
   max-height: 100%;
   grid-column: 2;
-  grid-row: 1;
+  grid-row: 2;
   box-shadow: none;
 }
 
-.aerathon-map.is-fullscreen .aerathon-map__locations-toggle,
 .aerathon-map__locations-panel--fullscreen .aerathon-map__locations-close {
   display: none;
 }
 
-@media all and (min-width: 1200px) {
-  .aerathon-map.has-location-dataset .aerathon-map__locations-toggle {
-    display: none;
+@media all and ($mobile) {
+  .aerathon-map__toolbar {
+    gap: 0.25rem;
   }
-}
 
-@media all and (max-width: 900px) {
-  .aerathon-map.is-fullscreen {
-    grid-template-columns: minmax(0, 1fr) minmax(14rem, 18rem);
-    padding: 0.5rem;
+  .aerathon-map__controls {
+    display: contents;
   }
-}
 
-@media all and (max-width: 700px) {
+  .aerathon-map__control {
+    padding-inline: 0.3rem;
+    font-family: var(--lorevault-ui-font);
+  }
+
   .aerathon-map__viewport {
-    height: min(72vh, 34rem);
+    height: min(66dvh, 34rem);
     min-height: 20rem;
   }
 
   .aerathon-map__popup {
-    right: 0.75rem;
-    bottom: 0.75rem;
-    width: calc(100% - 1.5rem);
+    inset-inline: 0;
+    bottom: 0;
+    width: auto;
+    max-height: min(65%, 24rem);
+    border-width: 1px 0 0;
+    border-radius: 12px 12px 0 0;
+    background: var(--light);
   }
 
   .aerathon-map__editor {
@@ -1033,45 +1172,23 @@
     width: calc(100% - 1.5rem);
   }
 
-  .aerathon-map__controls {
-    top: 0.65rem;
-    right: 0.65rem;
-  }
-
-  .aerathon-map__legend {
-    top: 0.65rem;
-    right: auto;
-    left: 0.65rem;
-  }
-
-  .aerathon-map__locations-panel {
-    top: 3.35rem;
-    right: 0.5rem;
-    left: 0.5rem;
+  .aerathon-map__locations-panel:not(.aerathon-map__locations-panel--above-map) {
+    inset-block-start: 0.5rem;
+    inset-inline: 0.5rem;
     width: auto;
-    max-height: calc(100% - 3.85rem);
+    max-height: calc(100% - 1rem);
   }
 
   .aerathon-map.is-fullscreen {
-    display: block;
     padding: 0;
   }
 
   .aerathon-map.is-fullscreen > .aerathon-map__viewport {
-    height: 100%;
     border: 0;
     border-radius: 0;
   }
 
-  .aerathon-map.is-fullscreen > .aerathon-map__locations-panel--fullscreen {
-    position: absolute;
-    top: 3.5rem;
-    right: 0.5rem;
-    left: auto;
-    display: flex;
-    width: min(18rem, calc(100% - 1rem));
-    height: auto;
-    max-height: calc(100% - 4rem);
-    box-shadow: 0 0.8rem 2rem color-mix(in srgb, var(--dark) 25%, transparent);
+  .aerathon-map.is-fullscreen > .aerathon-map__toolbar {
+    padding-top: max(0.45rem, env(safe-area-inset-top));
   }
 }

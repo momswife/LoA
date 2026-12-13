@@ -434,7 +434,7 @@ for (const record of records.filter((item) => item.extension === ".md")) {
   for (const match of record.scanBody.matchAll(markdownLinkPattern)) {
     const rawTarget = match[1].trim().replace(/^<|>$/gu, "")
     if (!rawTarget || rawTarget.startsWith("#") || /^[a-z][a-z0-9+.-]*:/iu.test(rawTarget)) continue
-    const fileTarget = rawTarget.split("#")[0]
+    const fileTarget = rawTarget.split(/[?#]/u, 1)[0]
     const absoluteTarget = path.resolve(path.dirname(record.absolute), fileTarget)
     try {
       await fs.access(absoluteTarget)

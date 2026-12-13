@@ -1,4 +1,5 @@
 import { mapQuestYaml, normalizeMapQuests, type MapQuest } from "../../util/mapQuests"
+import { mapPinShareUrl, matchesLocationFilters, sharedMapPinId } from "../../util/mapLocations"
 
 type MapPin = {
   id?: string
@@ -59,7 +60,9 @@ function initAerathonMap(map: HTMLElement) {
   const data = JSON.parse(map.dataset.map ?? "{}") as MapData
   const datasetMode = data.dataset !== undefined
   const viewport = map.querySelector<HTMLElement>(".aerathon-map__viewport")
+  const canvas = map.querySelector<HTMLElement>(".aerathon-map__canvas")
   const stage = map.querySelector<HTMLElement>(".aerathon-map__stage")
+  const image = stage?.querySelector("img")
   const pinLayer = map.querySelector<HTMLElement>(".aerathon-map__pins")
   const popup = map.querySelector<HTMLElement>(".aerathon-map__popup")
   const popupTitle = map.querySelector<HTMLElement>(".aerathon-map__popup-title")
@@ -73,12 +76,16 @@ function initAerathonMap(map: HTMLElement) {
   const popupMore = map.querySelector<HTMLDetailsElement>(".aerathon-map__popup-more")
   const popupDescription = map.querySelector<HTMLElement>(".aerathon-map__popup-description")
   const popupLink = map.querySelector<HTMLAnchorElement>(".aerathon-map__popup-link")
+  const pinShare = map.querySelector<HTMLElement>(".aerathon-map__pin-share")
+  const pinShareButton = pinShare?.querySelector("button")
+  const pinShareStatus = pinShare?.querySelector('[role="status"]')
+  const pinShareFallback = pinShare?.querySelector("input")
   const closeButton = map.querySelector<HTMLButtonElement>(".aerathon-map__popup-close")
   const zoomInButton = map.querySelector<HTMLButtonElement>('[data-map-zoom="in"]')
   const zoomOutButton = map.querySelector<HTMLButtonElement>('[data-map-zoom="out"]')
   const resetButton = map.querySelector<HTMLButtonElement>('[data-map-zoom="reset"]')
   const fullscreenButton = map.querySelector<HTMLButtonElement>("[data-map-fullscreen]")
-  const legend = map.querySelector<HTMLElement>(".aerathon-map__legend")
+  const legend = map.querySelector<HTMLDetailsElement>(".aerathon-map__legend")
   const editor = map.querySelector<HTMLElement>(".aerathon-map__editor")
   const saveButton = map.querySelector<HTMLButtonElement>('[data-map-editor="save"]')
   const cancelButton = map.querySelector<HTMLButtonElement>('[data-map-editor="cancel"]')
@@ -88,6 +95,8 @@ function initAerathonMap(map: HTMLElement) {
   const locationsPanel = map.querySelector<HTMLElement>(".aerathon-map__locations-panel")
   const locationsList = map.querySelector<HTMLOListElement>(".aerathon-map__locations-list")
   const locationsSearch = map.querySelector<HTMLInputElement>(".aerathon-map__locations-search")
+  const locationCategory = map.querySelector<HTMLSelectElement>("[data-map-category-filter]")
+  const locationQuestsOnly = map.querySelector<HTMLInputElement>("[data-map-quest-filter]")
   const locationsProgress = map.querySelector<HTMLElement>(".aerathon-map__locations-progress")
   const locationsSaveState = map.querySelector<HTMLElement>(".aerathon-map__locations-save-state")
   const locationsHint = map.querySelector<HTMLElement>(".aerathon-map__locations-hint")
@@ -108,9 +117,20 @@ function initAerathonMap(map: HTMLElement) {
   map.classList.toggle("has-location-dataset", datasetMode)
   locationsPanel?.classList.toggle("is-editing", editMode)
 
-  if (!viewport || !stage || !pinLayer || !popup || !popupTitle || !popupMeta || !popupSummary) {
+  if (
+    !viewport ||
+    !canvas ||
+    !stage ||
+    !pinLayer ||
+    !popup ||
+    !popupTitle ||
+    !popupMeta ||
+    !popupSummary
+  ) {
     return
   }
+  const compactLayout = window.matchMedia("(max-width: 800px)")
+  const desktopLayout = window.matchMedia("(min-width: 1200px)")
 
   const markerLabels = new Map(defaultMarkerTypes.map((type) => [type.id, type.label]))
   for (const [id, label] of Object.entries(data.dataset?.categories ?? {})) {
@@ -121,6 +141,9 @@ function initAerathonMap(map: HTMLElement) {
   let translateX = 0
   let translateY = 0
   let activePin: HTMLElement | null = null
+  let pinShareUrl: string | undefined
+  let popupReturnFocus: HTMLElement | null = null
+  let locationsOpen = editMode
   let activeEditorPin: { pin: MapPin; button: HTMLButtonElement; isNew: boolean } | null = null
   let editorDraft: MapPin | null = null
   let pendingPlacement: MapPin | null = null
@@ -186,6 +209,22 @@ function initAerathonMap(map: HTMLElement) {
   }
 
   const sourcePins = (data.pins ?? []).map(normalizePin)
+  const publishedPins = new Map(
+    datasetMode ? sourcePins.filter(hasPosition).map((pin) => [pin.id, pin]) : [],
+  )
+  const entryLinkFor = (pin: MapPin) =>
+    datasetMode && !editMode ? publishedPins.get(pin.id)?.link : pin.link
+  const pinButtonFor = (id: string) =>
+    pinLayer.querySelector<HTMLButtonElement>(`[data-pin-id="${CSS.escape(id)}"]`)
+  const visiblePinButtons = () => [
+    ...pinLayer.querySelectorAll<HTMLButtonElement>("[data-pin-id]:not([hidden])"),
+  ]
+  let keyboardPin: HTMLButtonElement | undefined
+  const setKeyboardPin = (button = visiblePinButtons()[0]) => {
+    if (keyboardPin) keyboardPin.tabIndex = -1
+    keyboardPin = button
+    if (button) button.tabIndex = 0
+  }
   try {
     const savedPins = localStorage.getItem(storageKey)
     if (savedPins) {
@@ -216,9 +255,26 @@ function initAerathonMap(map: HTMLElement) {
     data.pins = sourcePins
   }
 
+  const visibleMapHeight = () =>
+    !editMode && compactLayout.matches && !popup.hidden ? popup.offsetTop : viewport.clientHeight
+
+  const loadMapDetail = () => {
+    const detail = image?.dataset.mapDetailSrc
+    if (!image || !detail) return
+    delete image.dataset.mapDetailSrc
+    const fullImage = new Image()
+    fullImage.src = detail
+    void fullImage.decode().then(
+      () => {
+        if (map.isConnected) image.src = fullImage.src
+      },
+      () => {},
+    )
+  }
+
   const applyTransform = () => {
     const viewportWidth = viewport.clientWidth
-    const viewportHeight = viewport.clientHeight
+    const viewportHeight = visibleMapHeight()
     let naturalWidth = stage.offsetWidth
     let naturalHeight = stage.offsetHeight
     if (naturalWidth === 0 || naturalHeight === 0) {
@@ -239,6 +295,7 @@ function initAerathonMap(map: HTMLElement) {
         : clamp(translateY, minY, 0)
 
     stage.style.transform = `translate3d(${translateX}px, ${translateY}px, 0) scale(${scale})`
+    if (scale >= 2 || fullscreenActive) loadMapDetail()
   }
 
   const scheduleTransform = () => {
@@ -265,9 +322,19 @@ function initAerathonMap(map: HTMLElement) {
       naturalWidth = stageRect.width / scale
       naturalHeight = stageRect.height / scale
     }
+    const centerX = viewportWidth / 2
+    let centerY = viewportHeight / 2
+    if (!popup.hidden) {
+      const bounds = viewport.getBoundingClientRect()
+      const panel = popup.getBoundingClientRect()
+      const mapCenter = bounds.left + centerX
+      if (panel.left <= mapCenter && mapCenter <= panel.right) {
+        centerY = Math.max(24, (panel.top - bounds.top) / 2)
+      }
+    }
     return {
-      x: viewportWidth / 2 - naturalWidth * targetScale * (pin.x! / 100),
-      y: viewportHeight / 2 - naturalHeight * targetScale * (pin.y! / 100),
+      x: centerX - naturalWidth * targetScale * (pin.x! / 100),
+      y: centerY - naturalHeight * targetScale * (pin.y! / 100),
     }
   }
 
@@ -309,47 +376,28 @@ function initAerathonMap(map: HTMLElement) {
     cameraAnimationFrame = requestAnimationFrame(step)
   }
 
-  const movePanelsToSidebar = () => {
-    const rightSidebar = document.querySelector<HTMLElement>(".right.sidebar")
-    const desktop = window.matchMedia("(min-width: 1200px)").matches
-    const fullscreen = document.fullscreenElement === map || fallbackFullscreen
-
-    if (datasetMode && locationsPanel && fullscreen) {
-      locationsPanel.classList.remove("aerathon-map__locations-panel--sidebar")
-      locationsPanel.classList.add("aerathon-map__locations-panel--fullscreen")
-      map.append(locationsPanel)
-      locationsPanel.hidden = false
-      locationsPanel.removeAttribute("hidden")
-      locationsPanel.style.display = ""
-      locationsPanel.classList.add("is-open")
-      return
+  const layoutLocationsPanel = () => {
+    if (!datasetMode || !locationsPanel) return
+    const readerMode = document.documentElement.getAttribute("reader-mode") === "on"
+    const sidebar =
+      !fullscreenActive && desktopLayout.matches && !readerMode
+        ? map.closest("#quartz-body")?.querySelector(".right.sidebar")
+        : null
+    const fullscreenDock = fullscreenActive && !compactLayout.matches
+    const docked = Boolean(sidebar || fullscreenDock)
+    const aboveMap = compactLayout.matches && !fullscreenActive && !editMode
+    const parent = sidebar ?? (fullscreenDock ? map : viewport)
+    if (aboveMap) {
+      if (locationsPanel.nextElementSibling !== viewport) viewport.before(locationsPanel)
+    } else if (locationsPanel.parentElement !== parent) {
+      parent.append(locationsPanel)
     }
-
-    if (datasetMode && locationsPanel && rightSidebar && desktop) {
-      locationsPanel.classList.remove("aerathon-map__locations-panel--fullscreen")
-      locationsPanel.classList.add("aerathon-map__locations-panel--sidebar")
-      rightSidebar.prepend(locationsPanel)
-      locationsPanel.hidden = false
-      locationsPanel.removeAttribute("hidden")
-      locationsPanel.style.display = ""
-      locationsPanel.classList.add("is-open")
-      if (legend instanceof HTMLDetailsElement) legend.open = false
-      return
-    }
-
-    if (locationsPanel) {
-      locationsPanel.classList.remove(
-        "aerathon-map__locations-panel--sidebar",
-        "aerathon-map__locations-panel--fullscreen",
-      )
-      viewport.append(locationsPanel)
-      if (!editMode) {
-        locationsPanel.hidden = true
-        locationsPanel.setAttribute("hidden", "")
-        locationsPanel.style.display = "none"
-        locationsPanel.classList.remove("is-open")
-      }
-    }
+    locationsPanel.classList.toggle("aerathon-map__locations-panel--above-map", aboveMap)
+    locationsPanel.classList.toggle("aerathon-map__locations-panel--sidebar", Boolean(sidebar))
+    locationsPanel.classList.toggle("aerathon-map__locations-panel--fullscreen", fullscreenDock)
+    map.classList.toggle("has-docked-locations", docked)
+    locationsPanel.hidden = !docked && !locationsOpen
+    locationsToggleButton?.setAttribute("aria-expanded", String(!locationsPanel.hidden))
   }
 
   const getField = <T extends HTMLElement>(field: string) =>
@@ -460,12 +508,14 @@ function initAerathonMap(map: HTMLElement) {
     fallback.style.inset = "0 auto auto -9999px"
     fallback.style.opacity = "0"
     document.body.append(fallback)
-    fallback.focus()
+    const previousFocus = document.activeElement
+    fallback.focus({ preventScroll: true })
     fallback.select()
     try {
       if (!document.execCommand("copy")) throw new Error("Clipboard copy was rejected")
     } finally {
       fallback.remove()
+      if (previousFocus instanceof HTMLElement) previousFocus.focus({ preventScroll: true })
     }
   }
 
@@ -510,10 +560,36 @@ function initAerathonMap(map: HTMLElement) {
     }
   }
 
+  const setPinShare = (pin?: MapPin) => {
+    pinShareUrl =
+      !editMode && pin?.id && publishedPins.has(pin.id)
+        ? mapPinShareUrl(location.href, pin.id)
+        : undefined
+    if (pinShare) pinShare.hidden = !pinShareUrl
+    if (pinShareStatus) pinShareStatus.textContent = ""
+    if (pinShareFallback) pinShareFallback.hidden = true
+  }
+
   const hidePopup = () => {
+    const restoresMapHeight = !editMode && compactLayout.matches && !popup.hidden
     popup.hidden = true
     activePin?.setAttribute("aria-expanded", "false")
     activePin = null
+    popupReturnFocus = null
+    setPinShare()
+    if (restoresMapHeight) {
+      cancelCameraAnimation()
+      applyTransform()
+    }
+  }
+
+  const dismissPopup = () => {
+    const trigger = popupReturnFocus?.getClientRects().length ? popupReturnFocus : activePin
+    hidePopup()
+    trigger?.focus({ preventScroll: true })
+    if (compactLayout.matches && !fullscreenActive && trigger === locationsToggleButton) {
+      trigger?.scrollIntoView({ block: "nearest", behavior: "instant" })
+    }
   }
 
   const closeEditor = () => {
@@ -659,29 +735,46 @@ function initAerathonMap(map: HTMLElement) {
       popupMore.open = false
     }
 
-    if (popupLink && pin.link) {
-      popupLink.href = pin.link
-      popupLink.hidden = false
-    } else if (popupLink) {
-      popupLink.hidden = true
+    if (popupLink) {
+      const entryLink = entryLinkFor(pin)
+      if (entryLink) popupLink.setAttribute("href", entryLink)
+      else popupLink.removeAttribute("href")
+      popupLink.hidden = !entryLink
     }
 
+    setPinShare(pin)
     popup.hidden = false
   }
 
-  function renderLocationList() {
+  const focusPopup = (trigger: HTMLElement | null, shared = false) => {
+    if (editMode) return
+    popupReturnFocus = trigger
+    popupTitle.focus({ preventScroll: true })
+    if (shared || (compactLayout.matches && !fullscreenActive)) {
+      popup.scrollIntoView({ block: "nearest", behavior: shared ? "instant" : "auto" })
+    }
+  }
+
+  const renderLocationList = () => {
     if (!datasetMode || !locationsList) return
     const previousScrollTop = locationsList.scrollTop
     const query = locationsSearch?.value.trim().toLocaleLowerCase() ?? ""
+    const category = locationCategory?.value ?? ""
+    const questsOnly = locationQuestsOnly?.checked ?? false
     const ordered = [...data.pins].sort(
       (a, b) => (a.number ?? Number.MAX_SAFE_INTEGER) - (b.number ?? Number.MAX_SAFE_INTEGER),
     )
     const placedCount = ordered.filter(hasPosition).length
     const questCount = ordered.filter((pin) => pin.hasQuest && hasPosition(pin)).length
-    if (locationsProgress) {
-      locationsProgress.textContent = editMode
-        ? `${placedCount}/${ordered.length} placed`
-        : `${placedCount} mapped · ${questCount} possible quests`
+    const scoped = ordered.filter((pin) => matchesLocationFilters(pin, category, questsOnly))
+    if (!editMode) {
+      const visibleIds = new Set(scoped.filter(hasPosition).map((pin) => pin.id))
+      for (const marker of pinLayer.querySelectorAll<HTMLButtonElement>("[data-pin-id]")) {
+        marker.hidden = !visibleIds.has(marker.dataset.pinId)
+      }
+      if (!keyboardPin || keyboardPin.hidden) setKeyboardPin()
+      if (activePin?.hidden) hidePopup()
+      if (selectedLocationId && !visibleIds.has(selectedLocationId)) selectedLocationId = null
     }
     if (locationsHint) {
       locationsHint.textContent = pendingPlacement
@@ -691,7 +784,7 @@ function initAerathonMap(map: HTMLElement) {
 
     locationsList.replaceChildren()
     let renderedCount = 0
-    for (const pin of ordered) {
+    for (const pin of scoped) {
       const placed = hasPosition(pin)
       if (!editMode && !placed) continue
       if (locationFilter === "placed" && !placed) continue
@@ -735,8 +828,17 @@ function initAerathonMap(map: HTMLElement) {
       state.hidden = state.textContent.length === 0
       button.classList.toggle("has-quest", pin.hasQuest === true)
       button.append(number, text, state)
-      button.addEventListener("click", () => selectLocation(pin))
+      button.addEventListener("click", () => selectLocation(pin, button))
       item.append(button)
+      const entryLink = entryLinkFor(pin)
+      if (!editMode && entryLink) {
+        const entry = document.createElement("a")
+        entry.className = "aerathon-map__location-entry"
+        entry.href = entryLink
+        entry.textContent = "Read entry"
+        entry.setAttribute("aria-label", `Read entry for ${displayTitle(pin)}`)
+        item.append(entry)
+      }
       locationsList.append(item)
       renderedCount++
     }
@@ -746,6 +848,14 @@ function initAerathonMap(map: HTMLElement) {
       empty.className = "aerathon-map__locations-empty"
       empty.textContent = "No locations match this filter."
       locationsList.append(empty)
+    }
+
+    if (locationsProgress) {
+      locationsProgress.textContent = editMode
+        ? `${placedCount}/${ordered.length} placed`
+        : category || questsOnly || query
+          ? `${renderedCount} of ${placedCount} locations`
+          : `${placedCount} mapped · ${questCount} possible quests`
     }
 
     locationsList.scrollTop = Math.min(
@@ -786,7 +896,7 @@ function initAerathonMap(map: HTMLElement) {
     })
   }
 
-  const selectLocation = (pin: MapPin) => {
+  const selectLocation = (pin: MapPin, source: HTMLButtonElement) => {
     selectedLocationId = pin.id ?? null
     if (!hasPosition(pin)) {
       pendingPlacement = pin
@@ -798,32 +908,32 @@ function initAerathonMap(map: HTMLElement) {
     } else {
       pendingPlacement = null
       map.classList.remove("is-placing-location")
-      const button = pinLayer.querySelector<HTMLButtonElement>(`[data-pin-id="${pin.id}"]`)
+      const button = pin.id ? pinButtonFor(pin.id) : null
       if (button) {
-        focusPin(pin)
+        const closeDirectory = !editMode && !map.classList.contains("has-docked-locations")
+        if (closeDirectory) closeLocationsPanel()
         showPopup(pin, button)
+        focusPin(pin)
         openEditor(pin, button)
-        button.focus({ preventScroll: true })
+        if (editMode) button.focus({ preventScroll: true })
+        else focusPopup(closeDirectory ? locationsToggleButton : source)
       }
     }
     syncSelectedLocation(true)
   }
 
   const openLocationsPanel = () => {
-    if (!locationsPanel || !datasetMode) return
-    locationsPanel.hidden = false
-    locationsPanel.removeAttribute("hidden")
-    locationsPanel.style.display = ""
-    locationsPanel.classList.add("is-open")
+    if (!datasetMode) return
+    if (legend) legend.open = false
+    if (!editMode) hidePopup()
+    locationsOpen = true
+    layoutLocationsPanel()
     renderLocationList()
   }
 
   const closeLocationsPanel = () => {
-    if (!locationsPanel) return
-    locationsPanel.hidden = true
-    locationsPanel.setAttribute("hidden", "")
-    locationsPanel.style.display = "none"
-    locationsPanel.classList.remove("is-open")
+    locationsOpen = false
+    layoutLocationsPanel()
   }
 
   const previewActivePinFromEditor = () => {
@@ -867,6 +977,7 @@ function initAerathonMap(map: HTMLElement) {
         data.pins = data.pins.filter((candidate) => candidate !== target.pin)
       }
       target.button.remove()
+      if (keyboardPin === target.button) setKeyboardPin()
       hidePopup()
       persistPins()
     } else if (editorDraft) {
@@ -915,6 +1026,7 @@ function initAerathonMap(map: HTMLElement) {
     const active = nativeFullscreen || fallbackFullscreen
     const stateChanged = active !== fullscreenActive
     fullscreenActive = active
+    if (active) loadMapDetail()
     if (stateChanged) cancelCameraAnimation()
     map.classList.toggle("is-fullscreen", active)
     map.classList.toggle("is-fallback-fullscreen", fallbackFullscreen)
@@ -926,7 +1038,8 @@ function initAerathonMap(map: HTMLElement) {
         active ? "Exit fullscreen map" : "Expand map to fullscreen",
       )
     }
-    movePanelsToSidebar()
+    if (legend) legend.open = false
+    layoutLocationsPanel()
     if (fullscreenReflowTimer !== undefined) window.clearTimeout(fullscreenReflowTimer)
     fullscreenReflowTimer = window.setTimeout(() => {
       fullscreenReflowTimer = undefined
@@ -988,9 +1101,11 @@ function initAerathonMap(map: HTMLElement) {
     button.className = "aerathon-map__pin"
     if (temporary) button.classList.add("aerathon-map__pin--draft")
     button.type = "button"
+    button.tabIndex = -1
     button.dataset.pinId = pin.id
     syncButton(pin, button)
     button.setAttribute("aria-expanded", "false")
+    button.addEventListener("focus", () => setKeyboardPin(button))
     button.addEventListener("click", (event) => {
       event.stopPropagation()
       if (suppressNextPinClick) {
@@ -998,9 +1113,10 @@ function initAerathonMap(map: HTMLElement) {
         return
       }
       selectedLocationId = pin.id ?? null
-      focusPin(pin)
       showPopup(pin, button)
+      focusPin(pin)
       openEditor(pin, button)
+      focusPopup(button)
       syncSelectedLocation(true)
     })
     button.addEventListener("pointerdown", (event) => {
@@ -1038,13 +1154,8 @@ function initAerathonMap(map: HTMLElement) {
     button.addEventListener("pointercancel", () => {
       pinDrag = null
     })
-    button.addEventListener("keydown", (event) => {
-      if (event.key === "Escape") {
-        hidePopup()
-        button.focus()
-      }
-    })
     pinLayer.append(button)
+    if (!keyboardPin?.isConnected) setKeyboardPin(button)
     return button
   }
 
@@ -1085,25 +1196,58 @@ function initAerathonMap(map: HTMLElement) {
     for (const pin of data.pins) {
       if (hasPosition(pin)) createPinButton(pin)
     }
+    setKeyboardPin()
+  }
+
+  pinLayer.addEventListener("keydown", (event) => {
+    const keys = ["ArrowLeft", "ArrowUp", "ArrowRight", "ArrowDown", "Home", "End"]
+    const key = keys.indexOf(event.key)
+    if (key < 0 || event.altKey || event.ctrlKey || event.metaKey) return
+    const buttons = visiblePinButtons()
+    const current = buttons.findIndex((button) => button === event.target)
+    if (current < 0) return
+    const step = key < 2 ? -1 : 1
+    const index = key === 4 ? 0 : key === 5 ? buttons.length - 1 : current + step
+    const button = buttons[clamp(index, 0, buttons.length - 1)]
+    const pin = data.pins.find((candidate) => candidate.id === button.dataset.pinId)
+    event.preventDefault()
+    button.focus({ preventScroll: true })
+    if (pin) focusPin(pin, false)
+  })
+
+  const openSharedPin = () => {
+    const id = sharedMapPinId(location.search)
+    if (editMode || !id || !publishedPins.has(id)) return
+    const pin = data.pins.find((candidate) => candidate.id === id && hasPosition(candidate))
+    const button = pinButtonFor(id)
+    if (!pin || !button) return
+
+    selectedLocationId = id
+    showPopup(pin, button)
+    focusPopup(button, true)
+    syncSelectedLocation(true)
+    const centerPin = () => {
+      if (activePin === button) focusPin(pin, false)
+    }
+    if (image && !image.complete) {
+      image.addEventListener("load", centerPin, { once: true })
+      window.addCleanup(() => image.removeEventListener("load", centerPin))
+    } else {
+      centerPin()
+    }
   }
 
   renderAllPins()
 
-  viewport.addEventListener("wheel", (event) => {
+  canvas.addEventListener("wheel", (event) => {
     event.preventDefault()
     cancelCameraAnimation()
     const delta = event.deltaY > 0 ? 0.88 : 1.12
     zoomAt(scale * delta, event.clientX, event.clientY)
   })
 
-  viewport.addEventListener("pointerdown", (event) => {
-    if (
-      (event.target as HTMLElement).closest(
-        ".aerathon-map__pin, .aerathon-map__popup, .aerathon-map__controls, .aerathon-map__legend, .aerathon-map__editor, .aerathon-map__locations-panel",
-      )
-    ) {
-      return
-    }
+  canvas.addEventListener("pointerdown", (event) => {
+    if ((event.target as HTMLElement).closest(".aerathon-map__pin")) return
     cancelCameraAnimation()
     hidePopup()
 
@@ -1120,7 +1264,7 @@ function initAerathonMap(map: HTMLElement) {
       return
     }
 
-    viewport.setPointerCapture(event.pointerId)
+    canvas.setPointerCapture(event.pointerId)
     pointers.set(event.pointerId, event)
 
     if (pointers.size === 1) {
@@ -1139,11 +1283,11 @@ function initAerathonMap(map: HTMLElement) {
       }
     }
   })
-  viewport.addEventListener("auxclick", (event) => {
+  canvas.addEventListener("auxclick", (event) => {
     if (editMode && !datasetMode && event.button === 1) event.preventDefault()
   })
 
-  viewport.addEventListener("pointermove", (event) => {
+  canvas.addEventListener("pointermove", (event) => {
     if (!pointers.has(event.pointerId)) return
     pointers.set(event.pointerId, event)
 
@@ -1166,12 +1310,26 @@ function initAerathonMap(map: HTMLElement) {
     }
   }
 
-  viewport.addEventListener("pointerup", finishPointer)
-  viewport.addEventListener("pointercancel", finishPointer)
-  viewport.addEventListener("click", (event) => {
-    if (event.target === viewport) hidePopup()
+  canvas.addEventListener("pointerup", finishPointer)
+  canvas.addEventListener("pointercancel", finishPointer)
+  closeButton?.addEventListener("click", dismissPopup)
+  pinShareButton?.addEventListener("click", async () => {
+    const url = pinShareUrl
+    if (!url || !pinShareStatus || !pinShareFallback) return
+    try {
+      await copyText(url)
+      if (!pinShareButton.isConnected || pinShareUrl !== url) return
+      pinShareFallback.hidden = true
+      pinShareStatus.textContent = "Pin link copied."
+    } catch {
+      if (!pinShareButton.isConnected || pinShareUrl !== url) return
+      pinShareStatus.textContent = "Select and copy the pin link."
+      pinShareFallback.value = url
+      pinShareFallback.hidden = false
+      pinShareFallback.focus()
+      pinShareFallback.select()
+    }
   })
-  closeButton?.addEventListener("click", hidePopup)
   zoomInButton?.addEventListener("click", (event) => {
     event.preventDefault()
     event.stopPropagation()
@@ -1217,6 +1375,7 @@ function initAerathonMap(map: HTMLElement) {
       data.pins = data.pins.filter((candidate) => candidate !== pin)
     }
     button.remove()
+    if (keyboardPin === button) setKeyboardPin()
     hidePopup()
     closeEditor()
     activeEditorPin = null
@@ -1235,14 +1394,28 @@ function initAerathonMap(map: HTMLElement) {
   locationsToggleButton?.addEventListener("click", (event) => {
     event.preventDefault()
     event.stopPropagation()
-    openLocationsPanel()
+    if (locationsOpen) closeLocationsPanel()
+    else {
+      openLocationsPanel()
+      if (!compactLayout.matches || event.detail === 0) {
+        locationsSearch?.focus({ preventScroll: true })
+      }
+    }
   })
   locationsCloseButton?.addEventListener("click", (event) => {
     event.preventDefault()
     event.stopPropagation()
     closeLocationsPanel()
+    locationsToggleButton?.focus({ preventScroll: true })
+  })
+  legend?.addEventListener("toggle", () => {
+    if (legend.open && !editMode && !map.classList.contains("has-docked-locations")) {
+      closeLocationsPanel()
+    }
   })
   locationsSearch?.addEventListener("input", renderLocationList)
+  locationCategory?.addEventListener("change", renderLocationList)
+  locationQuestsOnly?.addEventListener("change", renderLocationList)
   for (const button of locationFilterButtons) {
     button.addEventListener("click", () => {
       const filter = button.dataset.mapLocationFilter
@@ -1260,8 +1433,17 @@ function initAerathonMap(map: HTMLElement) {
   }
 
   const handleDocumentKeydown = (event: KeyboardEvent) => {
-    if (event.key === "Escape") {
-      hidePopup()
+    const target = event.target
+    if (
+      event.key === "Escape" &&
+      target instanceof Node &&
+      (map.contains(target) || locationsPanel?.contains(target))
+    ) {
+      if (!popup.hidden) dismissPopup()
+      else if (locationsOpen && !map.classList.contains("has-docked-locations")) {
+        closeLocationsPanel()
+        locationsToggleButton?.focus({ preventScroll: true })
+      }
       if (fallbackFullscreen) {
         fallbackFullscreen = false
         syncFullscreenState()
@@ -1282,11 +1464,13 @@ function initAerathonMap(map: HTMLElement) {
   window.addCleanup(() => document.removeEventListener("fullscreenchange", handleFullscreenChange))
 
   const handleWindowResize = () => {
-    movePanelsToSidebar()
+    layoutLocationsPanel()
     scheduleTransform()
   }
   window.addEventListener("resize", handleWindowResize)
   window.addCleanup(() => window.removeEventListener("resize", handleWindowResize))
+  document.addEventListener("readermodechange", layoutLocationsPanel)
+  window.addCleanup(() => document.removeEventListener("readermodechange", layoutLocationsPanel))
 
   const handleStorage = (event: StorageEvent) => {
     if (event.key !== storageKey || !event.newValue) return
@@ -1343,8 +1527,7 @@ function initAerathonMap(map: HTMLElement) {
     if (document.fullscreenElement === map) void document.exitFullscreen()
   })
 
-  movePanelsToSidebar()
-  if (editMode && datasetMode) openLocationsPanel()
+  layoutLocationsPanel()
   for (const filterButton of locationFilterButtons) {
     filterButton.setAttribute(
       "aria-pressed",
@@ -1354,6 +1537,7 @@ function initAerathonMap(map: HTMLElement) {
   renderLocationList()
   setExportState("ready")
   applyTransform()
+  openSharedPin()
 }
 
 document.addEventListener("nav", () => {

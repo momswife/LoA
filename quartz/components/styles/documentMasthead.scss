@@ -121,7 +121,7 @@
   }
 
   dt {
-    color: var(--gray);
+    color: var(--lorevault-muted-text);
     font-family: var(--lorevault-ui-font);
     font-size: 0.64rem;
     font-weight: 700;
@@ -172,7 +172,7 @@
   margin-top: 0.9rem;
   padding-top: 0.72rem;
   border-top: 1px solid color-mix(in srgb, var(--secondary) 20%, var(--lorevault-divider));
-  color: var(--gray);
+  color: var(--lorevault-muted-text);
   font-size: 0.78rem;
 
   summary {

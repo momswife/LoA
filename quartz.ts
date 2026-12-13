@@ -3,6 +3,7 @@ import { ShareLinks } from "./quartz/plugins/emitters/shareLinks"
 import { addPreV5Urls } from "./quartz/plugins/emitters/preV5Urls"
 import { withExplorerIndex } from "./quartz/plugins/emitters/explorerIndex"
 import { deferSearchResources } from "./quartz/components/deferredSearch"
+import { withMapPinLinks } from "./quartz/plugins/transformers/mapPinLinks"
 import { Search } from "./.quartz/plugins/search/dist/index.js"
 // @ts-expect-error -- The Quartz loader imports this module as raw source text.
 import searchActivation from "./quartz/components/scripts/deferred-search.inline"
@@ -28,6 +29,13 @@ const layoutOverrides = {
 }
 
 const config = await loadQuartzConfig(undefined, layoutOverrides)
+const linkProcessing = config.plugins.transformers.findIndex(
+  (plugin) => plugin.name === "LinkProcessing",
+)
+if (linkProcessing === -1) throw new Error("Map pin links require Quartz LinkProcessing")
+config.plugins.transformers[linkProcessing] = withMapPinLinks(
+  config.plugins.transformers[linkProcessing],
+)
 const contentIndex = config.plugins.emitters.findIndex((emitter) => emitter.name === "ContentIndex")
 if (contentIndex === -1) throw new Error("Explorer requires the Quartz ContentIndex emitter")
 config.plugins.emitters[contentIndex] = withExplorerIndex(config.plugins.emitters[contentIndex])

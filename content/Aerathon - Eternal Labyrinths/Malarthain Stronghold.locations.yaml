@@ -34,6 +34,7 @@ locations:
     number: 2
     title: "Cardwell Archive"
     category: "government-civic-authority"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01g. Malarthain - Civic Offices & Public Records#Cardwell Archive"
     summary: "Secured repository for royal records, mining grants, family documents, and restricted correspondence."
     description: "The Cardwell Archive occupies a quiet, closely watched wing near Blackcrest Keep. Its narrow halls, iron doors, and carefully controlled reading rooms give the area the subdued air of a place where every page matters."
     position:
@@ -70,6 +71,7 @@ locations:
     number: 5
     title: "Balval Forge"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01c. Malarthain - Forges & Artificers#Balval Forge"
     summary: "Yyna’s family smithy and a respected maker of practical Malarthian metalwork."
     description: "Balval Forge rests just off the High Hunt, where temple traffic gives way to older family workshops. The surrounding lane is warm with coal smoke, hammering, and the smell of quenched iron."
     position:
@@ -85,6 +87,7 @@ locations:
     number: 6
     title: "Twofold Anvil"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01c. Malarthain - Forges & Artificers#Twofold Anvil"
     summary: "Famous enchanted smithy established by twin brothers and known for paired weapons and armor."
     description: "The Twofold Anvil occupies a prominent workshop near Goldclasp and the upper forge streets. Its front windows display matched blades, mirrored armor pieces, and other paired commissions meant to be purchased together."
     quest: true
@@ -100,6 +103,7 @@ locations:
     number: 7
     title: "Miners’ Union Hall"
     category: "government-civic-authority"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01g. Malarthain - Civic Offices & Public Records#Miners’ Union Hall"
     summary: "Headquarters for labor organizing, accident records, worker disputes, and missing-miner advocacy."
     description: "The Miners’ Union Hall anchors a busy corner of Cinderward near several shift roads. Notices, memorial ribbons, wage postings, and family appeals cover its outer boards, making the building one of the district’s most active gathering places."
     quest: true
@@ -115,6 +119,7 @@ locations:
     number: 8
     title: "Stonebreath Infirmary"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01b. Malarthain - Apothecaries & Healers#Stonebreath Infirmary"
     summary: "Worker-supported hospital treating mining injuries, burns, lung damage, and magical exposure."
     description: "Stonebreath Infirmary stands between Cinderward and the quieter paths of the Green Run. Its open courtyards and broad intake doors are designed for injured work crews, while nearby streets remain busy with healers, relatives, and supply runners."
     quest: true
@@ -185,6 +190,7 @@ locations:
     number: 14
     title: "The Daylight Tap"
     category: "homes-taverns-social-life"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01d. Malarthain - Inns, Taverns & Social Houses#The Daylight Tap"
     summary: "Solaris’s tavern and scrying hall, famous for public screenings of old delver runs."
     description: "The Daylight Tap glows from a sloping street in Stonecrest Valley, its broad windows kept open whenever weather allows. The surrounding lane fills on scrying nights with stools, food carts, loud arguments, and patrons unable to fit inside."
     quest: true
@@ -196,6 +202,7 @@ locations:
     number: 15
     title: "Whitecoal House"
     category: "homes-taverns-social-life"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01d. Malarthain - Inns, Taverns & Social Houses#Whitecoal House"
     summary: "Refined restaurant and private meeting place serving Malarthain’s wealthier residents."
     description: "Whitecoal House sits along the quieter edge of Goldclasp, away from the district’s noisier shops. Private dining rooms, discreet entrances, and carefully screened balconies make the surrounding block popular with officials and wealthy patrons."
     quest: true
@@ -314,6 +321,7 @@ locations:
     number: 26
     title: "Ashroot Remedies"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01b. Malarthain - Apothecaries & Healers#Ashroot Remedies"
     summary: "Practical potion and medicine shop serving miners, guards, forge workers, and laborers."
     description: "Ashroot Remedies operates from a narrow but crowded shop in Cinderward. The street outside is lined with workers seeking burn salves, breathing draughts, pain tonics, and practical cures that can be purchased without ceremony."
     quest: true
@@ -390,6 +398,7 @@ locations:
     number: 32
     title: "House of Red Water"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01b. Malarthain - Apothecaries & Healers#House of Red Water"
     summary: "Temple-connected healing hall combining divine care with traditional medicine."
     description: "The House of Red Water occupies a sheltered healing court near the Green Run’s religious paths. Its tiled pools, open treatment rooms, and prayer alcoves serve patients seeking both divine care and traditional medicine."
     position:
@@ -400,6 +409,7 @@ locations:
     number: 33
     title: "Moss & Iron"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01b. Malarthain - Apothecaries & Healers#Moss & Iron"
     summary: "Herbalist blending plant remedies, druidic practices, and protective metal charms."
     description: "Moss & Iron is tucked among garden walls and small workshops near the Green Run. Bundles of herbs hang beneath its awning beside hammered charms, protective nails, and simple warding pieces."
     quest: true
@@ -411,6 +421,7 @@ locations:
     number: 34
     title: "Children’s Green"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01f. Malarthain - Gardens, Shrines & Remembrance#Children’s Green"
     summary: "Public field where young beastfolk play, train, climb, and learn local traditions."
     description: "Children’s Green is a broad public field between family neighborhoods and the Green Run. Climbing frames, marked practice circles, shade trees, and low stone walls keep the area lively throughout the day."
     position:
@@ -446,6 +457,7 @@ locations:
     number: 37
     title: "The Black Ribbon"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01f. Malarthain - Gardens, Shrines & Remembrance#The Black Ribbon"
     summary: "Mourning house creating memorial jewelry, voice-lockets, enchanted portraits, and funeral pieces."
     description: "The Black Ribbon maintains an elegant mourning house on a quiet street between Goldclasp and the sacred roads. Its windows display tasteful memorial pieces, while private consultation rooms protect grieving families from public attention."
     quest: true
@@ -548,6 +560,7 @@ locations:
     number: 46
     title: "Moonless Shelf"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01c. Malarthain - Forges & Artificers#Moonless Shelf"
     summary: "Underhearth bookshop specializing in spellbooks, scrolls, magical manuals, and delving journals."
     description: "Moonless Shelf sits beneath a low stone arcade in Underhearth. Its deep rooms and narrow aisles attract scholars, apprentices, delvers, and travelers searching for technical books or obscure magical instruction."
     quest: true
@@ -574,6 +587,7 @@ locations:
     number: 48
     title: "Brightstone & Vale"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01e. Malarthain - Markets, Fine Crafts & Costumiers#Brightstone & Vale"
     summary: "Prestigious gem-setter that enhances weapons, armor, jewelry, and holy symbols."
     description: "Brightstone & Vale occupies a refined shopfront in Goldclasp. Its guarded display windows show gem-set weapons, formal jewelry, and religious pieces beneath controlled magical light."
     position:
@@ -594,6 +608,7 @@ locations:
     number: 50
     title: "The Listening Stone"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01c. Malarthain - Forges & Artificers#The Listening Stone"
     summary: "Divination shop examining cursed objects, strange ore, relics, and impressions held in stone or metal."
     description: "The Listening Stone keeps a modest storefront just beyond Goldclasp’s busiest streets. Objects brought for examination are received through private booths, and the nearby lane is known for unusually patient guards and nervous customers."
     quest: true
@@ -605,6 +620,7 @@ locations:
     number: 51
     title: "The Brass Burrow"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01a. The Brass Burrow"
     summary: "Artificer workshop producing constructs, prosthetics, mining devices, and experimental delver equipment."
     description: "The Brass Burrow fills a compact Underhearth workshop with articulated limbs, gear housings, mining devices, and half-finished constructs. Small test yards and reinforced doors separate its experiments from the surrounding residences."
     quest: true
@@ -697,6 +713,7 @@ locations:
     number: 59
     title: "Emberglass House"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01c. Malarthain - Forges & Artificers#Emberglass House"
     summary: "Magical glassworks producing arcane lamps, scrying mirrors, lenses, and alchemical vessels."
     description: "Emberglass House occupies a bright workshop near Goldclasp’s arcane trades. Its furnace towers and mirrored windows illuminate a lane lined with lens grinders, alchemical suppliers, and specialist craftsmen."
     quest: true
@@ -708,6 +725,7 @@ locations:
     number: 60
     title: "Claw & Circlet"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01e. Malarthain - Markets, Fine Crafts & Costumiers#Claw & Circlet"
     summary: "Luxury jeweler crafting horn bands, mane clasps, tail rings, tusk ornaments, and formal beastfolk jewelry."
     description: "Claw & Circlet maintains an ornate Goldclasp showroom designed around beastfolk formalwear. Private fitting rooms accommodate horns, tusks, tails, manes, feathers, and other features poorly served by foreign jewelers."
     position:
@@ -774,6 +792,7 @@ locations:
     number: 66
     title: "The Hollow Key"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01c. Malarthain - Forges & Artificers#The Hollow Key"
     summary: "Specialist in magical locks, wards, seals, vaults, and tamper detection."
     description: "The Hollow Key occupies a narrow, heavily warded shop in Goldclasp. Its plain exterior conceals demonstration vaults, seal-testing rooms, and private workspaces for clients with unusual security needs."
     quest: true
@@ -795,6 +814,7 @@ locations:
     number: 68
     title: "The Measured Plate"
     category: "forges-artificers-magical-shops"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01c. Malarthain - Forges & Artificers#The Measured Plate"
     summary: "Elite armorer known for carefully fitted armor designed around each wearer’s body and movement."
     description: "The Measured Plate keeps a spacious fitting hall near the finer edge of Anvilring. Adjustable frames, practice floors, and private testing rooms allow armorers to study each client’s movement before beginning a commission."
     position:
@@ -805,6 +825,7 @@ locations:
     number: 69
     title: "The Velvet Fang"
     category: "homes-taverns-social-life"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01d. Malarthain - Inns, Taverns & Social Houses#The Velvet Fang"
     summary: "Licensed brothel, bathhouse, tavern, and discreet social club."
     description: "The Velvet Fang occupies a discreet compound near Mawside, where the High Hunt meets Coldroad. Its bathhouse, tavern rooms, guarded entrances, and private gardens make it both respectable and deliberately private."
     quest: true
@@ -852,6 +873,7 @@ locations:
     number: 73
     title: "The Gilded Roost"
     category: "trade-markets-food"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01e. Malarthain - Markets, Fine Crafts & Costumiers#The Gilded Roost"
     summary: "A prestigious auction house dealing in foreign art, antiquities, and recovered relics, currently plagued by thefts in which locked display cases remain perfectly sealed."
     description: "The Gilded Roost occupies a guarded auction hall in Goldclasp. Merchants, collectors, couriers, and appraisers gather beneath its high galleries whenever foreign art or recovered antiquities are offered for sale."
     quest: true
@@ -863,6 +885,7 @@ locations:
     number: 74
     title: "Brindlewick Conservatory"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01f. Malarthain - Gardens, Shrines & Remembrance#Brindlewick Conservatory"
     summary: "A glass-roofed botanical sanctuary cultivating rare medicinal plants, where several specimens have begun moving at night and arranging themselves into unfamiliar symbols."
     description: "Brindlewick Conservatory rises from the Green Run beneath a broad glass roof. Warm paths wind between medicinal gardens, research beds, public exhibits, and carefully controlled growing chambers."
     quest: true
@@ -878,6 +901,7 @@ locations:
     number: 75
     title: "The Unclaimed Hall"
     category: "unassigned"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01g. Malarthain - Civic Offices & Public Records#The Unclaimed Hall"
     summary: "A municipal repository for unidentified bodies, lost property, and abandoned inheritances, where a recently delivered trunk has been claimed by three unrelated families."
     description: "The Unclaimed Hall stands in a quieter civic quarter near Redwatch. Its guarded storerooms, registry desks, and identification chambers receive lost property, unclaimed estates, and the belongings of unknown citizens."
     quest: true
@@ -904,6 +928,7 @@ locations:
     number: 77
     title: "The House of Borrowed Faces"
     category: "homes-taverns-social-life"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01e. Malarthain - Markets, Fine Crafts & Costumiers#The House of Borrowed Faces"
     summary: "A discreet maskmaker and costume house whose clients report being recognized for crimes, debts, and affairs committed while their commissioned masks were still locked inside the workshop."
     description: "The House of Borrowed Faces occupies a theatrical lane not far from the Old Crown Theatre. Its workshop windows display masks, wigs, costumes, and fitted disguises for performers, festivals, private clients, and formal ceremonies."
     quest: true
@@ -915,6 +940,7 @@ locations:
     number: 78
     title: "The Foxglove Exchange"
     category: "trade-markets-food"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01b. Malarthain - Apothecaries & Healers#The Foxglove Exchange"
     summary: "A crowded medicinal market where several healers have unknowingly purchased counterfeit remedies that cure their intended illness while causing an entirely different affliction days later."
     description: "The Foxglove Exchange fills a covered market near the Green Run’s healing quarter. Herbalists, apothecaries, traveling physicians, and household buyers trade remedies beneath rows of painted medicinal signs."
     quest: true
@@ -926,6 +952,7 @@ locations:
     number: 79
     title: "The Crooked Hearth"
     category: "homes-taverns-social-life"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01d. Malarthain - Inns, Taverns & Social Houses#The Crooked Hearth"
     summary: "A miners’ alehouse built around a permanently leaning chimney, now troubled by a hooded patron who pays strangers to recover personal objects from homes that have not yet been robbed."
     description: "The Crooked Hearth is a low miners’ alehouse in Cinderward, built around a chimney that leans visibly over the street. Its back room, cheap meals, and long benches make it popular with crews between shifts."
     quest: true
@@ -937,6 +964,7 @@ locations:
     number: 80
     title: "The Ivory Steps"
     category: "faith-shrines-memorials"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01f. Malarthain - Gardens, Shrines & Remembrance#The Ivory Steps"
     summary: "A weathered hillside shrine reached by eighty carved steps, where offerings have begun disappearing and being returned to worshippers with unfamiliar prayers written beneath them."
     description: "The Ivory Steps climb a steep hillside path beyond the busiest sacred roads. Small landings, weathered carvings, and distant views of the city make the shrine a quiet destination for solitary pilgrims."
     quest: true
@@ -948,6 +976,7 @@ locations:
     number: 81
     title: "Stonemarrow Clinic"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01b. Malarthain - Apothecaries & Healers#Stonemarrow Clinic"
     summary: "A charitable clinic specializing in injuries caused by mines and heavy industry, whose patients have begun sharing the same recurring dream of a physician none of them have ever met."
     description: "Stonemarrow Clinic occupies a plain charitable building between Cinderward and the Green Run. It serves workers who cannot afford private treatment and is usually crowded with families, apprentices, and recovering laborers."
     quest: true
@@ -959,6 +988,7 @@ locations:
     number: 82
     title: "The Red Thread Office"
     category: "unassigned"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01g. Malarthain - Civic Offices & Public Records#The Red Thread Office"
     summary: "A municipal office responsible for tracing disputed inheritances and family claims, currently investigating a deceased citizen whose records indicate five different spouses living in separate districts."
     description: "The Red Thread Office keeps its public counters near the civic courts, with deeper record rooms reserved for inheritance disputes and family claims. Petitioners often wait for hours beneath walls covered in lineage charts and legal notices."
     quest: true
@@ -981,6 +1011,7 @@ locations:
     number: 84
     title: "Chimney Court"
     category: "military-defense-remembrance"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01f. Malarthain - Gardens, Shrines & Remembrance#Chimney Court"
     summary: "A memorial courtyard dedicated to workers who died during Malarthain’s great industrial fires, where the engraved names have begun changing overnight to include citizens who are still alive."
     description: "Chimney Court is a small memorial square in Cinderward surrounded by old worker housing. A soot-dark monument lists those lost in industrial fires, while nearby families still use the court for gatherings and remembrance."
     quest: true
@@ -992,6 +1023,7 @@ locations:
     number: 85
     title: "The Night Orchard"
     category: "healing-gardens-public-welfare"
+    link: "Aerathon - Eternal Labyrinths/II. The Living Atlas/01. Regions, Realms & Settlements/I. Aerathon/5. Vinyot/1. Subregions/3. Fortunata Hills/1. Settlements/01f. Malarthain - Gardens, Shrines & Remembrance#The Night Orchard"
     summary: "A walled orchard cultivated for rare nocturnal fruits, where the aging groundskeeper insists an additional tree appears whenever someone in Malarthain dies without being properly mourned."
     description: "The Night Orchard is enclosed behind stone walls near the quieter edge of the Green Run. Its paths open only near dusk, when rare flowering trees and nocturnal fruiting plants are tended beneath low lanterns."
     quest: true

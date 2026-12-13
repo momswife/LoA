@@ -1,6 +1,7 @@
 import { readdir, readFile } from "node:fs/promises"
 import path from "node:path"
 import { isDeepStrictEqual } from "node:util"
+import { gzipSync } from "node:zlib"
 import { checkPreV5Urls } from "./check-pre-v5-urls.mjs"
 
 const site = new URL("https://momswife.github.io/LoA/")
@@ -12,6 +13,14 @@ const shortLinks = {
 const dossier = `${vault}/iv.-forbidden-archives/01.-the-black-writ`
 const publicIndex = "static/contentIndex.json"
 const explorerIndex = "static/explorerIndex.json"
+const searchTitles = "static/searchTitles.json"
+const performanceBudgets = new Map([
+  [publicIndex, { bytes: 2_200_000, gzip: true }],
+  [explorerIndex, { bytes: 38_000, gzip: true }],
+  [searchTitles, { bytes: 28_000, gzip: true }],
+  [`${vault}/malarthain-stronghold-overview.webp`, { bytes: 220_000 }],
+  [`${vault}/map-of-aerathon-overview.webp`, { bytes: 200_000 }],
+])
 const excludedPath =
   /(?:^|\/)(?:private|templates|\.obsidian)(?:\/|$)|(?:^|\/)agents\.(?:md|html)$/i
 
@@ -66,8 +75,7 @@ async function checkArtifact(directory) {
     "index.html",
     "sitemap.xml",
     "index.xml",
-    publicIndex,
-    explorerIndex,
+    ...performanceBudgets.keys(),
     `${dossier}.html`,
     `${vault}/malarthain-stronghold.png`,
     ...Object.entries(shortLinks).flatMap(([alias, slug]) => [`${alias}.html`, `${slug}.html`]),
@@ -79,13 +87,30 @@ async function checkArtifact(directory) {
   }
 
   const read = (file) => readFile(path.join(directory, file), "utf8")
-  const [home, sitemap, rss, dossierHtml, indexText, explorerText] = await Promise.all(
-    ["index.html", "sitemap.xml", "index.xml", `${dossier}.html`, publicIndex, explorerIndex].map(
-      read,
-    ),
+  const budgetChecks = [...performanceBudgets].map(async ([file, budget]) => {
+    const data = await readFile(path.join(directory, file))
+    const size = budget.gzip ? gzipSync(data).length : data.length
+    return size > budget.bytes
+      ? `${file} exceeds its ${budget.bytes}-byte ${budget.gzip ? "gzip" : "asset"} budget (${size} bytes).`
+      : undefined
+  })
+  errors.push(...(await Promise.all(budgetChecks)).filter(Boolean))
+  const [home, sitemap, rss, dossierHtml, indexText, explorerText, titlesText] = await Promise.all(
+    [
+      "index.html",
+      "sitemap.xml",
+      "index.xml",
+      `${dossier}.html`,
+      publicIndex,
+      explorerIndex,
+      searchTitles,
+    ].map(read),
   )
   if (!home.includes(`data-basepath="${site.pathname.slice(0, -1)}"`)) {
     errors.push(`Homepage is missing the ${site.pathname} base path.`)
+  }
+  if (!home.includes('href="#vault-content"') || !/<main\b[^>]*id="vault-content"/u.test(home)) {
+    errors.push("Homepage is missing a skip link or its main landmark.")
   }
   const stylesheet = home.match(/(index-[\w-]+\.css)"/u)?.[1]
   const script = home.match(/(postscript-[\w-]+\.js)"/u)?.[1]
@@ -170,6 +195,37 @@ async function checkArtifact(directory) {
     }
   } catch {
     errors.push(`${explorerIndex} is not valid JSON.`)
+  }
+  try {
+    const titles = JSON.parse(titlesText)
+    const uniqueSlugs = new Set()
+    if (
+      !Array.isArray(titles) ||
+      !titles.length ||
+      !titles.every((entry) => {
+        if (!Array.isArray(entry) || entry.length < 2 || entry.length > 3) return false
+        const [slug, title, aliases] = entry
+        if (
+          typeof slug !== "string" ||
+          typeof title !== "string" ||
+          !Object.hasOwn(index, slug) ||
+          index[slug]?.title !== title ||
+          slug === dossier ||
+          uniqueSlugs.has(slug) ||
+          (aliases !== undefined &&
+            (!Array.isArray(aliases) ||
+              aliases.some((alias) => typeof alias !== "string" || !alias.trim())))
+        )
+          return false
+        uniqueSlugs.add(slug)
+        return true
+      }) ||
+      !uniqueSlugs.has("index")
+    ) {
+      errors.push(`${searchTitles} must contain unique published titles and optional aliases.`)
+    }
+  } catch {
+    errors.push(`${searchTitles} is not valid JSON.`)
   }
   const missingPages = Object.keys(index)
     .map((slug) => `${slug}.html`)

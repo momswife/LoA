@@ -57,6 +57,7 @@ test("wiki check accepts a linked vault and ignores repository instructions", as
       "See [[02. Second Record#Details|the second record]].",
       "",
       "![Filed map](map.png)",
+      "[View on map](<02. Second Record.md?pin=malarthain-001>)",
       "",
     ].join("\n"),
   )

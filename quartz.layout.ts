@@ -154,7 +154,7 @@ export const sharedPageComponents: SharedLayout = {
   header: [
     LoreVaultTitle(),
     Component.Spacer(),
-    Component.Search(),
+    Component.Search({ enablePreview: false }),
     Component.SiteNav(),
     Component.Darkmode(),
     Component.ReaderMode(),
