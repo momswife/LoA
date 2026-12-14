@@ -3,6 +3,7 @@ import * as Component from "./quartz/components"
 import ForbiddenArchivesNav from "./quartz/components/ForbiddenArchivesNav"
 import InlineTableOfContents from "./quartz/components/InlineTableOfContents"
 import LoreVaultTitle from "./quartz/components/LoreVaultTitle"
+import VaultSidebar from "./quartz/components/VaultSidebar"
 import { FullSlug } from "./quartz/util/path"
 import type { ExplorerOptions } from "./.quartz/plugins/explorer/dist/index.js"
 
@@ -208,8 +209,9 @@ export const defaultContentPageLayout: PageLayout = {
   right: [
     Component.ConditionalRender({
       component: Component.TableOfContents(),
-      condition: (page) => page.fileData.slug !== "index",
+      condition: (page) => page.fileData.slug !== "index" && !!page.fileData.toc?.length,
     }),
+    VaultSidebar,
   ],
 }
 
@@ -222,5 +224,5 @@ export const defaultListPageLayout: PageLayout = {
     Component.ContentMeta(),
   ],
   left: [siteExplorer],
-  right: [],
+  right: [VaultSidebar],
 }

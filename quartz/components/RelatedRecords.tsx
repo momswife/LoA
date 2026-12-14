@@ -52,8 +52,8 @@ function resolveExplicitRecords(
   currentSlug: FullSlug,
 ): RelatedRecord[] {
   return specs.flatMap((spec) => {
-    const rawTarget = typeof spec === "string" ? spec : (spec.link ?? spec.slug)
-    if (!rawTarget) return []
+    const rawTarget = typeof spec === "string" ? spec : (spec?.link ?? spec?.slug)
+    if (typeof rawTarget !== "string" || !rawTarget) return []
     const { target, label } = cleanTarget(rawTarget)
     const normalized = targetSlug(target)
     const file = allFiles.find(
@@ -181,22 +181,31 @@ function prioritizeRecords(groups: RelatedRecord[][], limit: number): RelatedRec
   return records
 }
 
+export function selectRelatedRecords(
+  fileData: QuartzComponentProps["fileData"],
+  allFiles: QuartzComponentProps["allFiles"],
+) {
+  const currentSlug = fileData.slug
+  if (!currentSlug) return []
+  const rawRelated = fileData.frontmatter?.related ?? fileData.frontmatter?.relatedRecords
+  const specs = Array.isArray(rawRelated)
+    ? (rawRelated as RelatedSpec[])
+    : rawRelated
+      ? ([rawRelated] as RelatedSpec[])
+      : []
+  const linked = linkedRecords(fileData, allFiles, currentSlug)
+  const explicit = resolveExplicitRecords(specs, allFiles, currentSlug)
+  const backlinks = backlinkRecords(allFiles, currentSlug)
+  const matches = prioritizeRecords([explicit, linked, backlinks], 3)
+  if (matches.length === 3) return matches
+  return prioritizeRecords([matches, nearbyRecords(allFiles, currentSlug)], 3)
+}
+
 export default (() => {
   const RelatedRecords: QuartzComponent = ({ fileData, allFiles }: QuartzComponentProps) => {
     const currentSlug = fileData.slug
     if (!currentSlug || currentSlug === "index" || currentSlug.endsWith("/index")) return null
-
-    const rawRelated = fileData.frontmatter?.related ?? fileData.frontmatter?.relatedRecords
-    const specs = Array.isArray(rawRelated)
-      ? (rawRelated as RelatedSpec[])
-      : rawRelated
-        ? ([rawRelated] as RelatedSpec[])
-        : []
-    const linked = linkedRecords(fileData, allFiles, currentSlug)
-    const explicit = resolveExplicitRecords(specs, allFiles, currentSlug)
-    const backlinks = backlinkRecords(allFiles, currentSlug)
-    const nearby = nearbyRecords(allFiles, currentSlug)
-    const records = prioritizeRecords([linked, explicit, backlinks, nearby], 3)
+    const records = selectRelatedRecords(fileData, allFiles)
     if (records.length === 0) return null
 
     return (

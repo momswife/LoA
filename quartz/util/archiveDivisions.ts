@@ -5,3 +5,7 @@ export const publicDivisions = [
   { numeral: "II", label: "The Living Atlas", folder: "ii.-the-living-atlas" },
   { numeral: "III", label: "Monthly Ledger", folder: "iii.-monthly-ledger" },
 ] as const
+
+export function publicDivisionSlug(slug: string) {
+  return publicDivisions.some(({ folder }) => slug.startsWith(`${archiveRoot}/${folder}/`))
+}

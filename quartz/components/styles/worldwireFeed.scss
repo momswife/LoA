@@ -1,7 +1,7 @@
 .worldwire {
   container-type: inline-size;
   margin: calc(var(--lorevault-section-gap) + 0.75rem) 0 var(--lorevault-section-gap);
-  padding: 0 clamp(0.875rem, 2vw, 1.5rem) 1.25rem;
+  padding: 0 var(--home-inset) 1.25rem;
   border: 1px solid var(--lorevault-divider);
   border-top: 2px solid var(--home-accent);
   border-radius: 0 0 var(--lorevault-radius) var(--lorevault-radius);

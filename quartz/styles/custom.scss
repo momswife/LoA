@@ -708,6 +708,7 @@ body[data-slug="index"] {
   --home-accent: color-mix(in srgb, var(--secondary) 75%, var(--dark));
   --home-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
   --home-column-gap: clamp(2rem, 6cqi, 3.5rem);
+  --home-inset: clamp(0.875rem, 2vw, 1.5rem);
 
   .page-header {
     padding-bottom: 0;
@@ -795,6 +796,8 @@ body[data-slug="index"] {
 .home-gateway {
   container-type: inline-size;
   margin: var(--lorevault-section-gap) 0;
+  // Match the feed's inner edges, including its one-pixel outline.
+  padding-inline: calc(var(--home-inset) + 1px);
 }
 
 .home-gateway__path h2,
@@ -900,7 +903,7 @@ body[data-slug="index"] {
 
 a.home-gateway__card.internal {
   display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
+  grid-template-columns: 1.5rem minmax(0, 1fr);
   align-items: baseline;
   gap: 0.65rem;
   padding: 0.25rem 0;
@@ -920,6 +923,7 @@ a.home-gateway__card.internal {
 .home-gateway__numeral {
   color: var(--home-accent);
   font-family: var(--headerFont);
+  text-align: center;
 }
 
 .home-gateway__card-copy {
@@ -938,18 +942,10 @@ a.home-gateway__card.internal {
   }
 }
 
-@container (max-width: 43rem) {
+@container (max-width: 41rem) {
   .home-gateway__grid {
     grid-template-columns: 1fr;
     gap: 0.85rem;
-  }
-
-  a.home-gateway__card.internal {
-    grid-template-columns: 1.5rem minmax(0, 1fr);
-  }
-
-  .home-gateway__numeral {
-    text-align: center;
   }
 }
 
@@ -1286,6 +1282,92 @@ ul.toc-content.overflow > li:is(.depth-2, .depth-3, .depth-4, .depth-5, .depth-6
   }
 }
 
+// The desk can fit beside the homepage sooner than a full article TOC.
+@media all and ($desktop) {
+  body[data-slug="index"] .page[data-frame="default"] > #quartz-body {
+    grid-template-columns:
+      minmax(14rem, 1fr)
+      minmax(0, 56rem)
+      minmax(12rem, 1fr);
+    grid-template-areas: #{map.get($desktopGrid, templateAreas)};
+    grid-template-rows: #{map.get($desktopGrid, templateRows)};
+    column-gap: 1.25rem;
+
+    > .center,
+    > footer {
+      width: 100%;
+    }
+
+    > .sidebar.right {
+      display: flex;
+      position: sticky;
+      top: var(--lorevault-toolbar-height);
+      height: calc(100dvh - var(--lorevault-toolbar-height));
+      padding: 1.6rem 0 2rem 1rem;
+      border-left: 1px solid var(--lorevault-border);
+    }
+  }
+}
+
+.page[data-frame="default"] > #quartz-body > .sidebar.right:has(.vault-sidebar) {
+  min-width: 0;
+  overflow-y: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
+
+  .vault-sidebar {
+    flex: none;
+    width: 100%;
+    max-height: none;
+  }
+}
+
+@mixin stackedVaultSidebar {
+  .page[data-frame="default"]
+    > #quartz-body
+    > .sidebar.right:has(.vault-sidebar section:not([hidden])) {
+    display: block;
+    height: auto;
+    position: static;
+    padding: 0;
+    width: min(100%, 52.5rem);
+    border-top: 1px solid var(--lorevault-divider);
+
+    .toc {
+      display: none;
+    }
+
+    .vault-sidebar {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+      gap: var(--lorevault-section-gap);
+      padding-block: 1rem;
+    }
+
+    section {
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    :root[reader-mode="on"] & {
+      display: none;
+    }
+  }
+}
+
+@media all and not ($contentsSidebar) {
+  body:not([data-slug="index"]) {
+    @include stackedVaultSidebar;
+  }
+}
+
+@media all and not ($desktop) {
+  body[data-slug="index"] {
+    @include stackedVaultSidebar;
+  }
+}
+
 @media all and ($mobile) {
   :root {
     --lorevault-toolbar-height: calc(
@@ -1376,7 +1458,7 @@ ul.toc-content.overflow > li:is(.depth-2, .depth-3, .depth-4, .depth-5, .depth-6
   }
 
   // Share the second toolbar row with the existing Explorer drawer trigger.
-  :root:not([reader-mode="on"]) body[data-slug="index"] {
+  body[data-slug="index"] {
     .site-toolbar .search {
       width: auto;
       margin-inline-start: calc(var(--lorevault-control-size) + var(--lorevault-toolbar-row-gap));
@@ -1398,31 +1480,24 @@ ul.toc-content.overflow > li:is(.depth-2, .depth-3, .depth-4, .depth-5, .depth-6
   }
 }
 
+// Preserve the reading column and scroll position while removing both rails
+// from mouse and keyboard navigation.
+.page[data-frame="default"] > #quartz-body > .sidebar {
+  transition: opacity 180ms ease;
+}
+
 :root[reader-mode="on"] .page[data-frame="default"] > #quartz-body {
-  grid-template-columns: minmax(0, 1fr);
-  grid-template-rows: repeat(3, auto);
-  grid-template-areas:
-    "grid-site-header"
-    "grid-center"
-    "grid-footer";
-
   > .sidebar {
-    display: none;
+    visibility: hidden;
+    opacity: 0;
+    pointer-events: none;
+    transition:
+      opacity 180ms ease,
+      visibility 0s 180ms;
   }
 
-  > .center,
-  > footer {
-    width: min(100%, 52rem);
-    min-width: 0;
-    margin-inline: auto;
-  }
-
-  > .center {
-    grid-area: grid-center;
-  }
-
-  .inline-toc {
-    display: block;
+  .site-toolbar > header > :not(.readermode, .search:has(.active), :focus-within, :hover) {
+    opacity: 0.72;
   }
 }
 

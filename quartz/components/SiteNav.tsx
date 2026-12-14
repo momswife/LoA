@@ -1,7 +1,7 @@
 import { QuartzComponent, QuartzComponentConstructor, QuartzComponentProps } from "./types"
 import { FullSlug, resolveRelative } from "../util/path"
 
-const mapSlug = "aerathon---eternal-labyrinths/explore-locations" as FullSlug
+export const mapSlug = "aerathon---eternal-labyrinths/explore-locations" as FullSlug
 
 const SiteNav: QuartzComponent = ({ fileData }: QuartzComponentProps) => {
   return (
