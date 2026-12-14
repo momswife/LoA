@@ -11,6 +11,7 @@ const descriptions = {
 
 type HomePath = {
   title: string
+  icon?: "compass" | "stronghold"
   description: string
   links: { label: string; slug: FullSlug }[]
 }
@@ -36,8 +37,40 @@ function homePaths({ fileData, allFiles }: QuartzComponentProps): HomePath[] {
       return publicSlugs.has(slug) ? [{ label: link.label, slug }] : []
     })
     const description = typeof group.description === "string" ? group.description : ""
-    return links.length ? [{ title: group.title, description, links }] : []
+    const icon = group.icon === "compass" || group.icon === "stronghold" ? group.icon : undefined
+    return links.length ? [{ title: group.title, icon, description, links }] : []
   })
+}
+
+function PathIcon({ icon }: Pick<HomePath, "icon">) {
+  if (!icon) return null
+  return (
+    <svg
+      viewBox="0 0 40 40"
+      fill="none"
+      stroke="currentColor"
+      stroke-width="1.5"
+      aria-hidden="true"
+    >
+      {icon === "compass" ? (
+        <>
+          <circle cx="20" cy="20" r="14.5" />
+          <path d="m20 1 4 15 15 4-15 4-4 15-4-15-15-4 15-4Z" fill="var(--light)" />
+          <path
+            d="M20 2v18l4-4Zm18 18H20l4 4ZM20 38V20l-4 4ZM2 20h18l-4-4Z"
+            fill="currentColor"
+            stroke="none"
+          />
+        </>
+      ) : (
+        <>
+          <path d="M20 12V2l10 3-10 3M13 21V12h14v9M18 16v3m4-3v3" />
+          <path d="M5 35V23l-2-3v-6h3v3h3v-3h4v7h14v-7h4v3h3v-3h3v6l-2 3v12ZM2 35h36M9 24v4m22-4v4" />
+          <path d="M16 35v-5a4 4 0 0 1 8 0v5" />
+        </>
+      )}
+    </svg>
+  )
 }
 
 const HomeGateway: QuartzComponent = (props: QuartzComponentProps) => {
@@ -51,14 +84,25 @@ const HomeGateway: QuartzComponent = (props: QuartzComponentProps) => {
         <div class="home-gateway__paths">
           {paths.map((path) => (
             <section class="home-gateway__path" key={path.title}>
-              <h2>{path.title}</h2>
+              <h2>
+                <PathIcon icon={path.icon} />
+                {path.title}
+              </h2>
               {path.description && <p>{path.description}</p>}
               <ul>
                 {path.links.map((link) => (
                   <li key={link.slug}>
                     <a class="internal" href={resolveRelative(slug, simplifySlug(link.slug))}>
                       {link.label}
-                      <span aria-hidden="true">→</span>
+                      <svg
+                        viewBox="0 0 20 20"
+                        fill="none"
+                        stroke="currentColor"
+                        stroke-width="1.5"
+                        aria-hidden="true"
+                      >
+                        <path d="M2 10h15m-6-6 6 6-6 6" />
+                      </svg>
                     </a>
                   </li>
                 ))}

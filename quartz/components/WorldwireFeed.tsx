@@ -67,10 +67,24 @@ const WorldwireFeed: QuartzComponent = () => {
 
   return (
     <section class="worldwire" aria-labelledby="worldwire-title">
+      <p class="worldwire__network">Threadline</p>
       <header class="worldwire__header">
         <div>
-          <p class="worldwire__network">Threadline</p>
-          <h2 id="worldwire-title">Live Across Aerathon</h2>
+          <h2 id="worldwire-title">
+            <svg
+              viewBox="0 0 40 40"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.6"
+              stroke-linecap="round"
+              aria-hidden="true"
+            >
+              <path d="M9 3a16 16 0 0 0 0 23M31 3a16 16 0 0 1 0 23M13 7a10 10 0 0 0 0 15M27 7a10 10 0 0 1 0 15" />
+              <circle cx="20" cy="14.5" r="2.5" fill="currentColor" />
+              <path d="m13 37 7-20 7 20M11 37h18M17 26l9 9m-3-9-9 9" />
+            </svg>
+            Live Across Aerathon
+          </h2>
           <p class="worldwire__dek">Public signals, field reports, and developing stories</p>
         </div>
         <div class="worldwire__controls">
